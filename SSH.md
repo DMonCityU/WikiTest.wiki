@@ -1,0 +1,1 @@
+SSH (Secure Shell) is a cryptographic network protocol used to secure network communications and provide secure encrypted communication between two untrusted hosts over an insecure network. SSH is commonly used to log into a remote machine and execute commands, but it also supports tunneling, forwarding TCP ports and X11 connections.
