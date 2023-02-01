@@ -1,4 +1,4 @@
-An executable file is a type of file that contains a set of instructions that a computer can execute or run to perform a specific task or set of tasks. Executable files are also known as binary files, as they are compiled binary code that is executed directly by the computer's operating system.
+An executable file is a type of file that contains a set of [instructions](https://github.com/DMonCityU/WikiTest/wiki/Instruction) that a computer can execute or run to perform a specific task or set of tasks. Executable files are also known as binary files, as they are compiled binary code that is executed directly by the computer's operating system.
 
 Executable files typically have a ".exe" file extension on Windows systems and a ".out" or ".bin" file extension on Unix-based systems. They can be created by compilers, linkers, and other software development tools, and are typically used to distribute software applications and programs.
 
