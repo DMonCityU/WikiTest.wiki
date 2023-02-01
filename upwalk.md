@@ -1,0 +1,7 @@
+"Upwalk" refers to the process of walking up a stack trace in a debugger to determine the call chain leading up to a certain point in the execution of a program.
+
+When a program is running and encounters an error or exception, a debugger can be used to capture the current state of the program and examine the call stack to determine the cause of the error. The call stack contains a record of the function calls made in the program, from the most recent call at the bottom of the stack to the first call at the top of the stack.
+
+"Upwalking" the stack trace involves starting from the bottom of the stack and working upwards, examining each function call and the arguments passed to it, to determine the flow of control in the program and identify the source of the error. This can be done in a step-by-step manner, using the debugger's "Step Up" or "Up" command to move up one level in the stack trace at a time, or by automatically "Upwalking" the entire stack trace, allowing the debugger to automatically move from one level in the stack to the next until the top of the stack is reached.
+
+Upwalking the stack trace is an important technique for debugging and troubleshooting software issues, as it can provide insight into the cause of an error and help the developer to determine the best course of action to resolve the issue.
