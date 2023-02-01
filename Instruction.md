@@ -1,0 +1,7 @@
+An instruction is a basic unit of code in a computer program that specifies an operation for the computer's central processing unit (CPU) to perform. Instructions are executed in sequence by the CPU, and are used to carry out various operations, such as reading and writing data, performing arithmetic and logical operations, and controlling the flow of execution within a program.
+
+Instructions in a computer program are written in machine language, a binary code that is specific to a particular computer architecture and that can be executed directly by the CPU. Each instruction in machine language corresponds to a specific operation that the CPU can perform, such as loading data from memory into a register, performing a mathematical operation, or jumping to a different location in the program.
+
+Instructions are typically organized into a sequence of instructions, known as a program or a process, that specify a series of operations for the CPU to perform in order to accomplish a particular task. When a program is executed, the CPU fetches and executes each instruction in sequence, performing the specified operations and updating the state of the program as it goes.
+
+The instruction set architecture (ISA) of a computer defines the set of available instructions that can be executed by the CPU, as well as the format and encoding of those instructions. The ISA is a fundamental aspect of a computer's architecture and determines the types of operations that can be performed by the CPU, as well as the performance and efficiency of the computer.
