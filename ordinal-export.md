@@ -1,0 +1,7 @@
+An ordinal export is a type of function export in a dynamic-link library (DLL) file in the Microsoft Windows operating system. Ordinal exports are a way of exporting functions from a DLL by assigning each function a unique number, called an ordinal, rather than a name.
+
+When a program calls a function in a DLL, it typically specifies the name of the function it wants to call. However, in some cases, a program may only know the ordinal of the function it wants to call. For example, older software that was written before the advent of name exports in Windows may use ordinal exports.
+
+Ordinal exports are typically used for performance reasons, as they can be loaded and called faster than named exports. However, they also have disadvantages, such as the lack of readability, making it difficult to understand which function is being called, and the lack of compatibility with other operating systems, which do not support ordinal exports.
+
+To create an ordinal export in a DLL, a programmer must specify the ordinal of the function when defining the function in the source code, and then use a tool, such as Microsoft's link.exe, to generate the DLL. When the DLL is loaded by a program, the operating system uses the ordinal to identify the function and call it by its ordinal number.
