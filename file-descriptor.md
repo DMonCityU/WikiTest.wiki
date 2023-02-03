@@ -1,0 +1,7 @@
+A file descriptor is a unique identifier that is assigned by an operating system to represent an open file or other I/O resource, such as a [network socket](https://github.com/DMonCityU/WikiTest/wiki/network-socket), [pipe](https://github.com/DMonCityU/WikiTest/wiki/pipe), or [terminal](https://github.com/DMonCityU/WikiTest/wiki/terminal). It is used by a process to refer to the resource and to perform input/output (I/O) operations on it.
+
+In Unix-like systems, file descriptors are represented as small positive integers. Standard I/O streams, such as [stdin](https://github.com/DMonCityU/WikiTest/wiki/stdin), [stdout](https://github.com/DMonCityU/WikiTest/wiki/stdout), and [stderr](https://github.com/DMonCityU/WikiTest/wiki/stderr), are assigned specific file descriptors by convention: 0 for stdin, 1 for stdout, and 2 for stderr.
+
+A process can use the dup function to duplicate an existing file descriptor to a new file descriptor number. The process can then close the original file descriptor and use the new file descriptor to access the same resource. This allows a process to redirect its I/O to different resources, for example, redirecting stdout to a file instead of to the terminal.
+
+In general, file descriptors provide a way for processes to access and manipulate I/O resources in a unified and consistent manner, independent of the type of resource and the underlying system.
