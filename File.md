@@ -1,0 +1,1 @@
+A file is a collection of data stored on a computer storage device in a specific format and structure, organized in a way that can be retrieved and processed by an operating system or application. There are different types of files, such as text files, image files, audio files, video files, and more. The type of file determines the structure and content of the data stored in it.
