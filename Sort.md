@@ -1,0 +1,5 @@
+sort is a Unix command-line utility used to sort the lines of a text file and display the results on the standard output. By default, sort sorts the lines in lexicographic order, but various options are available to control the sort order, such as sorting in reverse order, sorting on a specific field or column, and comparing numerical values instead of strings.
+
+sort can sort a file in place, replacing the original file with the sorted version, or write the sorted output to a new file. The sort command can also sort the input from other commands via a pipe, allowing it to be used in conjunction with other commands to manipulate and analyze data.
+
+sort has a number of options for controlling the sort order and behavior, including options for specifying the sort field, the sort direction, the sorting method, and the treatment of special characters.
