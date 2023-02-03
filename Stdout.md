@@ -6,4 +6,4 @@ For example, the following command will display the contents of a file named "fi
 
 cat file.txt
 
-The output of the [cat]((https://github.com/DMonCityU/WikiTest/wiki/Cat) command is written to stdout, which is directed to the terminal by default. The contents of the file will be displayed on the screen.
+The output of the [cat](https://github.com/DMonCityU/WikiTest/wiki/Cat) command is written to stdout, which is directed to the terminal by default. The contents of the file will be displayed on the screen.
