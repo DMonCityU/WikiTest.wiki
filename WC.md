@@ -1,0 +1,5 @@
+wc is a Unix command-line utility that is used to count the number of lines, words, and characters in a text file. The output of wc is the number of lines, words, and characters in the input, separated by spaces. The options of wc allow the user to specify which of these counts to display.
+
+wc can process input from a file or from the standard input, which allows it to be used in combination with other Unix commands, such as [grep](https://github.com/DMonCityU/WikiTest/wiki/Grep), [sort](https://github.com/DMonCityU/WikiTest/wiki/Sort), and [uniq](https://github.com/DMonCityU/WikiTest/wiki/Uniq), to manipulate and analyze data.
+
+wc is a simple but powerful tool that is often used in shell scripts and pipelines to perform text analysis and manipulation tasks. The wc command is also available on many other operating systems, including macOS and Windows, with similar functionality.
