@@ -1,0 +1,5 @@
+grep is a Unix command-line utility that is used to search for patterns in text files. It stands for "global regular expression print" and is a powerful tool for searching for specific lines of text in one or more files. grep searches for a given pattern in the input, which can be a file or the output of another command, and outputs any lines that match the pattern.
+
+The pattern can be a simple string or a more complex regular expression, and grep has several options for controlling the search, including options for matching case, searching recursively in directories, and displaying line numbers.
+
+grep is often used in combination with other Unix commands, such as sort and uniq, to manipulate and analyze data. It is also used for log file analysis, for searching for specific text in a codebase, and for many other purposes.
