@@ -1,0 +1,7 @@
+A rainbow table is a pre-computed table of hashes used to crack passwords. It is an optimization of a dictionary attack and is used to find the original plain text password that corresponds to a given hash.
+
+Rainbow tables work by precomputing hashes of common passwords, and storing them in a large table. When attempting to crack a password, the attacker first checks the rainbow table to see if the hash of the password they are trying to crack is present. If the hash is present, the attacker can then look up the corresponding [plain text](https://github.com/DMonCityU/WikiTest/wiki/plain-text) password in the table.
+
+Rainbow tables are more efficient than dictionary attacks because they only need to compute the hashes once and store them in a table, rather than computing the hashes each time a password is tried. This can make rainbow table attacks much faster and more effective than [dictionary attacks](https://github.com/DMonCityU/WikiTest/wiki/dictionary-attack), especially when the passwords being cracked are simple or common.
+
+Rainbow tables are often used by attackers to crack passwords that have been hashed with weak algorithms, such as [MD5](https://github.com/DMonCityU/WikiTest/wiki/MD5) or [SHA-1](https://github.com/DMonCityU/WikiTest/wiki/SHA-1), or to crack passwords that have been hashed without sufficient [salt](https://github.com/DMonCityU/WikiTest/wiki/salt). To defend against rainbow table attacks, it is important to use strong, modern password hashing algorithms and to use unique, random salts for each password.
