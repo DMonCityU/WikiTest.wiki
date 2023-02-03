@@ -1,1 +1,3 @@
 WSL stands for Windows Subsystem for Linux, it is a compatibility layer for running Linux binary executables on Microsoft Windows. It allows users to run Linux distributions like Ubuntu, Debian, and Kali on Windows, providing a native Linux experience with access to the full Linux file system. It's integrated with the Windows environment, making it easy to work with files and applications on both platforms.
+
+https://learn.microsoft.com/en-us/windows/wsl/install
