@@ -13,3 +13,5 @@ Elements:
 [Uniq](https://github.com/DMonCityU/WikiTest/wiki/Uniq)
 
 [Wc](https://github.com/DMonCityU/WikiTest/wiki/Wc)
+
+Back to [Log Analysis](https://github.com/DMonCityU/WikiTest/wiki/Log-Analysis)
