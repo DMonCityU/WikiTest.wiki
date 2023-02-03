@@ -1,0 +1,1 @@
+In a Unix-like operating system, the last command can be repeated by using the up arrow key to access the command history, and then executing the desired command using the enter key. In the bash shell, you can also use the "!!" command to repeat the last command. In other shells, you may use other methods to repeat the last command.
