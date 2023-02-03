@@ -7,3 +7,7 @@ SQLite is written in the C programming language and provides a simple, easy-to-u
 SQLite stores its data in a single file on disk, making it easy to backup and transfer the database. The database can be accessed by multiple applications at the same time, and SQLite provides concurrency control to ensure that multiple users can access the data in a safe and consistent manner.
 
 In summary, SQLite is a software library that implements a self-contained, serverless, transactional SQL database engine, designed for use as an embedded database in other applications. It is known for its simplicity, reliability, and small footprint, making it a popular choice for use in resource-constrained environments.
+
+---
+
+SQLite can be viewed/edited in an appropriate application such as https://sqliteviewer.app/
