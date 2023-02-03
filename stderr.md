@@ -1,4 +1,4 @@
-stderr (Standard Error) is a [stream](https://github.com/DMonCityU/WikiTest/wiki/stream) in Unix-like operating systems that is used to output error messages and other diagnostic information. It is one of the standard I/O streams, along with stdin (Standard Input) and stdout (Standard Output).
+stderr (Standard Error) is a [stream](https://github.com/DMonCityU/WikiTest/wiki/stream) in Unix-like operating systems that is used to output error messages and other diagnostic information. It is one of the standard [I/O streams](https://github.com/DMonCityU/WikiTest/wiki/IO-stream), along with stdin (Standard Input) and stdout (Standard Output).
 
 By convention, stderr is assigned file descriptor number 2, and it is typically connected to the terminal or console where the process is running.
 
