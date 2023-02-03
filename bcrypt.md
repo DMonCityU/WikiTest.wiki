@@ -1,0 +1,7 @@
+Bcrypt is a password hashing function that is designed to be slow and computationally expensive, making it more resistant to brute-force attacks. It was introduced in 1999 as a more secure alternative to traditional encryption algorithms, such as the Data Encryption Standard ([DES](https://github.com/DMonCityU/WikiTest/wiki/DES)) or the [MD5](https://github.com/DMonCityU/WikiTest/wiki/MD5) [hash function](https://github.com/DMonCityU/WikiTest/wiki/hash-function).
+
+In a bcrypt implementation, a random [salt](https://github.com/DMonCityU/WikiTest/wiki/salt) is generated and combined with the [plaintext](https://github.com/DMonCityU/WikiTest/wiki/plaintext) password before it is [hashed](https://github.com/DMonCityU/WikiTest/wiki/hash). The salt is then stored along with the hash in a [database](https://github.com/DMonCityU/WikiTest/wiki/database). When a user enters their password, the system combines the entered password with the stored salt and hashes the result. The system then compares the generated hash to the stored hash. If the two hashes match, the user is authenticated.
+
+The cost factor of bcrypt can be adjusted to make the hashing process slower, providing additional protection against brute-force attacks. The cost factor determines the number of iterations of the underlying key derivation function that is used by bcrypt. A higher cost factor means more iterations and therefore a slower hashing process.
+
+Bcrypt is widely used for password storage and is considered to be one of the most secure password hashing functions available today.
