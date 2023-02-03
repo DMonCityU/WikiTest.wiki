@@ -1,0 +1,7 @@
+A network socket is a endpoint of a two-way communication link between programs running on a network. It is a combination of an [IP address](https://github.com/DMonCityU/WikiTest/wiki/IP-address) and a [port](https://github.com/DMonCityU/WikiTest/wiki/port) number that identifies a specific [process](https://github.com/DMonCityU/WikiTest/wiki/process) or [service](https://github.com/DMonCityU/WikiTest/wiki/service) on a computer, and is used to send and receive data over a network.
+
+A socket can be thought of as a virtual representation of a network connection, and it allows two programs running on different computers to communicate with each other over the network.
+
+Sockets provide a standard interface for network communication, allowing programs to send and receive data using the same set of commands, regardless of the underlying network protocols. This makes it easy for programs to communicate over different types of networks, including the Internet, without having to know the details of the underlying network technology.
+
+Sockets are widely used in computer networking and are an important concept in many areas, including client-server applications, peer-to-peer communication, and real-time communication.
