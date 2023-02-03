@@ -1,0 +1,5 @@
+A brute force attack is a type of cyber attack where an attacker tries every possible combination of characters, symbols, and numbers to crack a password or decrypt an encrypted file. The goal is to find the correct password by trying all possible combinations until the correct one is found.
+
+Brute force attacks can be automated and can run quickly through millions or billions of possible combinations in a short period of time. The success of a brute force attack depends on several factors, including the length and complexity of the password, the processing power of the attacker's computer, and the time and resources available to the attacker.
+
+Brute force attacks are often used to crack weak or easily guessable passwords, and are becoming more sophisticated with advances in technology. To counter brute force attacks, it is recommended to use strong and complex passwords, regularly change passwords, and use multi-factor authentication where possible. Additionally, security measures such as rate limiting and IP blocking can also help prevent brute force attacks from being successful.
