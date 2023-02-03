@@ -11,4 +11,5 @@ In summary, SQLite is a software library that implements a self-contained, serve
 ---
 
 SQLite can be viewed/edited in an appropriate application such as https://sqliteviewer.app/
+
 Timestamps may be in [Epoch time](https://github.com/DMonCityU/WikiTest/wiki/Epoch-time).
