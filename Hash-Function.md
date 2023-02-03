@@ -2,7 +2,7 @@ A hash function is a mathematical function that takes in an input (or "message")
 
 Data Integrity Verification: Hash functions can be used to verify the integrity of a message or a file by comparing the hash of the original data with the hash of the received data. If the hashes are the same, the data has not been altered in transit.
 
-Password Hashing: Hash functions are often used to store passwords securely. Instead of storing the plaintext password, the hash of the password is stored in a database. When a user attempts to log in, the entered password is hashed and compared to the stored hash. If the hashes match, the user is authenticated.
+Password Hashing: Hash functions are often used to store passwords securely. Instead of storing the plaintext password, the hash of the password is stored in a database. When a user attempts to log in, the entered password is hashed and compared to the stored [hash](https://github.com/DMonCityU/WikiTest/wiki/hash). If the hashes match, the user is [authenticated](https://github.com/DMonCityU/WikiTest/wiki/Authentication).
 
 Indexing Data: Hash functions can be used to index large amounts of data for efficient searching and retrieval.
 
