@@ -2,4 +2,4 @@ uniq is a Unix command-line utility that is used to eliminate duplicate lines fr
 
 uniq operates on a sorted file and assumes that duplicate lines are adjacent. If the input file is not sorted, the sort command can be used to [sort](https://github.com/DMonCityU/WikiTest/wiki/Sort) the file before processing it with uniq.
 
-uniq has several options, including -c, which adds a count of the number of times each unique line appears in the file, and -d, which only outputs the duplicate lines. The uniq command is often used in combination with other commands, such as sort and grep, to manipulate and analyze data.
+uniq has several options, including -c, which adds a count of the number of times each unique line appears in the file, and -d, which only outputs the duplicate lines. The uniq command is often used in combination with other commands, such as sort and [grep](https://github.com/DMonCityU/WikiTest/wiki/Grep), to manipulate and analyze data.
