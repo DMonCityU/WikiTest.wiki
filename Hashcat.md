@@ -1,0 +1,5 @@
+Hashcat is a popular, open-source [password cracking](https://github.com/DMonCityU/WikiTest/wiki/password-cracking) tool that uses brute force and dictionary attacks to recover passwords from various types of hashes. It is widely used by security researchers, penetration testers, and IT professionals to test the strength of passwords and identify vulnerabilities in their systems.
+
+Hashcat supports a wide range of hash algorithms, including MD5, SHA1, SHA256, and others, and can be run on GPUs for faster processing. It can also be used in combination with other tools and techniques, such as wordlists and rules, to increase the chances of cracking a password.
+
+Hashcat is available for various operating systems, including Windows, Linux, and macOS, and is widely regarded as one of the fastest and most powerful password cracking tools available. However, it is important to note that using Hashcat for malicious purposes, such as cracking passwords without authorization, is illegal and unethical.
