@@ -1,0 +1,7 @@
+Kernel mode is a privileged mode of operation in a computer system where the operating system kernel has complete control over the system's resources. In kernel mode, the operating system has direct access to all hardware, memory, and system resources, and is not subject to the same limitations as user mode programs.
+
+In contrast, [user mode](https://github.com/DMonCityU/WikiTest/wiki/user-mode) is a non-privileged mode where applications and other user-level programs run. User mode programs have limited access to system resources and are protected from one another by the operating system.
+
+The distinction between kernel mode and user mode is an important aspect of computer security, as it helps prevent applications and other user-level programs from interfering with the operation of the system or compromising its security.
+
+Kernel mode is typically used for low-level tasks that require direct access to the system's hardware and resources, such as device drivers, system calls, and interrupt handlers. Programs running in kernel mode have full control over the system, and therefore must be carefully designed and tested to prevent security vulnerabilities and other types of system problems.
