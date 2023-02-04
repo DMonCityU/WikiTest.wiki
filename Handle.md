@@ -1,0 +1,7 @@
+A handle is a numerical identifier that refers to an object in the operating system. In the context of a process, a handle refers to an open instance of a file, a network connection, a device, or any other resource that is managed by the operating system.
+
+A handle is assigned by the operating system when a process opens a resource, and it is used by the process to refer to that resource in subsequent operations. For example, when a process opens a file, the operating system creates a handle for the file and returns the handle to the process. The process can then use the handle to read from, write to, or modify the file.
+
+Handles are important because they allow processes to interact with resources in a way that is independent of their actual names or locations. This allows processes to share resources and communicate with each other, even if they are running in different [memory space](https://github.com/DMonCityU/WikiTest/wiki/memory-space)s or on different computers.
+
+[Process Explorer](https://github.com/DMonCityU/WikiTest/wiki/Process-Explorer), a tool developed by Microsoft, allows you to view the handles that are associated with each process running on a Windows system. This can be useful for diagnosing issues with processes, applications, and the operating system itself, as well as for understanding the resources that are being used by a process.
