@@ -2,8 +2,8 @@ Memory space refers to the portion of a computer's memory (RAM) that is assigned
 
 The memory space of a process is divided into several regions, including:
 
-[Code segment](https://github.com/DMonCityU/WikiTest/wiki/Code-segment): Contains the instructions that are executed by the process
-.
+[Code segment](https://github.com/DMonCityU/WikiTest/wiki/Code-segment): Contains the instructions that are executed by the process.
+
 [Data segment](https://github.com/DMonCityU/WikiTest/wiki/Data-segment): Contains the global and static variables that are used by the process.
 
 [Stack](https://github.com/DMonCityU/WikiTest/wiki/Stack): Contains the [function call frame](https://github.com/DMonCityU/WikiTest/wiki/function-call-frame)s and temporary data that is used by the process.
