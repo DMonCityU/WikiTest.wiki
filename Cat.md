@@ -1,5 +1,3 @@
-![](https://images.app.goo.gl/BW54bSbhApS61jU9A)
-
 cat is a command-line utility in Unix-like operating systems used to concatenate and display the contents of files on the [terminal](https://github.com/DMonCityU/WikiTest/wiki/Terminal). The name "cat" is derived from "concatenate".
 
 The basic usage of cat is to specify one or more file names as arguments, and cat will display the contents of each file in the order in which they are specified. For example:
