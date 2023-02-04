@@ -1,0 +1,7 @@
+Regshot is a free and open-source tool that is used to capture and compare the Windows registry before and after changes have been made. This can be useful for identifying changes made by software installations, system updates, or other activities that modify the [registry](https://github.com/DMonCityU/WikiTest/wiki/registry).
+
+Regshot creates a snapshot of the registry by creating a backup of all the keys and values within the registry. After changes have been made, a second snapshot is taken, and the two snapshots are compared to identify any differences. The results of the comparison can be saved as a report, which can be used to track changes to the registry over time.
+
+Regshot is often used by software developers and system administrators to test software installations and identify potential issues that may arise from changes to the registry. It can also be useful for troubleshooting problems with the operating system or with individual applications.
+
+Regshot is a portable tool, which means it does not require installation and can be run directly from a USB drive or other removable media. It is compatible with various versions of Windows, including Windows XP, Vista, 7, 8, and 10.
