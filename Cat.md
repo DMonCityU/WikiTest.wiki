@@ -1,4 +1,4 @@
-[https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.vecteezy.com%2Fvector-art%2F3726462-illustration-colorful-cat-with-pop-art-style&psig=AOvVaw3Ccrt1FYtNunr7kH39kaUo&ust=1675559419151000&source=images&cd=vfe&ved=0CA8QjRxqFwoTCJC8_7HX-vwCFQAAAAAdAAAAABAI
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.vecteezy.com%2Fvector-art%2F3726462-illustration-colorful-cat-with-pop-art-style&psig=AOvVaw3Ccrt1FYtNunr7kH39kaUo&ust=1675559419151000&source=images&cd=vfe&ved=0CA8QjRxqFwoTCJC8_7HX-vwCFQAAAAAdAAAAABAI)
 
 cat is a command-line utility in Unix-like operating systems used to concatenate and display the contents of files on the [terminal](https://github.com/DMonCityU/WikiTest/wiki/Terminal). The name "cat" is derived from "concatenate".
 
