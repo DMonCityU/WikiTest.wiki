@@ -7,6 +7,6 @@ Click File > Export in the Registry Editor menu.
 In the Export Registry File window, select a location to save the backup file, and enter a descriptive name for the backup file, such as "Registry Backup".
 Make sure the option "All" is selected in the "Export range" section.
 Click the Save button to create the backup.
-It is recommended to backup the registry regularly, especially before making any changes to the registry, such as installing new software, updating the operating system, or changing system settings. When restoring the registry, it is important to use the correct backup file for the version of Windows you are using, and to restart the computer after restoring the registry.
+It is recommended to backup the registry regularly, especially before making any changes to the registry, such as installing new software, updating the operating system, or changing system settings. When [restoring the registry](https://github.com/DMonCityU/WikiTest/wiki/restoring-the-registry), it is important to use the correct backup file for the version of Windows you are using, and to restart the computer after restoring the registry.
 
 Note: The registry is a critical component of the Windows operating system, and modifying the registry can have serious consequences. Before making any changes to the registry, it is recommended to consult an expert or to use caution and follow instructions carefully.
