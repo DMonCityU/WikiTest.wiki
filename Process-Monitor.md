@@ -1,0 +1,9 @@
+Process Monitor is a powerful system monitoring tool developed by Microsoft's Sysinternals group. It is used to monitor the activity of processes, services, and file system and registry activity in real-time on Windows-based systems.
+
+Process Monitor can display a wide range of information about the activity of the system, including file system and [registry](https://github.com/DMonCityU/WikiTest/wiki/registry) activity, network activity, process and [thread](https://github.com/DMonCityU/WikiTest/wiki/thread) activity, and profile information. This information can be filtered and sorted in a variety of ways to help identify potential issues or performance bottlenecks.
+
+Process Monitor is a popular tool among system administrators and IT professionals because it provides a wealth of information about the activity of a Windows-based system. It can be used to troubleshoot problems with [applications](https://github.com/DMonCityU/WikiTest/wiki/application), [services](https://github.com/DMonCityU/WikiTest/wiki/service), or system performance, and it can also be used to monitor changes made by [malware](https://github.com/DMonCityU/WikiTest/wiki/malware) or other malicious software.
+
+Process Monitor is highly configurable and can be used in a variety of different ways, depending on the needs of the user. It can be used as a standalone application, or it can be integrated into other tools, such as network analyzers or security software, to provide even more detailed information about system activity.
+
+Overall, Process Monitor is a powerful tool that can help system administrators and IT professionals diagnose and solve a wide range of problems on Windows-based systems.
