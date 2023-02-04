@@ -1,3 +1,5 @@
+https://github.com/DMonCityU/WikiTest/wiki/Dynamic-Link-Library-(DLL)
+
 DLL stands for Dynamic Link Library. In Windows, a DLL is a library of code that can be executed by multiple programs simultaneously. A DLL is a binary file that contains functions, data, and resources that can be shared among multiple applications.
 
 DLLs are used to implement a modular architecture in software development, where different parts of the code can be packaged into separate DLL files and loaded into memory only when they are needed. This reduces the memory footprint of each individual application and allows for more efficient sharing of code and resources among multiple applications.
