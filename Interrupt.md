@@ -1,0 +1,5 @@
+An interrupt is a signal to the processor that stops the current execution of instructions and transfers control to a specific [routine](https://github.com/DMonCityU/WikiTest/wiki/routine), known as an [interrupt handler](https://github.com/DMonCityU/WikiTest/wiki/interrupt-handler). Interrupts are used to handle events or exceptions that require immediate attention, such as a timer event, a keyboard input, or an [error condition](https://github.com/DMonCityU/WikiTest/wiki/error-condition).
+
+Interrupts provide a way for devices, such as keyboards and mouse, to request service from the processor, and for the operating system to respond to various system events and manage resources. When an interrupt occurs, the processor saves its current state, including the values of its registers and the program counter, and begins executing the interrupt handler. After the handler has completed, the processor resumes its normal execution, using the saved state to pick up where it left off.
+
+Interrupts are an essential part of the computer architecture, and they play a key role in managing system resources and responding to events in the system.
