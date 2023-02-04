@@ -1,0 +1,7 @@
+Raw file access refers to the ability to access and manipulate the contents of a file without using a file system or application-specific data structures. Instead, raw file access reads and writes the file as a sequence of bytes, without any interpretation of the data contained within the file.
+
+Raw file access is often used for low-level file operations, such as copying and imaging, where the file system and file format may not be known or may be irrelevant. For example, when creating a [disk image](https://github.com/DMonCityU/WikiTest/wiki/disk-image), a raw file access program would read the entire contents of a disk, including the file system data and free space, and write the contents to a new file.
+
+Raw file access can also be useful for file recovery operations, where the file system or file format may be damaged or corrupted. By reading the file directly, rather than through the file system, it may be possible to recover some or all of the data contained within the file.
+
+It is important to note that raw file access bypasses many of the security and data protection mechanisms provided by the file system and operating system, and can result in data loss or corruption if not used carefully. Raw file access should only be used by experienced professionals, and with a clear understanding of the risks involved.
