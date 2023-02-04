@@ -1,0 +1,7 @@
+File I/O (Input/Output) is the process of reading from and writing to files on a computer system. File I/O is a fundamental operation in many computer applications, as it allows programs to persistently store and retrieve data on disk.
+
+In most programming languages, file I/O is performed using a set of built-in functions or libraries. For example, in C programming, the standard I/O library provides functions such as [fopen](https://github.com/DMonCityU/WikiTest/wiki/fopen)(), [fread](https://github.com/DMonCityU/WikiTest/wiki/fread)(), [fwrite](https://github.com/DMonCityU/WikiTest/wiki/fwrite)(), and [fclose](https://github.com/DMonCityU/WikiTest/wiki/fclose)() for performing file I/O operations. In Python, the built-in open() function is used for reading and writing files.
+
+File I/O operations can be performed in binary or text mode. Binary mode is used to read and write binary data, such as images or executable files, without any modification to the data. Text mode is used to read and write text files, such as text documents or source code, and typically performs operations such as line ending conversions and character encoding conversions.
+
+File I/O is an important aspect of system programming and software development, as it is used to store and retrieve data in many applications. Proper handling of file I/O is important to ensure that data is stored and retrieved correctly and to prevent data loss or corruption due to disk I/O errors.
