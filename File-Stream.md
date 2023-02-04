@@ -1,0 +1,7 @@
+A file stream is a sequence of bytes that can be read from or written to a file. In C programming, file streams are represented by a FILE data type and are manipulated using a set of standard I/O library functions, such as fopen(), fread(), fwrite(), and fclose().
+
+File streams allow programs to read and write data to files in a structured and efficient manner. When a file stream is opened, it is associated with a file on disk, and the file stream provides a buffer that can be used to read or write data in chunks. This can help to improve the performance of file I/O operations, as reading or writing large amounts of data can be done in a single [I/O operation](https://github.com/DMonCityU/WikiTest/wiki/IO-operation), rather than many small ones.
+
+File streams can be opened in different modes, such as text or binary mode, which determine how the data is processed and stored. For example, in [text mode](https://github.com/DMonCityU/WikiTest/wiki/text-mode), line endings and character encoding conversions may be performed, while in binary mode, the data is stored and retrieved exactly as it is.
+
+When a file stream is no longer needed, it should be closed using [fclose](https://github.com/DMonCityU/WikiTest/wiki/fclose)(). This frees up any resources associated with the file stream, such as system file descriptors and memory buffers, and ensures that any changes to the file are properly saved to disk.
