@@ -1,0 +1,7 @@
+A Security Identification Number (SID) is a unique identifier that is assigned to every user, group, and computer account in a Microsoft Windows operating system. The SID is used to identify objects in the system, such as users and groups, and to control access to resources and perform security-related operations, such as granting or denying permissions.
+
+In Windows, the SIDs are stored in the security databases, such as the Security Account Manager ([SAM](https://github.com/DMonCityU/WikiTest/wiki/SAM)) or [Active Directory](https://github.com/DMonCityU/WikiTest/wiki/Active-Directory), and are used by the operating system to control access to resources, such as files, folders, and registry keys, and to enforce security policies.
+
+The SID is generated dynamically when a user or group is created, and it is unique within the domain or local computer. It cannot be changed or deleted, and it is used as the primary identifier for objects in the [security database](https://github.com/DMonCityU/WikiTest/wiki/security-database).
+
+In security contexts, SIDs are useful for tracking and auditing access to resources, and for investigating security incidents, as they provide a way to identify the user or group that performed a specific action, such as accessing a file or modifying the registry.
