@@ -1,0 +1,9 @@
+An I/O (Input/Output) operation is any operation that transfers data to or from a computer system. I/O operations are performed using various input and output devices, such as keyboards, mice, displays, disk drives, and network interfaces.
+
+I/O operations can be performed using different techniques, including interrupt-driven I/O, polling-based I/O, and direct memory access (DMA). Interrupt-driven I/O is the most commonly used technique, where the device generates an interrupt request to the processor to signal that it needs to transfer data. The processor stops its current task and handles the interrupt, performing the I/O operation and then returning to the task it was previously executing.
+
+Polling-based I/O involves the processor checking the status of an I/O device periodically to determine if it is ready to transfer data. This technique is less efficient than interrupt-driven I/O, as the processor must spend time repeatedly checking the status of the device, rather than performing other tasks.
+
+DMA is a technique where the I/O device can transfer data directly to or from memory, without involving the processor. This allows the processor to continue executing other tasks while the I/O operation is in progress.
+
+I/O operations are a fundamental aspect of computer systems and are used in many different applications, such as reading and writing files, receiving and transmitting network data, and displaying information on a screen. Proper handling of I/O operations is important to ensure that data is transferred correctly and to prevent data loss or corruption due to device or system errors.
