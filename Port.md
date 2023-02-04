@@ -1,0 +1,5 @@
+A port is a communication endpoint in a computer's operating system. In networking, a port is an endpoint for network communication and is used to identify a specific process or service on a particular device.
+
+Each port has a unique number, called a port number, which is used to distinguish it from other ports and to direct incoming network traffic to the correct process or service. Commonly used port numbers are assigned by the Internet Assigned Numbers Authority ([IANA](https://github.com/DMonCityU/WikiTest/wiki/IANA)) and include well-known ports such as 80 ([HTTP](https://github.com/DMonCityU/WikiTest/wiki/HTTP)) and 443 ([HTTPS](https://github.com/DMonCityU/WikiTest/wiki/HTTPS)).
+
+In computer security, the concept of open and closed ports is important, as open ports can indicate potential vulnerabilities and attack surfaces for an attacker. An open port is a port that is listening for incoming network connections and is available for use, while a closed port is not accepting incoming connections. An organization's security strategy should aim to minimize the number of open ports on its systems in order to reduce the potential attack surface.
