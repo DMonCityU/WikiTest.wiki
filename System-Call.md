@@ -1,0 +1,7 @@
+A system call is a request made by a user-level program to the operating system to perform a specific system-level task. The operating system provides a set of system calls that allow programs to request services such as [file I/O](https://github.com/DMonCityU/WikiTest/wiki/file-IO), [process creation](https://github.com/DMonCityU/WikiTest/wiki/process-creation), and [memory allocation](https://github.com/DMonCityU/WikiTest/wiki/memory-allocation).
+
+System calls are typically made by executing a [software interrupt](https://github.com/DMonCityU/WikiTest/wiki/software-interrupt) or by using a special [instruction](https://github.com/DMonCityU/WikiTest/wiki/instruction) that transfers control to the operating system. The operating system then performs the requested service and returns control to the calling program.
+
+System calls are an important feature of the operating system, as they provide a well-defined and standardized interface for programs to access system-level resources and services. By using system calls, programs can be written in a platform-independent manner, and are less likely to be affected by changes to the underlying hardware or operating system.
+
+System calls are a key component of the operating system's security model, as they provide a way for the operating system to enforce security policies and control access to system resources. The operating system can implement security checks and authorization procedures in the system call handler to prevent unauthorized access or abuse of system resources.
