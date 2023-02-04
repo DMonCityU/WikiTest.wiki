@@ -1,1 +1,7 @@
 An alternate data stream (ADS) is a feature of the [NTFS](https://github.com/DMonCityU/WikiTest/wiki/NTFS) file system that allows multiple data streams to be associated with a single file. Each stream is a separate data sequence that can contain information different from the main file's data. ADS can be used to store additional metadata, security information, or other data related to a file, while keeping it separate from the file's actual content. For example, the [Zone Identifier information](https://github.com/DMonCityU/WikiTest/wiki/Zone-Identifier-information) used by Internet Explorer to specify the security level of a file is stored as an ADS. In most cases, the presence of ADS is not visible in standard file explorer applications, and users may not be aware of the additional data associated with a file. However, ADS can be accessed and manipulated using specialized tools or programming interfaces.
+
+---
+
+What do you mean by "data stream" in the context of alternate data streams?
+
+In the context of alternate data streams, a data stream refers to a separate data block stored within a file that can contain additional information or metadata that is separate from the main data of the file. Alternate data streams were introduced in the NTFS file system and allow multiple data streams to be associated with a single file, with each stream being accessed independently of the other streams and the main file data. These streams can be used for various purposes, including storing metadata, hidden data, or alternate versions of a file.
