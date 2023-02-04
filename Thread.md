@@ -1,0 +1,9 @@
+A thread, in computer science, is a unit of processing that can be scheduled and executed independently within a process. A process can contain multiple threads, and each thread can run in parallel with other threads within the same process.
+
+A thread has its own execution context, which includes its own [program counter](https://github.com/DMonCityU/WikiTest/wiki/program-counter), [stack](https://github.com/DMonCityU/WikiTest/wiki/stack), and [set of registers](https://github.com/DMonCityU/WikiTest/wiki/set-of-registers). This allows each thread to execute its own code and manage its own data separately from other threads in the same process. This is different from a [process](https://github.com/DMonCityU/WikiTest/wiki/process), which has its own [memory space](https://github.com/DMonCityU/WikiTest/wiki/memory-space), [system resources](https://github.com/DMonCityU/WikiTest/wiki/system-resource), and [execution context](https://github.com/DMonCityU/WikiTest/wiki/execution-context).
+
+Threads are used to improve the performance and responsiveness of applications. For example, in a GUI application, one thread can be responsible for handling user input, while another thread can be responsible for rendering the graphics. In a networked application, one thread can be responsible for listening for incoming connections, while another thread can be responsible for sending and receiving data.
+
+The use of threads can simplify the design and implementation of applications, since each thread can be treated as a separate entity. However, it can also increase the complexity of the application, since threads must be synchronized and coordinated to ensure that they don't interfere with each other.
+
+In general, the use of threads is a powerful tool for improving the performance and responsiveness of applications. It allows multiple tasks to be executed simultaneously, which can lead to significant improvements in application performance and responsiveness.
