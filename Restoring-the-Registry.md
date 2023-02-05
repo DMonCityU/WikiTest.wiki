@@ -1,4 +1,4 @@
-Restoring the [registry](https://github.com/DMonCityU/WikiTest/wiki/registry) in Windows is the process of reverting the registry back to a previous state, using a backup of the registry. This can be useful in case of a system failure, corruption, or unintended changes to the registry that cause issues with the operating system or applications.
+Restoring the [registry](https://github.com/DMonCityU/WikiTest/wiki/registry) in Windows is the process of reverting the registry back to a previous state, using a backup of the registry. This can be useful in case of a system failure, corruption, or unintended changes to the registry that cause issues with the operating system or [applications](https://github.com/DMonCityU/WikiTest/wiki/applications).
 
 Here are the steps to restore the registry in Windows:
 
