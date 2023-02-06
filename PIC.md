@@ -19,3 +19,5 @@ PIC is a technique used in computer programming to make machine code position in
 Therefore, PIC can be used in combination with ASLR to increase the security of a process. By making the code position independent, it can be relocated to any memory address without modification, which makes it more difficult for attackers to predict the locations of key structures in memory.
 
 In summary, while PIC is not a requirement for ASLR, it can be beneficial in increasing the security of a system when used in combination with ASLR.
+
+*I believe the above repetition may be a result of limited topical sources or verbatim quotation from a single source.
