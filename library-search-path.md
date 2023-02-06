@@ -1,0 +1,5 @@
+A library search path is a list of directories that the operating system uses to locate libraries when a program is run. When a program is executed, the system searches the directories in the library search path for libraries that are required by the program. If a library is found in one of the directories, it is loaded and linked to the program so that the program can use its functions.
+
+The library search path can be specified in a number of ways, depending on the operating system and the program. On some systems, the library search path can be specified in the environment variables, while on others it can be specified as a command line option when the program is run. Some systems also allow the library search path to be specified in the program binary itself, using a technique called "rpath".
+
+The library search path is an important aspect of the dynamic linking process, as it determines which libraries a program uses when it is executed. Setting the library search path correctly is essential to ensuring that programs run correctly, especially when multiple versions of a library are installed on the system.
