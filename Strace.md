@@ -7,6 +7,7 @@ strace ./hello
 
 [brk](https://github.com/DMonCityU/WikiTest/wiki/brk)(NULL) 
                               = 0x561308b3e000
+
 [arch_prctl](https://github.com/DMonCityU/WikiTest/wiki/arch_prctl)(0x3001 /* ARCH_??? */, 0x7ffdf4ef8700) = -1 EINVAL (Invalid argument)
 
 [access](https://github.com/DMonCityU/WikiTest/wiki/access)("/etc/ld.so.preload", R_OK)      = -1 ENOENT (No such file or directory)
