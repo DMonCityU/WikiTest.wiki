@@ -1,0 +1,7 @@
+A canary is a security mechanism used in computer programming to detect and prevent stack buffer overflow attacks. A stack buffer overflow occurs when a program writes more data to a buffer on the stack than the buffer is capable of holding, causing adjacent memory locations on the stack to be overwritten. This can lead to the program crashing or to arbitrary code being executed.
+
+A canary is a small piece of data, such as a random value or a predefined constant, that is placed before the buffer on the stack. When the program writes to the buffer, it first checks the value of the canary. If the canary has been overwritten, it indicates that the buffer has overflowed and that the program has potentially been compromised.
+
+The canary provides a mechanism for the program to detect a stack buffer overflow and take appropriate action, such as terminating the program or returning control to a safer part of the code. This can help prevent the attacker from successfully executing arbitrary code or compromising the program in other ways.
+
+In summary, the canary is a security mechanism used to detect and prevent stack buffer overflow attacks by checking for changes to a small piece of data placed on the stack before the buffer. If the canary has been overwritten, it indicates that the buffer has overflowed and that the program has potentially been compromised.
