@@ -1,0 +1,7 @@
+The Local Security Authority Subsystem Service (LSASS) is a critical component of the Windows operating system that provides secure authentication and authorization for Windows-based systems. LSASS is responsible for enforcing the security policy for the local computer, validating user logons, and maintaining information about all authenticated sessions on the computer. The LSASS process runs in the background and is responsible for verifying the credentials of users when they log on to the system and creating and maintaining security tokens for each user session. The security tokens are used to grant access to resources and to enforce the security policy of the system.
+
+---
+
+What would happen if you killed the LSASS process?
+
+If the LSASS (Local Security Authority Subsystem Service) process is killed on a Windows system, it would result in an immediate system shutdown or restart, as LSASS is responsible for enforcing the security policy of the operating system. LSASS performs various security-related functions such as authentication of users, enforcing access controls, and managing security tokens. By killing the LSASS process, the system would lose its [security context](https://github.com/DMonCityU/WikiTest/wiki/security-context) and the security policy would no longer be enforced, which would result in the system shutting down or restarting to prevent any further security breaches.
