@@ -6,4 +6,6 @@ The purpose of authentication is to ensure that only authorized individuals are 
 
 ---
 
+How do Windows systems represent authenticated status internally?
+
 In Windows systems, authenticated status is represented internally using [security tokens](https://github.com/DMonCityU/WikiTest/wiki/security-token). A security token is a data structure that contains information about the security context of a user, including the user's identity, security identifiers ([SID](https://github.com/DMonCityU/WikiTest/wiki/SID)s), and the user's access privileges and restrictions. The system creates a security token when a user logs in and authenticates to the system, and the security token is then attached to the user's processes and threads, allowing the system to enforce the user's access controls and permissions.
