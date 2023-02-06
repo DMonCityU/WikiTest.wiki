@@ -1,0 +1,7 @@
+The Sleuth Kit (TSK) is a collection of open-source digital forensics tools designed to enable investigators to analyze disk images and perform in-depth analysis of file systems. It is used for incident response and for analysis of various file systems, including [NTFS](https://github.com/DMonCityU/WikiTest/wiki/NTFS), [FAT](https://github.com/DMonCityU/WikiTest/wiki/FAT), HFS+, and UFS.
+
+TSK provides a suite of command-line tools for performing tasks such as analyzing file systems, carving files from unallocated space, and searching for specific data patterns. The tools provided by TSK can be used to extract information from disk images, to help identify evidence in the case of a cybercrime, or to recover lost or deleted data.
+
+TSK can be used in conjunction with other forensic tools, such as [Autopsy](https://github.com/DMonCityU/WikiTest/wiki/Autopsy), which provides a graphical user interface for TSK, allowing users to perform complex investigations with a more intuitive interface.
+
+TSK is widely used in the digital forensics community, and its popularity can be attributed to its open-source nature, the reliability of its tools, and its ability to handle a wide range of file systems and disk images.
