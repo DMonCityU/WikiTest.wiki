@@ -1,0 +1,2 @@
+The read system call is used to read data from a file or other input source (such as a pipe, socket, or device) into a specified buffer in the calling process's memory. It takes three arguments: a file descriptor representing the input source, a pointer to the buffer where the data will be stored, and the number of bytes to be read. The read system call returns the number of bytes actually read, or -1 on error.
+
