@@ -1,4 +1,4 @@
-The "CurrentControlSet" is a key in the Windows Registry that represents the currently active Control Set for a system. The Control Set is a collection of configuration settings that define the state of the system, including hardware, software, and security settings.
+The "CurrentControlSet" is a key in the Windows [Registry](https://github.com/DMonCityU/WikiTest/wiki/Registry) that represents the currently active Control Set for a system. The Control Set is a collection of configuration settings that define the state of the system, including hardware, software, and security settings.
 
 In Windows, there can be multiple Control Sets defined in the Registry, but only one of them is active at any given time, and it is represented by the "CurrentControlSet" key. The active Control Set is used by the operating system to configure the system at boot time.
 
