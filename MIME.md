@@ -8,7 +8,7 @@ What do MIME headers look like?
 
 MIME headers are a set of key-value pairs that provide information about the format and encoding of a message body. In an email, for example, MIME headers are placed in the message's header section and typically include information such as the content type, encoding, and boundary markers. The MIME headers look something like this:
 
-Content-Type: text/plain; charset=UTF-8
+Content-Type: text/plain; charset=[UTF-8](https://github.com/DMonCityU/WikiTest/wiki/UTF-8)
 Content-Transfer-Encoding: base64
 MIME-Version: 1.0
 
