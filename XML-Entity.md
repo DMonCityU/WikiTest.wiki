@@ -1,0 +1,7 @@
+An XML entity is a component of an [XML](https://github.com/DMonCityU/WikiTest/wiki/XML) document that is used to store and reuse data. Entities can be either internal or external, and they are defined using special syntax within the XML document.
+
+Internal entities are defined within the XML document itself, and are used to represent commonly used data, such as special characters or text snippets, that can be reused throughout the document. For example, an internal entity can be defined to represent a copyright symbol, which can then be used multiple times in the document without having to type the symbol repeatedly.
+
+External entities, on the other hand, are defined outside of the XML document, and are typically stored in a separate file. External entities are used to reference external data, such as files or URLs, from within the XML document.
+
+While entities can be useful for storing and reusing data in XML documents, they can also be a security risk if they are not properly validated and managed. For example, an external entity can reference a URL that is under the control of an attacker, which can lead to information disclosure, remote code execution, or other types of security issues. It is important for developers to be aware of these risks and to properly validate and manage entities in their XML documents to prevent security vulnerabilities.
