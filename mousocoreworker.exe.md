@@ -1,0 +1,3 @@
+Mousocoreworker.exe is a process file related to the Microsoft Surface devices. It is part of the Surface Hub component of the Surface device and is responsible for handling input from the Surface Hub pen and touch. This process is essential for the proper functioning of the Surface Hub and is used to manage the input from the pen and touch inputs.
+
+If you are encountering issues with this process, it is possible that the Surface Hub component of the Surface device is not functioning properly, and you may need to troubleshoot the device or reinstall the software to resolve the issue. It is also possible that the mousocoreworker.exe process file has been infected with malware, and you should run a virus scan on your device to ensure its security.
