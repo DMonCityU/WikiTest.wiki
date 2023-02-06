@@ -1,0 +1,1 @@
+RCE stands for "Remote Code Execution." It is a type of vulnerability that allows an attacker to execute arbitrary code on a remote system, often over a network. RCE vulnerabilities can be caused by a variety of factors, including poor coding practices, insecure configurations, and unpatched software.
