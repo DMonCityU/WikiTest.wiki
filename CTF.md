@@ -1,0 +1,7 @@
+CTF stands for Capture The Flag, which is a type of security competition or game. In a CTF competition, participants are presented with a set of challenges, often related to computer security, that they must solve in order to capture or uncover the "flag". The flag is typically a string of characters or a sequence of numbers that represents a specific goal or answer to a challenge.
+
+CTFs can be run in-person or online and are often organized by universities, security companies, or groups of security enthusiasts. Participants can be individuals or teams, and they can range from beginners to experienced security professionals.
+
+The goal of a CTF is to test and improve participants' knowledge and skills in various areas of computer security, including topics such as cryptography, reverse engineering, web security, binary exploitation, and more. CTFs are also often used to educate people about real-world security threats and how to protect against them.
+
+In summary, CTF is a type of security competition or game that involves solving challenges related to computer security to uncover or capture a "flag". CTFs are used to test and improve participants' knowledge and skills in various areas of computer security, as well as to educate people about real-world security threats.
