@@ -1,0 +1,1 @@
+ERROR_SUCCESS is a macro defined in the Windows API that represents the value zero. In the Windows API, zero is typically used to indicate success, and non-zero values are used to indicate specific error codes. When a function returns ERROR_SUCCESS, it indicates that the function has completed successfully and there have been no errors.
