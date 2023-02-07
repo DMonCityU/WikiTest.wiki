@@ -1,0 +1,7 @@
+Indirection is a technique in computer programming that allows a program to access data or control flow through a reference, rather than directly accessing the data or control flow. Indirection is typically implemented using pointers or references, which provide a way for a program to access data stored at a different memory location or to redirect the flow of control to a different part of the program.
+
+Indirection provides a level of abstraction that can simplify a program and make it more flexible and easier to maintain. For example, a program can use a pointer to an object to access the object's properties, rather than accessing the object directly. This allows the program to be written in a more generic way, as the same code can be used to access different objects, regardless of their specific type.
+
+Indirection can also be used to dynamically allocate memory, as a program can use a pointer to allocate memory at runtime, rather than allocating a fixed amount of memory at compile time. This allows a program to be more efficient with its use of memory, as it can allocate only the memory it needs, when it needs it.
+
+However, indirection can also introduce additional complexity into a program, and can make it more difficult to debug, as it can be challenging to track the flow of data and control through a series of indirect references. To mitigate these difficulties, it is important to use indirection carefully and appropriately, and to document the relationships between references and the data they access.
