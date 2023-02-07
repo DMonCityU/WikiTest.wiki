@@ -1,0 +1,1 @@
+https://www.socinvestigation.com/deepbluecli-powershell-module-for-threat-hunting/
