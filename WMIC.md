@@ -1,0 +1,7 @@
+WMIC, short for Windows Management Instrumentation Command-line, is a command-line interface tool in Microsoft Windows that allows administrators and users to interact with the Windows Management Instrumentation ([WMI](https://github.com/DMonCityU/WikiTest/wiki/WMI)) infrastructure. WMI is a Microsoft technology that provides a common way to access and manage information about the hardware, software, and configuration of a Windows-based computer.
+
+WMIC provides a powerful and flexible way to perform a variety of system management tasks, including managing processes, services, and devices; gathering information about the system configuration and hardware; and performing administrative tasks, such as installing software and creating and managing user accounts.
+
+The WMIC command-line tool supports a large number of commands and sub-commands, and provides many options for filtering and formatting the output. For example, WMIC can be used to retrieve information about installed software, list all the running processes on a system, or to stop a service or process.
+
+In summary, WMIC is a command-line interface tool in Microsoft Windows that allows administrators and users to interact with the Windows Management Instrumentation (WMI) infrastructure. WMIC provides a powerful and flexible way to perform a variety of system management tasks and gather information about the system configuration and hardware.
