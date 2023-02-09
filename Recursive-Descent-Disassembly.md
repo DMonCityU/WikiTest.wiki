@@ -31,8 +31,8 @@ The Reversing Resources page (reversing.kr) is a comprehensive collection of tut
 
 Tools:
 
-IDA Pro is a widely used disassembler and debugger for a variety of platforms, including Windows, Linux, and macOS.
+[IDA Pro](https://github.com/DMonCityU/WikiTest/wiki/IDA-Pro) is a widely used disassembler and debugger for a variety of platforms, including Windows, Linux, and macOS.
 
-Ghidra is a free, open-source reverse engineering framework that includes a recursive descent disassembler and a suite of tools for binary analysis.
+[Ghidra](https://github.com/DMonCityU/WikiTest/wiki/Ghidra) is a free, open-source reverse engineering framework that includes a recursive descent disassembler and a suite of tools for binary analysis.
 
 These resources should provide a good starting point for your further study of recursive descent disassembly.
