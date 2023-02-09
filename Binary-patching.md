@@ -1,0 +1,7 @@
+Binary patching is a method of modifying the executable binary code of a program, without access to the source code, in order to fix bugs, enhance features, or add new functionality. Unlike source code patching, where changes are made to the original source code and then recompiled, binary patching involves directly modifying the binary code of the program.
+
+Binary patching is often used when the source code for a program is unavailable, when the program is protected by intellectual property rights, or when the original developers are no longer available to provide support or updates. By directly modifying the binary code, it is possible to make changes to the program without having to access or modify the original source code.
+
+Binary patching can be accomplished through a variety of techniques, including binary diffing, binary rewriting, and binary injection. The choice of technique will depend on the specific requirements of the program, the nature of the changes being made, and the skill of the person performing the patching.
+
+While binary patching can be a useful technique for fixing bugs or enhancing features in programs, it is important to be cautious when using this approach. Binary patching can be difficult and error-prone, and it can sometimes introduce new bugs or security vulnerabilities into the program. Additionally, binary patching can make it difficult to maintain compatibility with future updates or to take advantage of new features, since the program's binary code has been directly modified.
