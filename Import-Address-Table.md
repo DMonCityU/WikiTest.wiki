@@ -1,0 +1,7 @@
+The Import Address Table (IAT) is a data structure used in executable files and shared libraries to store information about imported functions from other libraries. The IAT is used by the operating system's dynamic linker to resolve the addresses of imported functions at runtime.
+
+When a program is linked with external libraries, the linker generates an IAT for the program that contains information about the imported functions and their addresses in the external libraries. When the program is executed, the operating system's dynamic linker uses the information in the IAT to load the external libraries and resolve the addresses of the imported functions.
+
+The IAT is stored in a specific section of the executable file, and its entries contain the addresses of the imported functions in the target library. The IAT is usually located in the .idata section of a PE (Portable Executable) file on Windows, and in the .got or .plt section of an ELF (Executable and Linkable Format) file on Linux and Unix-like systems.
+
+The IAT is an important component of binary executables and shared libraries, as it provides a mechanism for resolving the addresses of imported functions at runtime, which allows for more flexible and modular programming. By using the IAT, programs can import functions from external libraries dynamically, without having to link the libraries at compile time.
