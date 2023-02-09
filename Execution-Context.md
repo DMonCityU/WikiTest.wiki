@@ -1,0 +1,7 @@
+An execution context refers to the environment in which a piece of code is executed. In computer programming, an execution context is created each time a function is called, and it determines the value of the function's arguments, local variables, and the values of any variables in the calling function that the function may reference.
+
+An execution context is also referred to as a call stack or a stack frame. It contains the state of the program at a specific point in time, including the values of all variables and the address of the next instruction to be executed. When a function is called, a new execution context is pushed onto the stack, and when the function returns, its execution context is popped off the stack.
+
+The execution context is an important concept in JavaScript, where it plays a key role in the behavior of closures and the management of the call stack. It is also an important concept in other programming languages that use a call stack to manage function calls and function return values.
+
+In summary, the execution context is the environment that determines the values of variables and the flow of control of a piece of code. It is created each time a function is called, and it provides a way to keep track of the state of the program at different points in time.
