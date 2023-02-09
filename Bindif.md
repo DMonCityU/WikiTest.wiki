@@ -1,0 +1,1 @@
+https://www.zynamics.com/bindiff.html#:~:text=BinDiff%20is%20a%20comparison%20tool,vulnerabilities%20in%20vendor%2Dsupplied%20patches.
