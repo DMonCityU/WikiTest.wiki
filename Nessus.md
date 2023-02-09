@@ -1,0 +1,7 @@
+Nessus is a popular vulnerability scanner developed and maintained by Tenable, Inc. It is used to identify security threats and vulnerabilities in computer systems and networks, and to provide organizations with the information they need to secure their systems and data.
+
+Nessus can scan a wide range of systems and devices, including Windows and Unix-based servers, firewalls, switches, and routers, and is capable of identifying a large number of different types of vulnerabilities, such as missing patches, weak passwords, misconfigured services, and unsecured protocols.
+
+The results of a Nessus scan are presented in a detailed report, which includes information about the vulnerabilities that were found, the potential impact of each vulnerability, and the recommended remediation steps. The report can be used by security professionals and system administrators to prioritize their security efforts and to ensure that their systems are as secure as possible.
+
+Nessus is widely used in a variety of different industries, including government, healthcare, finance, and retail, and is considered to be one of the leading vulnerability scanning tools available. If you are looking to secure your systems and networks, Nessus is a tool that you should definitely consider.
