@@ -1,0 +1,7 @@
+A mnemonic (pronounced "ne-mon-ik") is a memory aid used to help recall information. In the context of computer programming, mnemonics refer to symbolic representations of machine language [instructions](https://github.com/DMonCityU/WikiTest/wiki/instruction) or [opcodes](https://github.com/DMonCityU/WikiTest/wiki/opcode).
+
+In assembly language programming, a mnemonic is a short, easy-to-remember word or abbreviation that represents a specific operation or instruction. For example, the mnemonic "[MOV](https://github.com/DMonCityU/WikiTest/wiki/MOV)" might represent the instruction to move a value from one location to another, while "[ADD](https://github.com/DMonCityU/WikiTest/wiki/ADD)" might represent the instruction to add two numbers.
+
+Mnemonics are used to make assembly language programming easier and more readable, as they provide a more human-friendly representation of the underlying machine instructions. When a program written in assembly language is assembled, the mnemonics are translated into machine language opcodes that can be executed by the processor.
+
+In addition to making the code easier to read, mnemonics can also simplify the task of writing code, as they can help reduce the number of errors and typos that occur when writing machine language instructions directly. This, in turn, can make the process of debugging and maintaining code more manageable.
