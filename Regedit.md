@@ -1,8 +1,8 @@
-Regedit is the Registry Editor, a Microsoft Windows utility that allows users to view and modify the Windows registry. The registry is a database that stores configuration information and settings for the operating system, drivers, and applications.
+Regedit is the Registry Editor, a Microsoft Windows utility that allows users to view and modify the Windows [registry](https://github.com/DMonCityU/WikiTest/wiki/registry). The registry is a database that stores configuration information and settings for the operating system, drivers, and applications.
 
 With regedit, you can:
 
-View and modify registry keys and values
+View and modify [registry keys](https://github.com/DMonCityU/WikiTest/wiki/registry-key) and values
 Create new registry keys and values
 Export and import registry information to backup or transfer settings
 Search for specific registry information
