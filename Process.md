@@ -1,0 +1,7 @@
+A process is a program in execution. It is the instance of a computer program that is being executed by one or many threads. A process is an independent program that, while running, interacts with the system, other processes and the user.
+
+In the context of an operating system, a process is an abstraction that represents the state of a running program. Each process has its own memory space, system resources, and execution context. It runs in its own virtual address space, separate from the memory and resources used by other processes.
+
+Processes are a fundamental aspect of modern operating systems and are used to manage the execution of applications, system services, and other tasks. They are created and managed by the operating system, and they can interact with each other through inter-process communication (IPC) mechanisms such as pipes, sockets, and [signals](https://github.com/DMonCityU/WikiTest/wiki/signal).
+
+The operating system assigns a unique process ID ([PID](https://github.com/DMonCityU/WikiTest/wiki/PID)) to each process, which allows the system to track and manage the execution of individual processes. The operating system also controls the scheduling of processes, deciding which process should run and for how long, and manages the allocation of system resources to each process.
