@@ -1,0 +1,7 @@
+Memory refers to the physical components of a computer that are used to store data, applications, and other information that the computer needs to access quickly. Memory is an essential part of a computer system, as it provides the system with the ability to store and access data in real-time, allowing it to perform its functions efficiently.
+
+There are two main types of memory in a computer system: [RAM](https://github.com/DMonCityU/WikiTest/wiki/RAM) (Random Access Memory) and storage. RAM is a type of volatile memory, meaning it loses its contents when the computer is turned off or experiences a power failure. RAM is used to store data that the computer is actively using, such as the operating system and running applications.
+
+Storage, on the other hand, is a type of non-volatile memory, meaning it retains its contents even when the computer is turned off. There are different types of storage, including hard disk drives (HDD) and solid-state drives (SSD), and it is used to store data and applications that the computer needs to access in the future, as well as to store data that the computer generates, such as documents and images.
+
+In summary, memory is a critical component of a computer system, providing it with the ability to store and access data quickly. RAM provides temporary storage for data that the computer is actively using, while storage provides non-volatile storage for data and applications that the computer needs to access in the future.
