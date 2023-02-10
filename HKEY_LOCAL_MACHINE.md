@@ -1,0 +1,7 @@
+HKEY_LOCAL_MACHINE is a registry key in the Windows Registry that contains information about the configuration of the local computer and its hardware. This includes information about the operating system, installed software, and hardware devices.
+
+HKEY_LOCAL_MACHINE is a top-level [registry key](https://github.com/DMonCityU/WikiTest/wiki/registry-key) and is located in the root of the Windows Registry. The information stored in HKEY_LOCAL_MACHINE is used by the operating system and installed software to configure and control various aspects of the computer. For example, information about the installed hardware devices, system startup options, and security settings are all stored in HKEY_LOCAL_MACHINE.
+
+It is important to be cautious when modifying the HKEY_LOCAL_MACHINE registry key, as making incorrect changes can cause serious problems with the operating system or installed software. It is recommended that changes to the registry be made only by experienced users or under the guidance of a trusted expert.
+
+Overall, HKEY_LOCAL_MACHINE is an important component of the Windows [Registry](https://github.com/DMonCityU/WikiTest/wiki/Registry), as it stores critical information about the configuration of the local computer and its hardware. By allowing the operating system and installed software to access this information, it helps to ensure that the computer operates smoothly and efficiently.
