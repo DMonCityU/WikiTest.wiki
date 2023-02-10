@@ -1,0 +1,7 @@
+IPP stands for "Internet Printing Protocol". It is a standard protocol for printing over the internet. IPP enables printers to be accessed and used from remote devices over a network, such as the internet, rather than just locally on the same computer as the printer.
+
+IPP uses a client-server architecture, where a client computer sends print jobs to a server that manages a printer. The server performs the print job and sends the results back to the client. This allows for more efficient and secure printing, as well as the ability to print from anywhere with an internet connection.
+
+IPP provides support for various features, including multiple print jobs, job status information, and job management. It also supports various data formats, such as text, graphics, and images. Additionally, IPP can use various security protocols, such as [SSL](https://github.com/DMonCityU/WikiTest/wiki/SSL) or [TLS](https://github.com/DMonCityU/WikiTest/wiki/TLS), to secure print data transmission over the internet.
+
+In summary, IPP (Internet Printing Protocol) is a standard protocol for printing over the internet that enables remote access and use of printers. It uses a client-server architecture and supports various features, data formats, and security protocols to provide efficient and secure printing capabilities.
