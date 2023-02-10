@@ -1,0 +1,9 @@
+A registry key is a named value in the Windows Registry, which is a hierarchical database that stores configuration information for the operating system and installed software. Each registry key corresponds to a specific setting or configuration, and can contain one or more values that store specific data.
+
+Registry keys are organized into a hierarchical structure, with each key being a container for one or more subkeys. The keys are organized in a tree-like structure, with the root of the tree being the "[HKEY_LOCAL_MACHINE](https://github.com/DMonCityU/WikiTest/wiki/HKEY_LOCAL_MACHINE)" or "[HKEY_CURRENT_USER](https://github.com/DMonCityU/WikiTest/wiki/HKEY_CURRENT_USER)" key.
+
+Registry keys are used to store a wide variety of information, including configuration settings for the operating system and installed software, system-wide environment variables, and data for installed hardware devices. They are also used to store user preferences and custom settings for specific applications.
+
+It is important to exercise caution when working with the registry, as making incorrect changes to the registry can cause serious problems with the operating system or installed software. Therefore, it is recommended that changes to the registry be made only by experienced users or under the guidance of a trusted expert.
+
+Overall, registry keys are an important component of the Windows operating system and are used to store a wide variety of configuration information. They are a powerful tool for system administrators and software developers, but must be used with caution to avoid causing unintended problems.
