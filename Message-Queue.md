@@ -1,0 +1,7 @@
+A message queue is a data structure that stores messages between processes or between threads within the same process. The message queue acts as a buffer between the producer of a message and its consumer, allowing them to run asynchronously and in parallel.
+
+In a message queue, messages are stored in order, and a receiving process retrieves messages in the order in which they were added to the queue. This makes message queues useful for implementing reliable and scalable communication between processes, particularly in large and complex systems.
+
+There are many different message queue implementations available, ranging from simple in-memory queues to more sophisticated, distributed message brokers. Some common message queue protocols include Advanced Message Queuing Protocol (AMQP), Simple Queue Service ([SQS](https://github.com/DMonCityU/WikiTest/wiki/SQS)) by Amazon Web Services, and [Apache Kafka](https://github.com/DMonCityU/WikiTest/wiki/Apache-Kafka).
+
+If you're interested in learning more about message queues, you might consider reading introductory texts on operating systems and system programming, or exploring the documentation and tutorials provided by specific message queue implementations.
