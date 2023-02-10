@@ -22,7 +22,7 @@ NIST Computer Security Incident Handling Guide: This guide provides a comprehens
 
 SANS Institute Incident Response: This framework provides a structured approach to incident response, including the identification of critical systems and data, the development of incident response teams, and the creation of standard operating procedures for incident handling.
 
-[ISO/IEC 27035](https://github.com/DMonCityU/WikiTest/wiki/ISO/IEC-27035): This international standard provides a comprehensive framework for incident management, including the incident life cycle, incident management processes, and incident response planning.
+[ISO/IEC 27035](https://github.com/DMonCityU/WikiTest/wiki/ISO-IEC-27035): This international standard provides a comprehensive framework for incident management, including the incident life cycle, incident management processes, and incident response planning.
 
 [FAIR](https://github.com/DMonCityU/WikiTest/wiki/FAIR) (Factor Analysis of Information Risk): This framework provides a structured approach to incident response, including risk analysis, incident management, and incident response planning.
 
