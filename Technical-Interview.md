@@ -1,0 +1,9 @@
+A technical interview is a type of [job interview](https://github.com/DMonCityU/WikiTest/wiki/job-interview) that focuses on the candidate's technical skills and knowledge. It is commonly used for roles in technology and engineering, such as software development, network engineering, data science, or cybersecurity.
+
+The goal of a technical interview is to assess the candidate's ability to perform the technical tasks required for the job and to evaluate their knowledge of the relevant technologies and methodologies. The interview may include a variety of questions and exercises, such as coding challenges, problem-solving tasks, or whiteboard exercises. The interviewer may also ask questions about the candidate's experience and understanding of specific technologies and programming languages.
+
+Technical interviews are designed to be more hands-on and interactive than traditional job interviews. The interviewer will typically use a variety of methods to assess the candidate's technical abilities, such as asking them to write code, explain technical concepts, or solve problems on a whiteboard.
+
+The technical interview is an important step in the hiring process, as it allows the hiring company to verify the candidate's technical skills and ensure that they have the necessary expertise to perform the job effectively. However, it is important for the hiring company to conduct the interview in a fair and impartial manner, taking into consideration the candidate's experience, education, and background.
+
+Preparing for a technical interview can be challenging, as the questions and exercises may be unfamiliar and require the candidate to think critically and creatively. It is important for the candidate to familiarize themselves with the technologies and methodologies relevant to the role and to practice solving technical problems in a hands-on setting.
