@@ -1,0 +1,5 @@
+A daemon is a type of computer program that runs in the background on a computer system, performing various tasks. Daemons are typically initiated by the operating system, and they are designed to run continuously, even when there is no user interaction.
+
+In the context of computer networking, a daemon is often a server process that listens for incoming connections from clients, and performs some action in response. For example, a mail server daemon might listen for incoming email messages and store them in a mail queue for later delivery, while a web server daemon might listen for incoming HTTP requests and return web pages to the client.
+
+Daemons are often used in computer systems to provide essential services that are required to keep the system running smoothly. For example, a system daemon might be responsible for managing user accounts, setting the system clock, or monitoring disk usage. Daemons are typically designed to run in the background, without any user interaction, and they often operate at a lower priority than other [processes](https://github.com/DMonCityU/WikiTest/wiki/process) in the system.
