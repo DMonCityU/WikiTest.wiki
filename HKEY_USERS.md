@@ -1,0 +1,9 @@
+HKEY_USERS is a [registry key](https://github.com/DMonCityU/WikiTest/wiki/registry-key) in the Windows [Registry](https://github.com/DMonCityU/WikiTest/wiki/Registry) that contains information about all of the [user profiles](https://github.com/DMonCityU/WikiTest/wiki/user-profile) on the system, both local and network-based. The HKEY_USERS registry key is a top-level key and is located in the root of the Windows Registry.
+
+Each user profile has its own [subkey](https://github.com/DMonCityU/WikiTest/wiki/subkey) within HKEY_USERS, with the subkey name being a [unique identifier](https://github.com/DMonCityU/WikiTest/wiki/unique-identifier) for the profile. The subkeys within HKEY_USERS contain information specific to each user, such as the user's desktop settings, environment variables, and application-specific settings.
+
+The information stored in HKEY_USERS is used by the operating system and installed software to configure and control various aspects of the user environment. For example, the information stored in HKEY_USERS is used to customize the appearance of the desktop and other user-specific settings.
+
+It is important to be cautious when modifying the HKEY_USERS registry key, as making incorrect changes can cause problems with the operating system or installed software. It is recommended that changes to the registry be made only by experienced users or under the guidance of a trusted expert.
+
+In summary, HKEY_USERS is an important component of the Windows Registry, as it stores critical information about the configuration of user profiles on the system. By allowing the operating system and installed software to access this information, it helps to ensure that the user environment operates smoothly and efficiently.
