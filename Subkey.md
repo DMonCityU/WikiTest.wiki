@@ -1,0 +1,9 @@
+A subkey is a secondary key within a [registry key](https://github.com/DMonCityU/WikiTest/wiki/registry-key) in the Windows [Registry](https://github.com/DMonCityU/WikiTest/wiki/Registry). Each registry key can contain one or more subkeys, which are used to store additional information related to the [parent key](https://github.com/DMonCityU/WikiTest/wiki/parent-key). Subkeys can contain values and further subkeys, allowing for a hierarchical structure within the registry.
+
+For example, a software application might store its configuration information in a registry key, with subkeys for specific settings or options within the application. Or, a [device driver](https://github.com/DMonCityU/WikiTest/wiki/device-driver) might store information about the device it controls in a registry key, with subkeys for specific settings related to the device.
+
+Each subkey has a unique name and can contain values that store specific information. The values within a subkey can be of different data types, such as strings, numbers, or binary data.
+
+It is important to be cautious when modifying subkeys within the Windows Registry, as making incorrect changes can cause problems with the operating system or installed software. It is recommended that changes to the registry be made only by experienced users or under the guidance of a trusted expert.
+
+In summary, subkeys are an important component of the Windows Registry, as they provide a hierarchical structure for storing information related to the configuration of the system and installed software. By organizing information in this way, the registry can be easily searched and accessed by the operating system and installed software.
