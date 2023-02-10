@@ -1,0 +1,9 @@
+Security controls are measures and techniques that are implemented to protect information systems, networks, and data from unauthorized access, use, disclosure, disruption, modification, or destruction. They are designed to reduce the risks associated with various security threats, such as cyberattacks, data breaches, or other forms of cybercrime.
+
+There are several types of security controls, including administrative, physical, and technical controls. Administrative controls refer to policies, procedures, and standards that are established to manage and maintain the security of an organization's information systems. Physical controls refer to the physical measures that are put in place to protect information systems, such as access control systems, security cameras, and fire suppression systems. Technical controls refer to the technology-based measures that are used to protect information systems, such as firewalls, encryption, and intrusion detection systems.
+
+The selection and implementation of security controls depends on the specific security requirements of an organization and the types of risks that it faces. Organizations typically implement a combination of different types of controls to provide comprehensive protection for their information systems and data.
+
+It is important for organizations to regularly assess and update their security controls to ensure that they are effective and up-to-date. This may involve conducting security audits, testing security systems, and incorporating new technologies and best practices as they become available.
+
+By implementing appropriate security controls, organizations can reduce the risk of [security incidents](https://github.com/DMonCityU/WikiTest/wiki/security-incident) and protect their critical assets from unauthorized access, use, or theft.
