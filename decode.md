@@ -1,4 +1,4 @@
-The decode phase, also known as the instruction decoding phase, is the second stage of the [fetch](https://github.com/DMonCityU/WikiTest/wiki/fetch)-decode-[execute](https://github.com/DMonCityU/WikiTest/wiki/execute) cycle in a computer's central processing unit ([CPU](https://github.com/DMonCityU/WikiTest/wiki/CPU)). During this phase, the CPU takes the instruction that was fetched in the previous cycle and decodes it into a set of operations that the CPU can execute.
+The decode phase, also known as the instruction decoding phase, is the second stage of the [fetch-decode-execute](https://github.com/DMonCityU/WikiTest/wiki/fetch-decode-execute) cycle in a computer's central processing unit ([CPU](https://github.com/DMonCityU/WikiTest/wiki/CPU)). During this phase, the CPU takes the instruction that was fetched in the previous cycle and decodes it into a set of operations that the CPU can execute.
 
 In this phase, the CPU performs several tasks, including:
 
