@@ -1,0 +1,7 @@
+A local variable is a variable that is declared within a specific block of code and is only accessible within that block. It is local to the function, method, or code block in which it is declared and is not accessible outside of that scope.
+
+Local variables are used to store temporary values and are often used as a way of passing data between different parts of a program. They are declared with a specific [data type](https://github.com/DMonCityU/WikiTest/wiki/data-type) and can be given a default value when they are created.
+
+Local variables are created on the [stack](https://github.com/DMonCityU/WikiTest/wiki/stack) and are automatically destroyed when the function or [code block](https://github.com/DMonCityU/WikiTest/wiki/code-block) in which they are declared terminates. This helps to prevent unintended changes to the values stored in local variables and helps to prevent bugs and [security vulnerabilities](https://github.com/DMonCityU/WikiTest/wiki/vulnerability).
+
+In general, local variables are a useful tool for managing the flow of data within a program. By providing a way to store temporary values and pass data between different parts of a program, local variables can help to make code more modular, readable, and maintainable.
