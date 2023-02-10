@@ -1,0 +1,9 @@
+The General Data Protection Regulation (GDPR) is a regulation of the European Union (EU) that went into effect on May 25, 2018. It is designed to harmonize the data protection laws of the EU and to give individuals greater control over their personal information.
+
+The GDPR applies to all organizations that process personal data of individuals in the EU, regardless of where the organization is located. Personal data is defined broadly under the GDPR and includes any information that can be used to identify an individual, such as name, address, and date of birth ([PII](https://github.com/DMonCityU/WikiTest/wiki/PII)).
+
+The GDPR gives individuals a number of rights with respect to their personal information, including the right to access their information, the right to have their information deleted, and the right to know who is collecting and using their information. Organizations must also obtain consent for the collection and processing of personal information and must implement appropriate technical, administrative, and physical controls to secure personal information.
+
+The GDPR imposes significant fines for non-compliance, with fines of up to 4% of global annual revenue or €20 million, whichever is greater. In addition to these financial penalties, organizations that breach the GDPR may also face reputational damage and loss of trust from customers, partners, and other stakeholders.
+
+Overall, the GDPR is a significant development in the area of data privacy and represents a major shift in the way that organizations must approach the collection and use of personal information. Organizations must understand their obligations under the GDPR and implement appropriate controls to ensure compliance.
