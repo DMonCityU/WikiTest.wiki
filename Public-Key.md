@@ -1,0 +1,7 @@
+Public Key is a [key](https://github.com/DMonCityU/WikiTest/wiki/key) that is used in [public key cryptography](https://github.com/DMonCityU/WikiTest/wiki/public-key-cryptography), a type of cryptography that enables secure communication between two parties without the need for a shared secret. Public Key cryptography uses two keys, a public key and a [private key](https://github.com/DMonCityU/WikiTest/wiki/private-key), to encrypt and decrypt messages.
+
+The public key is made available to anyone who wants to send an encrypted message, and it is used to encrypt the message. The encrypted message can then only be decrypted using the corresponding private key, which is kept secret by its owner.
+
+In this way, public key cryptography provides a secure way to exchange messages and information over an insecure network, such as the internet. The public key can be used to encrypt messages that only the owner of the private key can decrypt, and the private key can be used to [digitally sign messages](https://github.com/DMonCityU/WikiTest/wiki/digitally-signed-message), allowing others to verify the authenticity of the message.
+
+Public Key cryptography is used in many applications, including secure email, secure file transfer, and secure online transactions. It is also used to establish secure connections between devices and to securely store digital certificates, which are used to verify the identity of websites and other online resources.
