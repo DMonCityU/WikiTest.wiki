@@ -12,4 +12,4 @@ Increased availability: A print server can help prevent printer downtime by allo
 
 Enhanced security: By controlling access to printers, a print server can help prevent unauthorized printing and protect sensitive data.
 
-Print servers can support a variety of protocols, including TCP/IP, LPR/LPD, and HP Jetdirect. The choice of protocol will depend on the type of network and the specific requirements of the organization.
+Print servers can support a variety of protocols, including TCP/IP, [LPR/LPD](https://github.com/DMonCityU/WikiTest/wiki/LPR-LPD), and HP Jetdirect. The choice of protocol will depend on the type of network and the specific requirements of the organization.
