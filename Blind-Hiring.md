@@ -3,3 +3,5 @@ Blind hiring is a recruitment process in which the personal characteristics or i
 Blind hiring can take various forms, such as blind resume screening, where personal information is removed from resumes before they are reviewed, or anonymous interviews, where the interviewer does not know the identity of the candidate until after a decision is made. The idea is that by removing information that could lead to unconscious bias, such as the candidate's name, school, or previous employers, hiring decisions are made based solely on the candidate's qualifications, skills, and experience.
 
 Blind hiring has been shown to be effective in increasing diversity and reducing bias in the hiring process. However, it is not a cure-all solution and should be combined with other diversity and inclusion initiatives and practices to create a truly inclusive and equitable workplace.
+
+https://www.youtube.com/watch?v=cz6Fhml8wCc
