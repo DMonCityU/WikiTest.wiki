@@ -1,0 +1,7 @@
+User mode is a mode of operation in an operating system in which a process runs with limited access to system resources. In user mode, a process has restricted access to [system memory](https://github.com/DMonCityU/WikiTest/wiki/system-memory) and other [critical system components](https://github.com/DMonCityU/WikiTest/wiki/critical-system-component). This is in contrast to [kernel mode](https://github.com/DMonCityU/WikiTest/wiki/kernel-mode), in which a process has full access to system resources and can perform low-level system operations.
+
+The user mode is intended to provide a safer environment for running applications and user-level processes. If a process running in user mode encounters a problem, such as a crash or a security violation, it can only harm the process itself, rather than affecting the stability or security of the entire system.
+
+In most modern operating systems, user mode is the default mode of operation for most processes. For example, applications, such as web browsers or word processors, run in user mode, while the operating system kernel and device drivers run in kernel mode.
+
+User mode is an important aspect of the security and stability of an operating system. By restricting access to system resources in user mode, the operating system can limit the potential damage caused by an application or process, helping to ensure the stability and security of the system as a whole.
