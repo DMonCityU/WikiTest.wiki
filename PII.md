@@ -1,0 +1,9 @@
+PII stands for Personally Identifiable Information, which is information that can be used to identify an individual. PII can include a wide range of information, including full name, address, date of birth, Social Security number, driver's license number, passport number, and financial information such as credit card numbers and bank account information.
+
+PII is considered to be sensitive information and its protection is regulated by various laws and standards, such as the General Data Protection Regulation (GDPR) in the European Union and the California Consumer Privacy Act (CCPA) in the United States.
+
+Organizations that collect, store, or process PII must implement appropriate technical, administrative, and physical controls to ensure the confidentiality, integrity, and availability of this information. This can include measures such as encryption, access controls, and regular security assessments. Organizations must also have policies and procedures in place to manage privacy risks, such as data breaches, and to respond to privacy incidents.
+
+It's important to note that PII should only be collected and processed when it's necessary for a legitimate purpose, and with the individual's consent. Additionally, organizations must respect the rights of individuals with respect to their PII, such as the right to access, the right to have their information deleted, and the right to know who is collecting and using their information.
+
+Overall, PII is a sensitive type of information that must be protected by organizations to ensure the privacy of individuals. Organizations must be aware of their obligations under privacy laws and must implement appropriate [controls](https://github.com/DMonCityU/WikiTest/wiki/security-control) to protect PII.
