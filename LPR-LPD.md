@@ -1,0 +1,7 @@
+LPR (Line Printer Remote) and LPD (Line Printer Daemon) are printing protocols that were originally developed for UNIX systems, but have since been adopted by other operating systems, including Windows. These protocols allow print jobs to be sent from one computer to another over a network, where they can be processed and printed on a local printer.
+
+The LPR protocol is used by client computers to send print jobs to a print server, while the LPD protocol is used by the print server to receive and process print jobs. The print server acts as a [daemon](https://github.com/DMonCityU/WikiTest/wiki/daemon), listening for incoming print jobs and directing them to the appropriate printer.
+
+LPR/LPD is a simple and straightforward protocol that is widely supported by printers and print servers. It is particularly useful in environments where there are a large number of printers and users, and where it is important to have a centralized and efficient printing system.
+
+However, LPR/LPD has some limitations, including the fact that it does not provide any security features and does not support bi-directional communication. For these reasons, other printing protocols, such as IPP (Internet Printing Protocol), have become more widely used in recent years.
