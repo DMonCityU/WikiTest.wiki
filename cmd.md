@@ -1,0 +1,5 @@
+The "cmd" you mentioned is a shorthand way of referring to the Command Prompt, which is a text-based interface in Microsoft Windows that allows users to interact with the operating system by entering commands at the prompt. It is also known as the Command Line Interface (CLI) or the Command Shell.
+
+In the Command Prompt, you can perform various tasks such as managing files and directories, running programs, and configuring the system. Some of the most commonly used commands include "dir" to list the contents of a directory, "cd" to change the current directory, "type" to display the contents of a file, and "ping" to test the connectivity to a networked device.
+
+The Command Prompt can be accessed through the Start menu or by pressing Windows + R, then typing "cmd" and pressing Enter. It is a powerful tool for advanced users who need to automate tasks, perform administrative functions, or troubleshoot problems. However, it can also be used by less experienced users to perform basic tasks with the help of online tutorials and guides.
