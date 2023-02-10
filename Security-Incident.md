@@ -1,4 +1,4 @@
-A security incident is an event or series of events that threatens the confidentiality, integrity, or availability of an organization's information or information systems. Security incidents can take many forms, including cyberattacks, data breaches, malware infections, network intrusions, and theft or loss of sensitive information.
+A security incident is an event or series of events that threatens the confidentiality, integrity, or availability ([CIA Triad](https://github.com/DMonCityU/WikiTest/wiki/CIA-Triad)) of an organization's information or information systems. Security incidents can take many forms, including cyberattacks, data breaches, malware infections, network intrusions, and theft or loss of sensitive information.
 
 Security incidents can have serious consequences for organizations, including financial losses, reputational damage, and legal and regulatory penalties. As a result, it is critical for organizations to have policies and procedures in place to detect, respond to, and recover from security incidents.
 
