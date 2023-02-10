@@ -1,0 +1,9 @@
+TLS (Transport Layer Security) is a security protocol that provides communication privacy and data integrity between applications running on different end-points. It is the successor to the Secure Sockets Layer ([SSL](https://github.com/DMonCityU/WikiTest/wiki/SSL)) protocol and is widely used to secure internet communications, including web browsing, email, and instant messaging.
+
+TLS works by establishing an encrypted channel between two end-points, such as a web browser and a web server. Before any data is transmitted, the two end-points agree on a shared secret key that will be used for encryption and decryption of the data. This shared secret key is established through a process called the TLS Handshake, which includes a series of message exchanges between the end-points.
+
+Once the shared secret key has been established, all data transmitted between the end-points is encrypted, ensuring that no one else can intercept or read the data in transit. In addition to encryption, TLS also provides data integrity checks to ensure that the data has not been altered or tampered with during transit.
+
+TLS is an important component of internet security, as it helps protect sensitive information, such as passwords and financial information, from being intercepted or accessed by unauthorized parties. TLS is supported by a wide range of web browsers and servers, making it a widely adopted and compatible security protocol.
+
+In summary, TLS (Transport Layer Security) is a security protocol that provides communication privacy and data integrity between applications. It works by establishing an encrypted channel between two end-points and uses a shared secret key, established through the TLS Handshake, to encrypt and decrypt data in transit. TLS is an important component of internet security and is widely adopted and compatible.
