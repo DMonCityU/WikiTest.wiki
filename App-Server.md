@@ -1,0 +1,5 @@
+An application server is a server program in a computer in a distributed network that provides the business logic for an application program. An application server acts as a middleware between an application and the database or file system, so that the application does not have direct access to these systems, making the application scalable, secure and maintainable.
+
+An application server provides services such as connection management, threading, transaction management, security, and web services, to name a few. It enables developers to build applications that are designed to run on a server, rather than on a client, by providing a framework and runtime environment for the execution of applications.
+
+Some popular application servers include Apache Tomcat, IBM WebSphere, JBoss, Oracle WebLogic, and Microsoft IIS.
