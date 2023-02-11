@@ -1,0 +1,7 @@
+Content ID is a digital rights management system ([DRM](https://github.com/DMonCityU/WikiTest/wiki/DRM)) used by [YouTube](https://github.com/DMonCityU/WikiTest/wiki/YouTube) and other video sharing platforms to identify and manage copyrighted material. It allows copyright owners to identify their content and control how it's used on the platform.
+
+The Content ID system uses a combination of audio and video fingerprinting technology and a database of reference files submitted by copyright owners to automatically match uploaded videos to their copyrighted content. If a match is found, the copyright owner can choose to block the video, monetize it by running ads on it, or track its viewership statistics.
+
+Content ID operates on a "notice and takedown" model, where copyright owners are responsible for identifying and reporting their copyrighted content. This approach has been criticized for its potential for abuse, as copyright owners may issue false claims and remove content that is not infringing.
+
+Despite its flaws, Content ID has been widely adopted by video sharing platforms as a way to manage copyrighted content and address the challenge of copyright infringement online. It is an example of the intersection of technology and copyright law, as platforms attempt to balance the rights of copyright owners with the freedom of expression and access to information for users.
