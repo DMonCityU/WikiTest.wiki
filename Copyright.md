@@ -1,0 +1,7 @@
+Copyright is a form of legal protection for original works of authorship, such as literary, musical, dramatic, artistic, and certain other intellectual works. Copyright law gives the creator of a work the exclusive right to control the use and distribution of that work for a specified period of time. This means that the copyright owner has the right to make copies of the work, distribute it, display it publicly, and create derivative works based on it, among other things.
+
+In most countries, copyright protection is automatic and exists from the moment the work is created in a fixed form. However, in some cases, the creator of the work may choose to register their copyright with a government agency to strengthen their legal position in the event of a dispute.
+
+Copyright law is designed to balance the interests of creators, who need protection for their works in order to make a living, with the interests of the public, who benefit from access to and use of those works. As a result, copyright law includes a number of limitations and exceptions, such as the doctrine of fair use, that allow for the limited use of copyrighted works without the permission of the copyright owner.
+
+Overall, the goal of copyright law is to encourage the creation and dissemination of original works by providing creators with a means of controlling and profiting from their creations, while also allowing for the free flow of information and creativity.
