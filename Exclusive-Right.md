@@ -1,0 +1,7 @@
+https://scholarship.law.wm.edu/cgi/viewcontent.cgi?article=1121&context=libpubs
+
+Exclusive right refers to the exclusive authority granted to an individual or entity to use, sell, or license a specific item, such as a piece of intellectual property or a piece of real property. This authority is granted through legal means, such as a patent, copyright, trademark, or lease agreement. The exclusive right is granted for a specified period of time and is meant to provide protection and exclusivity for the individual or entity that holds the right.
+
+For example, a copyright owner has the exclusive right to reproduce, distribute, and perform their work. A trademark owner has the exclusive right to use their trademark in commerce and to prevent others from using a confusingly similar trademark. A patent owner has the exclusive right to exclude others from making, using, or selling their invention. A tenant who holds an exclusive leasehold interest in a piece of real property has the exclusive right to use and occupy the property for a specified period of time.
+
+Exclusive rights serve as a form of protection for individuals and entities that have invested time, money, and effort into creating or acquiring something of value. They allow the holder of the right to benefit from their investment and to control how the item is used and distributed. The holder of an exclusive right can license or sell their right to others, or they can choose to keep the right to themselves and enjoy the benefits of their investment.
