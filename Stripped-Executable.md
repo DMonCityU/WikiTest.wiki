@@ -1,0 +1,5 @@
+https://medium.com/@bilalbarki/cracking-a-passworded-file-a-beginner-s-guide-to-security-4f4abf56ec09
+
+"Stripped executable" refers to a compiled program whose [debugging symbols](https://github.com/DMonCityU/WikiTest/wiki/debugging-symbols) have been removed. Debugging symbols are extra information in the executable that can be used by debugging tools to help developers identify and resolve issues with the code. Stripping the executable of these symbols makes the file smaller, but also makes it more difficult to debug.
+
+In some cases, stripped executables are used in production environments because they are smaller in size and provide better performance. However, stripped executables can also be used by malicious actors to conceal the inner workings of a program and make it harder to analyze for security purposes.
