@@ -1,0 +1,7 @@
+https://creativecommons.org/faq/#what-is-creative-commons-and-what-do-you-do
+
+Creative Commons is a non-profit organization that provides a standardized suite of free licenses for creative works, such as music, writing, art, and code. The goal of Creative Commons is to make it easier for creators to share their works legally and for others to use and build upon those works in a way that is consistent with the creator's intentions.
+
+Creative Commons licenses specify how a work can be used, distributed, and modified. Some Creative Commons licenses permit commercial use and allow for modifications to the work, while others require that the work be shared only for non-commercial purposes and that it be distributed unchanged. By using a Creative Commons license, a creator can retain their copyright while also allowing others to use and build upon their work in a more flexible and permissive way than traditional [copyright](https://github.com/DMonCityU/WikiTest/wiki/copyright) law would allow.
+
+Creative Commons has been instrumental in promoting the sharing and reuse of creative works on the internet and has become a popular choice for many artists, musicians, writers, and other creators looking to share their work online.
