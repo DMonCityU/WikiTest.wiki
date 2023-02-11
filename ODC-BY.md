@@ -1,0 +1,7 @@
+https://creativecommons.org/faq/#what-is-creative-commons-and-what-do-you-do
+
+ODC-BY (Open Data Commons Attribution License) is a type of open data license created by the Open Knowledge Foundation. It is used for licensing databases, including databases of public data, and is intended to provide a simple and permissive license for data. The ODC-BY license allows anyone to use and reuse the licensed data, as long as they give attribution to the original source of the data.
+
+The ODC-BY license is considered to be one of the most permissive open data licenses, as it places very few restrictions on the use of the licensed data. This makes it an attractive option for organizations and individuals who want to make their data widely available, while still ensuring that they are properly credited for their contributions.
+
+The ODC-BY license is part of the Open Data Commons suite of licenses, which also includes the [ODC-PDDL](https://github.com/DMonCityU/WikiTest/wiki/ODC-PDDL) (Public Domain Dedication and License) and the [ODC-ODbL](https://github.com/DMonCityU/WikiTest/wiki/ODC-ODbL) (Open Database License). These licenses provide a range of options for licensing open data, ranging from very permissive to more restrictive. The choice of which license to use will depend on the goals and requirements of the data provider and the intended use of the data.
