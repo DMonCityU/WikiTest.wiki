@@ -1,0 +1,9 @@
+https://scholarship.law.wm.edu/cgi/viewcontent.cgi?article=1121&context=libpubs
+
+DRM (Digital Rights Management) is a technology used to control and restrict the use of digital content, such as music, movies, books, and software. DRM is used by content creators and publishers to protect their works from unauthorized distribution and use, and to ensure that they are compensated for their efforts.
+
+DRM works by encoding digital content with [encryption](https://github.com/DMonCityU/WikiTest/wiki/encryption), and then using software to control access to the content. For example, a DRM system may limit the number of devices that a user can play a piece of music on, or restrict the ability to copy or share the content. DRM systems may also be used to control access to the content based on time, location, or other factors.
+
+While DRM has been used to protect digital content for many years, it has also been a source of controversy. Critics argue that DRM systems can be too restrictive, and can limit the ability of users to make reasonable use of the content they have purchased. Some DRM systems have also been criticized for being vulnerable to hacking and circumvention, which can undermine the security of the content.
+
+Overall, DRM remains a controversial and complex issue, with both proponents and opponents of the technology presenting compelling arguments. While DRM may be effective in preventing unauthorized use and distribution of digital content, it is important to strike a balance between protection and reasonable use to ensure that users have access to the content they need in a way that is fair and reasonable.
