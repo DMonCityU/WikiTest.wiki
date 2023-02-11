@@ -1,3 +1,5 @@
+https://scholarship.law.wm.edu/cgi/viewcontent.cgi?article=1121&context=libpubs
+
 Access control is the process of regulating who has access to a computer system, network, or information resource. The goal of access control is to prevent unauthorized access to sensitive or confidential information, and to ensure that users only have access to the resources they need to do their job.
 
 There are several different types of access control systems, including:
