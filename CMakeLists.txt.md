@@ -1,0 +1,5 @@
+"CMakeLists.txt" is the file name for a configuration file used by the [CMake](https://github.com/DMonCityU/WikiTest/wiki/CMake) build system. CMake is an open-source, cross-platform build system that is used to generate native build files for a variety of platforms, including Windows, Linux, and macOS.
+
+The "CMakeLists.txt" file contains instructions for the CMake build system, including the minimum required version of CMake, the project name and version, the source files that need to be compiled, and any dependencies or libraries that the project requires. The file also contains information about how the project should be built, such as the target architecture and target operating system.
+
+The use of CMake and "CMakeLists.txt" files makes it easier to build and maintain complex software projects, as it abstracts the underlying build system and allows developers to focus on writing code, rather than managing build scripts. Additionally, the use of CMake makes it easier to generate native build files for different platforms, as the configuration can be specified in a single file, rather than in separate scripts for each platform.
