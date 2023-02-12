@@ -1,4 +1,4 @@
-FreeBSD is a Unix-based open-source operating system that is derived from BSD (Berkeley Software Distribution), the version of Unix developed at the University of California, Berkeley. It is used on a variety of hardware platforms, including desktop, laptop, and server systems. One of its key features is the TCP/IP stack, which is known for its high performance, stability, and security.
+FreeBSD is a Unix-based open-source operating system that is derived from BSD (Berkeley Software Distribution), the version of Unix developed at the University of California, Berkeley. It is used on a variety of hardware platforms, including desktop, laptop, and server systems. One of its key features is the [TCP/IP](https://github.com/DMonCityU/WikiTest/wiki/TCP-IP) stack, which is known for its high performance, stability, and security.
 
 FreeBSD also has a strong focus on system security, with various security features such as jail, a feature that allows administrators to isolate running applications in a secure environment, and the securelevel mechanism, which allows the system to be locked down in various ways.
 
