@@ -1,0 +1,9 @@
+A GPU (Graphics Processing Unit) is a specialized processor designed to handle the complex and computationally-intensive tasks involved in rendering images and video. GPUs are commonly used in personal computers, workstations, and gaming consoles to improve the visual performance of graphical applications, such as video games and 3D modeling software.
+
+Compared to general-purpose [CPU](https://github.com/DMonCityU/WikiTest/wiki/CPU)s (Central Processing Units), GPUs are optimized for processing large amounts of data in parallel. This makes them well-suited for tasks that can be broken down into many small, independent operations, such as rendering images, video decoding, and image processing.
+
+A typical GPU consists of many simple processing units, called "cores", that work together to perform complex operations in parallel. Each core is designed to perform a specific type of task, such as shading or texture mapping, and can work on multiple pixels or vertices in a single [clock cycle](https://github.com/DMonCityU/WikiTest/wiki/clock-cycle). This allows GPUs to perform many operations in parallel, making them much faster than CPUs for certain types of tasks.
+
+In recent years, the capabilities of GPUs have expanded beyond just rendering graphics, and they are now used for a wide range of computationally-intensive tasks, such as scientific simulations, machine learning, and artificial intelligence. This has led to the development of "General Purpose GPUs" (GPGPUs), which are GPUs that are designed to be used for a wider range of applications beyond just graphics rendering.
+
+GPUs are manufactured by several companies, including Nvidia and AMD, and are integrated into many different types of devices, including desktop and laptop computers, workstations, and gaming consoles. The choice of GPU often depends on the specific needs of the application, as well as the budget, as GPUs can vary significantly in terms of performance and price.
