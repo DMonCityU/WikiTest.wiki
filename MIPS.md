@@ -1,0 +1,9 @@
+MIPS (Microprocessor without Interlocked Pipeline Stages) is a RISC (Reduced Instruction Set Computing) architecture for computer processors. MIPS processors are widely used in a range of devices, including embedded systems, digital consumer electronics, and networking equipment.
+
+One of the key features of MIPS processors is their high performance, which is achieved through the use of [pipelining](https://github.com/DMonCityU/WikiTest/wiki/pipelining), where instructions are executed in parallel. Another important feature is their RISC architecture, which provides a simple, efficient instruction set and requires fewer transistors than more complex instruction set architectures (ISAs). This allows MIPS processors to offer high performance while still being small, inexpensive, and power-efficient.
+
+The MIPS architecture is defined by the instruction set architecture ([ISA](https://github.com/DMonCityU/WikiTest/wiki/ISA)), which specifies the instruction set and programmer's model of the processor. Different versions of the MIPS architecture exist, each with its own ISA, and processors implementing different versions of the architecture are compatible at the binary level.
+
+MIPS processors are manufactured by several companies and are used in a wide range of devices, including embedded systems, digital consumer electronics, and networking equipment. They are also used in a growing number of data center applications, where their high performance can help improve the processing of large amounts of data.
+
+The MIPS architecture is owned and licensed by MIPS Technologies, a subsidiary of [Wave Computing](https://github.com/DMonCityU/WikiTest/wiki/Wave-Computing). MIPS licensees can use the MIPS architecture to design, manufacture, and sell processors based on the architecture. This allows multiple companies to produce compatible processors, creating a thriving ecosystem of compatible devices and software.
