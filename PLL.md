@@ -1,0 +1,9 @@
+Phase-Locked Loop (PLL) is a circuit that is used to generate a stable and precise clock signal for a variety of applications, including computer systems, telecommunications, and audio and video equipment.
+
+A PLL consists of a phase detector, a low-pass filter, and a voltage-controlled oscillator ([VCO](https://github.com/DMonCityU/WikiTest/wiki/VCO)). The phase detector compares the phase of the input signal with the phase of the output signal from the VCO, and generates an error signal that is used to control the frequency of the VCO. The [low-pass filter](https://github.com/DMonCityU/WikiTest/wiki/low-pass-filter) removes high-frequency noise from the [error signal](https://github.com/DMonCityU/WikiTest/wiki/error-signal), ensuring that the VCO operates in a stable and predictable manner.
+
+The PLL operates by locking the phase of the output signal to the phase of the input signal, and maintaining the phase relationship between the two signals even if the frequency of the input signal changes. This allows the PLL to generate a stable clock signal with a precisely controlled frequency, which is used to synchronize the operations of the system.
+
+PLLs are commonly used in computer systems to generate the clock signal that is used to synchronize the operation of the [CPU](https://github.com/DMonCityU/WikiTest/wiki/CPU) and other components in the system. They are also used in telecommunications systems to generate stable clock signals for data transmission and reception, and in audio and video equipment to generate stable clock signals for processing and transmission of audio and video signals.
+
+Overall, PLLs play an important role in many applications, and advances in PLL technology have enabled the development of faster and more precise clock signals for a variety of systems and devices.
