@@ -1,0 +1,5 @@
+Binary obfuscation is a technique used to conceal the meaning of a binary program or code from reverse engineering or tampering. It is often used to protect intellectual property and prevent unauthorized modification or theft of proprietary software.
+
+Obfuscation can be accomplished through a variety of means, such as [code transformations](https://github.com/DMonCityU/WikiTest/wiki/code-transformation), obfuscation of [symbols](https://github.com/DMonCityU/WikiTest/wiki/symbol) and data, and encryption. The goal of binary obfuscation is to make it difficult or time-consuming for an attacker to understand the underlying code, thereby increasing the security of the software.
+
+However, it's important to note that binary obfuscation is not foolproof, and determined attackers may still be able to reverse engineer the code. Additionally, obfuscation can make debugging and maintenance more difficult, so it should be used judiciously and in conjunction with other security measures.
