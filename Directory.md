@@ -4,6 +4,6 @@ Each directory can contain files, other directories, or a combination of both. D
 
 Most modern operating systems, such as Windows, Linux, and macOS, provide a user interface for managing directories and their contents, such as the Windows File Explorer or the macOS Finder. This allows users to create, delete, move, and rename directories, as well as to manipulate the files and directories within them.
 
-Directories can also be manipulated using command-line tools and scripts, which provides more advanced and automated control over the contents of a file system. Common directory-related commands include "cd" for changing the current directory, "ls" for listing the contents of a directory, and "mkdir" for creating a new directory.
+Directories can also be manipulated using command-line tools and scripts, which provides more advanced and automated control over the contents of a file system. Common directory-related commands include "[cd](https://github.com/DMonCityU/WikiTest/wiki/cd)" for changing the current directory, "[ls](https://github.com/DMonCityU/WikiTest/wiki/ls)" for listing the contents of a directory, and "[mkdir](https://github.com/DMonCityU/WikiTest/wiki/mkdir)" for creating a new directory.
 
 Overall, directories play a critical role in organizing and managing the contents of a file system, and are an essential part of most modern operating systems and applications.
