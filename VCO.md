@@ -4,6 +4,6 @@ A VCO consists of an oscillator circuit, such as an [LC tank circuit](https://gi
 
 VCOs are commonly used in Phase-Locked Loops (PLLs), where they are used to generate a stable and precise clock signal. In a PLL, the VCO is controlled by a phase detector that compares the phase of the input signal with the phase of the output signal from the VCO, and generates an error signal that is used to control the frequency of the VCO.
 
-VCOs can also be used to generate signals in the radio frequency ([RF](https://github.com/DMonCityU/WikiTest/wiki/RF)) and microwave frequency ranges, and are often used in communication systems to generate carrier signals for data transmission and reception.
+VCOs can also be used to generate signals in the radio frequency ([RF](https://github.com/DMonCityU/WikiTest/wiki/RF)) and microwave frequency ranges, and are often used in communication systems to generate [carrier signals](https://github.com/DMonCityU/WikiTest/wiki/carrier-signal) for data transmission and reception.
 
 Overall, VCOs play a key role in many applications, and advances in VCO technology have enabled the development of more precise, stable, and flexible oscillators for a variety of systems and devices.
