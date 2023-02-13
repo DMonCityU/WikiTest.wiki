@@ -27,3 +27,26 @@ In the Windows PowerShell window, type "Get-ChildItem Env:". This will display a
 You can also access individual environment variables by using the syntax "%VariableName%". For example, to access the value of the "UserProfile" environment variable, you would type "%UserProfile%".
 
 In summary, you can view the values of environment variables in Windows using the Command Prompt or the Windows PowerShell by using the "set" command or the "Get-ChildItem Env:" command, respectively.
+
+---
+
+The "echo" command is a basic command-line tool that is used to display text on the screen. In the context of environment variables, the "echo" command can be used to display the value of a specific environment variable.
+
+For example, if you want to display the value of the "PATH" environment variable in Windows using the Command Prompt, you would use the following command:
+
+bash
+Copy code
+echo %PATH%
+And in Windows PowerShell, you would use the following command:
+
+bash
+Copy code
+echo $env:PATH
+In both cases, the value of the "PATH" environment variable will be displayed on the screen.
+
+Similarly, in Linux or macOS, you can display the value of an environment variable using the "echo" command followed by the name of the variable preceded by a "$" symbol. For example, to display the value of the "PATH" environment variable, you would use the following command:
+
+bash
+Copy code
+echo $PATH
+In summary, the "echo" command is a simple and straightforward way to display the value of an environment variable in a terminal or command-line interface.
