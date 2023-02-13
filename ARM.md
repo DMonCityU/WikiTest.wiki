@@ -1,0 +1,9 @@
+ARM (Advanced RISC Machine) is a family of reduced instruction set computing ([RISC](https://github.com/DMonCityU/WikiTest/wiki/RISC)) architectures for computer processors and microcontrollers. ARM processors are widely used in a range of devices, from smartphones and tablets to embedded systems and servers.
+
+One of the key features of ARM processors is their low power consumption, which makes them ideal for use in battery-powered devices. Another important feature is their RISC architecture, which provides a simple, efficient instruction set and requires fewer transistors than more complex instruction set architectures (ISAs). This allows ARM processors to offer high performance while still being small, inexpensive, and power-efficient.
+
+The ARM architecture is defined by the instruction set architecture ([ISA](https://github.com/DMonCityU/WikiTest/wiki/ISA)), which specifies the instruction set and programmer's model of the processor. Different versions of the ARM architecture exist, each with its own ISA, and processors implementing different versions of the architecture are compatible at the binary level.
+
+ARM processors are manufactured by several companies and are used in a wide range of devices, including smartphones and tablets, digital cameras, smart home devices, and IoT devices. They are also used in a growing number of server and data center applications, where their low power consumption can help reduce energy costs.
+
+The ARM architecture is owned and licensed by ARM Holdings, a subsidiary of SoftBank Group. ARM licensees can use the ARM architecture to design, manufacture, and sell processors based on the architecture. This allows multiple companies to produce compatible processors, creating a thriving ecosystem of compatible devices and software.
