@@ -1,0 +1,9 @@
+A Voltage-Controlled Oscillator (VCO) is an oscillator circuit that generates a periodic waveform whose frequency is proportional to the magnitude of a control voltage. VCOs are commonly used in a wide range of applications, including telecommunications, audio and video equipment, and computer systems.
+
+A VCO consists of an oscillator circuit, such as an [LC tank circuit](https://github.com/DMonCityU/WikiTest/wiki/LC-tank-circuit) or a [relaxation oscillator](https://github.com/DMonCityU/WikiTest/wiki/relaxation-oscillator), and a control input that allows the frequency of the oscillator to be adjusted. By varying the magnitude of the control voltage, the frequency of the output signal from the VCO can be adjusted, which makes the VCO an important building block in a variety of circuits and systems.
+
+VCOs are commonly used in Phase-Locked Loops (PLLs), where they are used to generate a stable and precise clock signal. In a PLL, the VCO is controlled by a phase detector that compares the phase of the input signal with the phase of the output signal from the VCO, and generates an error signal that is used to control the frequency of the VCO.
+
+VCOs can also be used to generate signals in the radio frequency ([RF](https://github.com/DMonCityU/WikiTest/wiki/RF)) and microwave frequency ranges, and are often used in communication systems to generate carrier signals for data transmission and reception.
+
+Overall, VCOs play a key role in many applications, and advances in VCO technology have enabled the development of more precise, stable, and flexible oscillators for a variety of systems and devices.
