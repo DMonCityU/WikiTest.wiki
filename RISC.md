@@ -1,0 +1,7 @@
+RISC (Reduced Instruction Set Computing) is a computer architecture that uses a limited number of simple, highly-optimized instructions to perform computations. The idea behind RISC is that by reducing the number of instructions, the processor can execute them more quickly and efficiently, leading to improved performance.
+
+In contrast to [CISC](https://github.com/DMonCityU/WikiTest/wiki/CISC) (Complex Instruction Set Computing) architectures, which use a larger number of more complex instructions, RISC architectures typically have a small number of basic instructions that can perform a wide range of tasks. This allows RISC processors to have a simpler, more streamlined design, with fewer transistors and lower power consumption.
+
+RISC processors are designed to perform well with compilers, which translate high-level programming languages into machine code that can be executed by the processor. The simple instruction set of RISC processors makes it easier for compilers to generate efficient machine code, leading to improved performance compared to CISC processors.
+
+RISC architectures are widely used in a variety of devices, including smartphones and tablets, embedded systems, and servers. Some of the most well-known RISC architectures include [ARM](https://github.com/DMonCityU/WikiTest/wiki/ARM), [MIPS](https://github.com/DMonCityU/WikiTest/wiki/MIPS), and [SPARC](https://github.com/DMonCityU/WikiTest/wiki/SPARC). RISC architectures continue to evolve, with new versions incorporating new features and improvements to performance and power efficiency.
