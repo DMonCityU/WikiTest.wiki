@@ -1,0 +1,7 @@
+A carrier signal is a waveform that is used to transmit information or data. The information or data is modulated onto the carrier signal, which is then transmitted over a communication channel to the receiver. At the receiver, the original information or data is extracted from the carrier signal through a process called demodulation.
+
+Carrier signals are used in many different types of communication systems, including radio communication, television broadcasting, and digital communication systems. The frequency of the carrier signal is typically chosen to be in a range that is appropriate for the type of communication system being used, and is often in the radio frequency (RF) or microwave frequency ranges.
+
+In amplitude modulation (AM) and frequency modulation (FM) radio communication, the information or data is [modulated](https://github.com/DMonCityU/WikiTest/wiki/modulation) onto the carrier signal by adjusting the amplitude or frequency of the carrier signal. In digital communication systems, the information or data is typically modulated onto the carrier signal through digital modulation techniques, such as quadrature amplitude modulation ([QAM](https://github.com/DMonCityU/WikiTest/wiki/QAM)) or orthogonal frequency-division multiplexing (OFDM).
+
+Overall, carrier signals play a crucial role in many communication systems, and advances in carrier signal technology have enabled the development of more efficient and effective communication systems for a wide range of applications.
