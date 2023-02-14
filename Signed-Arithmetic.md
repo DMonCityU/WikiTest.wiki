@@ -1,0 +1,7 @@
+Signed arithmetic is a method of performing arithmetic operations on signed numbers, which are numbers that can represent positive or negative values. In signed arithmetic, the most significant bit of a number is used to represent the sign, with 0 representing a positive number and 1 representing a negative number.
+
+Signed arithmetic is used in many computer systems to perform arithmetic operations on integers, and it is often used in combination with two's complement representation, which is a way of representing negative numbers in binary form.
+
+Signed arithmetic has some important properties and rules that must be followed to ensure that the results of arithmetic operations are correct. For example, in signed arithmetic, overflow occurs when the result of an arithmetic operation is too large to be represented in the available number of bits. Overflow can lead to incorrect results and must be handled appropriately in the code.
+
+In summary, signed arithmetic is a method of performing arithmetic operations on signed numbers, where the sign of the number is represented by the most significant bit. It is used in many computer systems and is often used in combination with two's complement representation. Care must be taken to handle overflow and other issues that can arise in signed arithmetic operations.
