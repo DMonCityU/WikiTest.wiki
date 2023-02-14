@@ -1,0 +1,1 @@
+WinZip SFX is a self-extracting archive file format used by the popular WinZip software. This file format allows users to create an archive file that contains all the necessary files for a software installation, along with an SFX program that automatically extracts the files and runs the installation process.
