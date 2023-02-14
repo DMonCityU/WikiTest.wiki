@@ -39,3 +39,19 @@ Here is a list of common encryption techniques:
 [Transposition encryption](https://github.com/DMonCityU/WikiTest/wiki/Transposition-encryption): This is a type of encryption that rearranges the order of the characters in the original message to produce the encrypted message. Examples of transposition encryption techniques include columnar transposition and rail fence cipher.
 
 [Substitution encryption](https://github.com/DMonCityU/WikiTest/wiki/Substitution-encryption): This is a type of encryption that replaces characters in the original message with other characters or symbols to produce the encrypted message. Examples of substitution encryption techniques include Caesar cipher and polyalphabetic substitution cipher.
+
+---
+
+Obfuscation using encryption refers to the process of obscuring the meaning of data or code by applying encryption techniques. The goal of obfuscation is to make it difficult for an attacker or unauthorized person to understand the meaning of the data or code, thereby protecting it from unauthorized access or tampering.
+
+There are various methods of using encryption for obfuscation, including:
+
+Encrypting the entire code or data: This method encrypts the entire code or data, making it unreadable to anyone who does not have the encryption key. This method is typically used to protect sensitive information, such as passwords or financial data.
+
+Encrypting only parts of the code or data: This method encrypts only specific parts of the code or data, such as the data that is transmitted over a network or the code that performs a critical function. This method is often used in conjunction with other obfuscation techniques to increase the overall level of protection.
+
+Using multiple encryption algorithms: This method uses multiple encryption algorithms to encrypt the code or data, making it more difficult for an attacker to reverse-engineer the encryption. For example, a file might be encrypted using AES, and then encrypted again using RSA.
+
+Combining encryption with other obfuscation techniques: This method combines encryption with other obfuscation techniques, such as code obfuscation or data masking, to increase the overall level of protection.
+
+Overall, obfuscation using encryption can be an effective way to protect data and code from unauthorized access and tampering. However, it is important to carefully consider the trade-offs between security and performance when choosing an obfuscation technique, as some methods can impact the performance of the system.
