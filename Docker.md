@@ -10,8 +10,8 @@ Docker has a large and active community, with thousands of official and third-pa
 
 Some of the key benefits of using Docker include:
 
-Portability: Applications can run on any environment that supports Docker, without needing to worry about differences in operating systems, libraries, or configurations.
-Scalability: Docker makes it easier to scale applications by adding or removing containers as needed.
-Isolation: Docker containers provide a level of isolation for applications, ensuring that they are not impacted by other applications or processes on the same host.
-Ease of deployment: Docker makes it easier to deploy applications by bundling everything needed to run the application into a single package, the Docker image.
-Version control: Docker images can be versioned, making it easier to track changes to the application and dependencies over time.
+* Portability: Applications can run on any environment that supports Docker, without needing to worry about differences in operating systems, libraries, or configurations.
+* Scalability: Docker makes it easier to scale applications by adding or removing containers as needed.
+* Isolation: Docker containers provide a level of isolation for applications, ensuring that they are not impacted by other applications or processes on the same host.
+* Ease of deployment: Docker makes it easier to deploy applications by bundling everything needed to run the application into a single package, the Docker image.
+* Version control: Docker images can be versioned, making it easier to track changes to the application and dependencies over time.
