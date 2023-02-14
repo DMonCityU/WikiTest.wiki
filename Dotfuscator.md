@@ -1,0 +1,5 @@
+Dotfuscator is a tool used to protect .NET applications from reverse engineering and tampering. It uses obfuscation techniques to make it more difficult for attackers to understand and modify the code, as well as other security measures to prevent tampering. Dotfuscator can also be used to reduce the size of the code, improving application performance.
+
+Obfuscation techniques applied by Dotfuscator include code renaming, code removal, code and metadata scrambling, and string encryption. In addition to obfuscation, Dotfuscator can also perform other security measures such as adding tamper detection, anti-debugging, and anti-tampering logic to the code.
+
+Dotfuscator is commonly used by .NET developers to protect the intellectual property and secure the applications they develop. By making it harder for attackers to understand and modify the code, Dotfuscator helps to prevent malicious activities such as theft of sensitive information or unauthorized access to resources.
