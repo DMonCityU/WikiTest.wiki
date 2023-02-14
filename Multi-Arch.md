@@ -1,0 +1,3 @@
+"Multi-Arch" refers to the ability to run and support applications built for different computer architectures on a single system. For example, this could mean running both x86 (32-bit) and x86-64 (64-bit) applications on a single system, or running applications built for different microprocessor architectures, such as ARM or MIPS, on the same device.
+
+The goal of multi-arch support is to provide a more flexible and interoperable computing environment, where applications can be easily moved between systems without requiring recompilation or modification. This can be particularly useful for embedded systems and Internet of Things (IoT) devices, where limited hardware resources may require the use of multiple architectures to meet the needs of different applications.
