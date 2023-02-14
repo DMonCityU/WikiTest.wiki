@@ -21,3 +21,21 @@ In XOR encryption, a binary message is combined with a binary encryption key by 
 The security of XOR encryption is based on the key used for encryption and decryption. If the key is kept secret, the encrypted message is secure, as the XOR operation is a reversible function. However, if the key is compromised, the encrypted message can be easily decrypted.
 
 XOR encryption is widely used in many applications, including digital communications, file encryption, and password protection. Despite its simplicity, XOR encryption can provide a reasonable level of security when used in conjunction with other encryption techniques, such as secure key exchange methods and cryptographic hash functions.
+
+---
+
+Here is a list of common encryption techniques:
+
+[Symmetric encryption](https://github.com/DMonCityU/WikiTest/wiki/Symmetric-encryption): This is a type of encryption where the same key is used for both encryption and decryption. Examples of symmetric encryption algorithms include AES, DES, and Blowfish.
+
+[Asymmetric encryption](https://github.com/DMonCityU/WikiTest/wiki/Asymmetric-encryption): This is a type of encryption that uses two different keys for encryption and decryption. Examples of asymmetric encryption algorithms include RSA, Elliptic Curve Cryptography (ECC), and Diffie-Hellman.
+
+[Stream encryption](https://github.com/DMonCityU/WikiTest/wiki/Stream-encryption): This is a type of encryption that encrypts data in small, continuous streams rather than in large blocks. Stream encryption is commonly used for real-time communication, such as voice or video transmission.
+
+[Block encryption](https://github.com/DMonCityU/WikiTest/wiki/Block-encryption): This is a type of encryption that encrypts data in large blocks, usually with a fixed block size. Examples of block encryption algorithms include AES and DES.
+
+[Hash-based encryption](https://github.com/DMonCityU/WikiTest/wiki/Hash-based-encryption): This is a type of encryption that uses a cryptographic hash function to encrypt data. The encrypted data is typically a fixed-length output, known as a message digest, that is unique to the original message. Examples of hash-based encryption algorithms include SHA and MD5.
+
+[Transposition encryption](https://github.com/DMonCityU/WikiTest/wiki/Transposition-encryption): This is a type of encryption that rearranges the order of the characters in the original message to produce the encrypted message. Examples of transposition encryption techniques include columnar transposition and rail fence cipher.
+
+[Substitution encryption](https://github.com/DMonCityU/WikiTest/wiki/Substitution-encryption): This is a type of encryption that replaces characters in the original message with other characters or symbols to produce the encrypted message. Examples of substitution encryption techniques include Caesar cipher and polyalphabetic substitution cipher.
