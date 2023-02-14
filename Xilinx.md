@@ -1,0 +1,7 @@
+Xilinx is a technology company that designs and develops programmable logic devices ([PLD](https://github.com/DMonCityU/WikiTest/wiki/PLD)s), including field-programmable gate arrays ([FPGA](https://github.com/DMonCityU/WikiTest/wiki/FPGA)s), system-on-chips ([SoC](https://github.com/DMonCityU/WikiTest/wiki/SoC)s), and other integrated circuits ([IC](https://github.com/DMonCityU/WikiTest/wiki/IC)s). Founded in 1984, Xilinx is headquartered in San Jose, California and is one of the largest suppliers of PLDs in the world.
+
+FPGAs are integrated circuits that can be reprogrammed in the field to perform specific functions, making them a flexible and adaptable solution for a wide range of applications. They are used in a variety of industries, including aerospace, automotive, broadcast, data center, industrial, and telecommunications, to name a few.
+
+In addition to FPGAs, Xilinx also offers a range of software and tools that are designed to simplify the design and development process for its customers. This includes development environments, [IP](https://github.com/DMonCityU/WikiTest/wiki/IP-Core) (intellectual property) cores, and reference designs, among other things.
+
+Overall, Xilinx is known for its innovative solutions and cutting-edge technology, and is widely recognized as a leader in the field of programmable logic devices. The company's products and solutions are used by engineers, developers, and researchers around the world to build a wide variety of applications and systems.
