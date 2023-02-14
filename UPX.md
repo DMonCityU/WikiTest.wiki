@@ -1,1 +1,3 @@
----
+UPX is an open-source executable packer that can be used to reduce the size of an executable file. UPX compresses the code and data of an executable file and wraps it in a small decompression stub that decompresses the code into memory at runtime.
+
+UPX0 and UPX1 are two compression algorithms used by UPX to pack an executable. UPX0 is the default compression algorithm used by UPX and provides a good trade-off between compression ratio and compression speed. UPX1 is a slower compression algorithm that provides a better compression ratio but takes longer to compress an executable.
