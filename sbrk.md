@@ -1,0 +1,7 @@
+sbrk is a system call in Unix-like operating systems that is used to dynamically allocate memory on the heap. The sbrk function is used by the C library implementation to provide memory allocation services, such as those provided by the malloc function.
+
+The sbrk function works by changing the value of the program break, which is a pointer to the end of the heap. The sbrk function takes a single argument, which is the amount by which to increase or decrease the size of the heap, and returns a pointer to the start of the newly allocated or deallocated memory.
+
+sbrk has been largely replaced by the [mmap](https://github.com/DMonCityU/WikiTest/wiki/mmap) system call, which provides a more flexible way of allocating memory and has become the standard way of allocating memory in modern Unix-like operating systems. However, sbrk is still used by some legacy code and is still supported by most Unix-like operating systems.
+
+In summary, sbrk is a system call in Unix-like operating systems that is used to dynamically allocate memory on the heap. It works by changing the value of the program break, which is a pointer to the end of the heap, and has been largely replaced by the mmap system call in modern operating systems.
