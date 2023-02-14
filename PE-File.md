@@ -11,3 +11,13 @@ A PE file consists of several parts, including:
 * Resource sections: store resources, such as icons, cursors, and bitmaps, used by the program.
 
 PE files are commonly used for Windows executables and DLLs, and are an important part of the Windows operating system. Understanding the PE file format is important for software developers, malware analysts, and reverse engineers who work with Windows executables and DLLs.
+
+---
+
+Section Attribute: refers to the properties or characteristics assigned to a section of a program's executable file.
+
+Readable: Refers to a section attribute that allows the contents of the section to be read by the program or the operating system.
+
+Writeable: Refers to a section attribute that allows the contents of the section to be written to by the program.
+
+Executable: Refers to a section attribute that allows the contents of the section to be executed as machine code. This attribute is typically only assigned to code sections, as they contain the instructions that make up the program.
