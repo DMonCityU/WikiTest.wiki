@@ -1,0 +1,9 @@
+HeapAlloc is a function in the Windows operating system that is used to allocate memory from a heap. A heap is a memory manager provided by the operating system that is used to allocate and deallocate memory within a process.
+
+The HeapAlloc function takes two parameters: a handle to a heap and the size of the memory block to be allocated. The function returns a pointer to the first byte of the allocated memory block, or NULL if the allocation failed.
+
+One of the key advantages of using HeapAlloc over other memory allocation functions, such as malloc or [VirtualAlloc](https://github.com/DMonCityU/WikiTest/wiki/VirtualAlloc), is that the heap provides a more efficient way of allocating and deallocating memory. The heap is optimized for frequent memory allocation and deallocation operations and provides better memory management than other memory allocation functions.
+
+To use HeapAlloc, you first need to retrieve a handle to a heap using the [GetProcessHeap](https://github.com/DMonCityU/WikiTest/wiki/GetProcessHeap) function. Once you have the handle, you can use HeapAlloc to allocate memory from the heap. When you no longer need the memory, you can use the [HeapFree](https://github.com/DMonCityU/WikiTest/wiki/HeapFree) function to deallocate the memory.
+
+In summary, HeapAlloc is a function in the Windows operating system that is used to allocate memory from a heap. A heap is a memory manager provided by the operating system that is used to allocate and deallocate memory within a process. The HeapAlloc function takes a handle to a heap and the size of the memory block to be allocated, and returns a pointer to the first byte of the allocated memory block, or NULL if the allocation failed. The HeapAlloc function provides a more efficient way of allocating and deallocating memory than other memory allocation functions.
