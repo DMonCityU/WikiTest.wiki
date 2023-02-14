@@ -1,0 +1,7 @@
+malloc is a function in the C programming language that is used to dynamically allocate memory on the heap. The malloc function takes a single argument, which is the size of the block of memory that you want to allocate, and returns a pointer to the first byte of the allocated block.
+
+The memory allocated by malloc is not automatically initialized, so you must initialize it yourself if necessary. If you no longer need the memory, you must free it using the [free](https://github.com/DMonCityU/WikiTest/wiki/free) function, which takes a single argument that is the pointer to the memory that you want to free.
+
+malloc is a crucial part of dynamic memory allocation, which allows you to allocate memory at runtime instead of at compile time. This makes it possible to create data structures of arbitrary size, such as linked lists and trees, and to allocate and deallocate memory as needed to manage the memory usage of your program.
+
+In summary, malloc is a function in the C programming language that is used to dynamically allocate memory on the heap. It takes a single argument that specifies the size of the memory block to allocate and returns a pointer to the first byte of the allocated memory. You must initialize the memory yourself and free it using the free function when you are done with it.
