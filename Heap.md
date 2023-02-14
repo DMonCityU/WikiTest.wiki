@@ -11,3 +11,9 @@ To execute code on the heap, the malware program first allocates a block of memo
 However, executing code on the heap is not without its risks and challenges. The process of dynamically generating and executing code on the heap can be difficult to implement correctly, and if not done correctly, can lead to stability and security issues. Additionally, executing code on the heap is often detected by security software as a malicious activity, so it is important to implement techniques to evade detection.
 
 In conclusion, executing code on the heap is a powerful technique used in malware and security-related applications, but it requires a deep understanding of memory management and the underlying hardware architecture, and must be done carefully to avoid security and stability issues.
+
+---
+
+"Decryption on the heap" refers to the process of decrypting encrypted data stored in the heap memory area of a computer program. This is a common technique used by malware and other security-related applications to hide the contents of encrypted data from detection by anti-virus software and other security measures.
+
+To perform decryption on the heap, the malware program first allocates a block of memory on the heap to store the encrypted data. The data is then encrypted and stored in the allocated memory block. When the data needs to be decrypted, the malware program reads the encrypted data from the heap, decrypts it, and uses it as needed.
