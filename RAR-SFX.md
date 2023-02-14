@@ -1,0 +1,1 @@
+RAR SFX is a self-extracting archive file format used by the WinRAR archiving software. It works in a similar way to [WinZip SFX](https://github.com/DMonCityU/WikiTest/wiki/-WinZip-SFX), allowing users to create self-extracting archives that can be easily installed on a user's computer.
