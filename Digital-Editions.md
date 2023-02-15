@@ -1,0 +1,7 @@
+Adobe Digital Editions is a free software application that allows users to view and manage e-books and other digital publications that are protected by Adobe's digital rights management (DRM) technology. It is designed to work with the Adobe eBook platform, which includes the Adobe Content Server and Adobe Reader Mobile SDK.
+
+Digital Editions supports a wide range of e-book formats, including EPUB, PDF, and some proprietary formats. It allows users to customize the appearance of their e-books by adjusting font size, line spacing, and background color, among other settings. It also supports bookmarking, highlighting, and note-taking, which can be synchronized across multiple devices.
+
+One of the main features of Digital Editions is its support for Adobe's DRM technology, which allows publishers to control access to their content and prevent unauthorized copying and distribution. When users purchase an e-book that is protected by Adobe DRM, the file is encrypted and tied to their Adobe ID. This allows the user to access the content on any device that is authorized with the same Adobe ID.
+
+Digital Editions is available for Windows and Mac OS X, and can be downloaded for free from the Adobe website. It is widely used by e-book publishers and distributors, as well as libraries and educational institutions, to provide secure and flexible access to digital content.
