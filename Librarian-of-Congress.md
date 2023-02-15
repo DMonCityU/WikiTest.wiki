@@ -1,0 +1,7 @@
+The Librarian of Congress is the head of the Library of Congress, which is the national library of the United States. The Librarian of Congress is appointed by the President of the United States, with the advice and consent of the Senate, and serves as the chief executive officer of the Library of Congress.
+
+The Librarian of Congress is responsible for overseeing the operations of the Library of Congress, including its vast collections of books, manuscripts, maps, and other materials, as well as its many programs and services. The Librarian is also responsible for advising Congress and other government agencies on matters related to libraries, copyright, and other intellectual property issues.
+
+One of the key roles of the Librarian of Congress is to oversee the U.S. Copyright Office, which is responsible for administering U.S. copyright law and registering copyrights. The Copyright Office is part of the Library of Congress, and the Librarian of Congress serves as the head of the Copyright Office.
+
+The Librarian of Congress is a prestigious and important position, and the individuals who have held this office have played a significant role in shaping the course of American cultural and intellectual life.
