@@ -1,0 +1,9 @@
+Tethered content is content that is tied to a specific device or platform and cannot be easily transferred or accessed on other devices or platforms. This type of content is often protected by digital rights management (DRM) technologies that restrict how it can be used, copied, or distributed.
+
+Examples of tethered content include e-books, music, movies, and other digital media that are protected by DRM. In some cases, tethered content may be restricted to specific devices or platforms, such as books that can only be read on a particular e-reader device, or music that can only be played on a specific music player.
+
+The use of tethered content is often controversial, as it can limit the ability of users to access and use the content they have purchased. However, it is also a means for content owners to protect their intellectual property and ensure that their content is not pirated or distributed without their consent.
+
+In recent years, there has been a trend towards open formats and standards that allow content to be more easily shared and accessed across different devices and platforms. This has led to the development of alternative formats for digital media, such as open e-book formats like EPUB and open audio formats like Ogg Vorbis, that are not tethered to specific devices or platforms.
+
+Overall, tethered content is a way for content owners to protect their intellectual property, but it can also limit the ability of users to access and use their content as they see fit. As technology continues to evolve, it is likely that we will see further developments in this area as content owners and users continue to grapple with the balance between access and protection of digital content.
