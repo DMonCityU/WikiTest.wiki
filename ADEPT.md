@@ -1,0 +1,7 @@
+ADEPT (Adobe Digital Experience Protection Technology) is a set of digital rights management (DRM) technologies developed by Adobe Systems to control access to and prevent unauthorized copying and distribution of digital content. ADEPT is used primarily for protecting e-books and other types of digital publications, and is implemented in Adobe Digital Editions software and Adobe Content Server, which is used by publishers and distributors to manage and distribute e-books.
+
+ADEPT uses a combination of encryption, authentication, and authorization techniques to protect digital content. When an e-book is protected by ADEPT, it is encrypted using a unique key that is tied to the user's Adobe ID. This key is used to decrypt the content when it is opened in Adobe Digital Editions, and is also used to control access to the content based on the user's authorization.
+
+ADEPT is designed to be a flexible and scalable DRM solution that can be customized to meet the needs of different publishers and content distributors. It allows publishers to set a variety of usage restrictions on their content, such as limiting the number of devices on which an e-book can be installed, restricting the ability to copy and print the content, and specifying a time period during which the content can be accessed.
+
+While ADEPT has been widely adopted by publishers and distributors of e-books, it has also been criticized for its impact on the user experience and for the restrictions it places on users' ability to access and use digital content.
