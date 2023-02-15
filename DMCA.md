@@ -1,0 +1,7 @@
+The Digital Millennium Copyright Act (DMCA) is a United States copyright law that was enacted in 1998. The DMCA has two main goals: to update copyright law for the digital age, and to provide legal protections for online service providers (such as internet service providers and website owners) that host user-generated content.
+
+The DMCA includes provisions that make it illegal to circumvent digital rights management (DRM) technologies that are used to protect copyrighted works, and also makes it illegal to manufacture or distribute technologies that are designed to circumvent DRM. The law also provides a process for copyright owners to send takedown notices to online service providers, requesting that infringing content be removed from their platforms.
+
+In addition to its provisions for copyright protection, the DMCA also includes the "safe harbor" provisions, which protect online service providers from liability for infringing content uploaded by their users, as long as they comply with certain conditions. These conditions include having a policy for terminating repeat infringers, and responding to takedown notices in a timely manner.
+
+The DMCA has been the subject of much controversy and criticism, with some arguing that it has been used to stifle free speech and creativity, while others argue that it is necessary to protect intellectual property rights in the digital age.
