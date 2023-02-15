@@ -1,0 +1,7 @@
+PlayReady is a digital rights management (DRM) technology developed by Microsoft that is used to protect copyrighted content from being copied, distributed, or played without authorization. PlayReady is used by a variety of media platforms, including video streaming services, online stores, and digital media devices.
+
+PlayReady is designed to support a wide range of content types, including video, audio, and e-books. The technology is built into a variety of devices, including set-top boxes, game consoles, smartphones, and tablets. PlayReady uses a combination of encryption, authentication, and rights management technologies to protect content from unauthorized access and distribution.
+
+PlayReady offers a range of features for content owners and distributors, including flexible license delivery, multi-platform support, and robust security. The technology also supports a range of business models, including subscription-based services, pay-per-view, and rental.
+
+PlayReady is a popular choice for media companies that want to protect their content from piracy and unauthorized distribution. The technology has been adopted by a variety of media platforms, including Netflix, Hulu, and Amazon Prime Video.
