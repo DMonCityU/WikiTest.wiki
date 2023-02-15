@@ -84,7 +84,7 @@ Dingledy, F. W., & Matamoros, A. B. (2016). What is digital rights management? L
 * [DRM](https://github.com/DMonCityU/WikiTest/wiki/DRM)
 * [Silverlight](https://github.com/DMonCityU/WikiTest/wiki/Silverlight)
 * [PrimeTime](https://github.com/DMonCityU/WikiTest/wiki/PrimeTime)
-* [Audio/Video Stream](https://github.com/DMonCityU/WikiTest/wiki/Audio/Video-Stream)
+* [Audio/Video Stream](https://github.com/DMonCityU/WikiTest/wiki/Audio-Video-Stream)
 * [Exclusive Right](https://github.com/DMonCityU/WikiTest/wiki/Exclusive-Right)
 * [Protected Right](https://github.com/DMonCityU/WikiTest/wiki/Protected-Right)
 * [Piracy](https://github.com/DMonCityU/WikiTest/wiki/Piracy)
