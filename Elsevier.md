@@ -1,0 +1,7 @@
+Elsevier is a leading provider of information solutions for academic, research, and professional customers worldwide. The company was founded in 1880 and is headquartered in Amsterdam, Netherlands.
+
+Elsevier publishes over 2,500 journals and more than 35,000 book titles, covering a wide range of subject areas, including science, technology, medicine, social sciences, and the humanities. The company's online platforms, such as ScienceDirect, Scopus, and Mendeley, provide access to scholarly content, research data, and analytics tools for researchers, institutions, and professionals.
+
+Elsevier is also a provider of digital tools and services to support research and innovation, such as Pure, a research information management system, and Reaxys, a chemistry research solution. In addition, the company offers consulting services, training, and professional development programs to help researchers and institutions build their skills and knowledge.
+
+Elsevier has been recognized for its innovative solutions and impact on the research community, but has also faced criticism over its business practices and pricing models. The company has been involved in several controversies over its role in the academic publishing industry, including disputes with universities over access to research articles, and allegations of price gouging and anti-competitive practices.
