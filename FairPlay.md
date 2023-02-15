@@ -1,0 +1,7 @@
+FairPlay is a digital rights management (DRM) technology developed by Apple Inc. It is used to protect digital content such as music, videos, and e-books from being pirated and illegally distributed.
+
+FairPlay encrypts digital content and restricts access to it to authorized devices and users. When users purchase content from the iTunes Store or other Apple services, the content is encrypted with FairPlay and can only be played on devices that have been authorized by the user's Apple ID.
+
+FairPlay uses a combination of encryption and authorization methods to protect content. When a user purchases content, the device and Apple ID are registered with Apple's servers, and the content is encrypted with a unique key that is tied to the user's Apple ID and device. This key is then used to decrypt the content when it is played on the authorized device.
+
+FairPlay has been used by Apple since the launch of the iTunes Store in 2003, and has been updated over the years to support new types of content and devices. However, it has also been criticized by some users and publishers for limiting the ability to use purchased content on non-Apple devices and for the difficulty of removing the DRM protection from content.
