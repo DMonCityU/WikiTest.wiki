@@ -1,0 +1,7 @@
+EBSCO is a provider of online research databases, e-books, and other digital content for academic libraries, public libraries, and other institutions. The company was founded in 1944 and is headquartered in Ipswich, Massachusetts, USA.
+
+EBSCO provides access to a wide range of digital content, including scholarly journals, magazines, newspapers, e-books, and other types of reference material. The company's research databases cover a variety of subject areas, including science, engineering, medicine, social sciences, humanities, and more. Some of EBSCO's most popular research databases include Academic Search Complete, Business Source Complete, and MEDLINE with Full Text.
+
+In addition to its research databases, EBSCO also offers a variety of other products and services, including library automation software, e-books, and digital archives. The company's e-book collection includes more than 300,000 titles from a variety of publishers, and is available to libraries and other institutions on a subscription basis.
+
+EBSCO is known for its strong commitment to customer service and support. The company provides a range of training and support resources to help users get the most out of its products and services, including online tutorials, webinars, and a dedicated customer support team.
