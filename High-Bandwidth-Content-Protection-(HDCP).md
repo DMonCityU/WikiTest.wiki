@@ -1,0 +1,9 @@
+High-bandwidth Digital Content Protection (HDCP) is a digital rights management (DRM) and encryption system used to protect digital audio and video content transmitted over high-bandwidth digital interfaces, such as HDMI and DisplayPort.
+
+HDCP was developed by Intel Corporation in 2003 and is used to prevent unauthorized copying and distribution of high-definition content. The system works by encrypting the audio and video data as it is transmitted from the source device, such as a Blu-ray player or streaming device, to the display device, such as a television or monitor.
+
+HDCP uses a system of encryption keys to protect the content, with each device in the chain having its own unique key. When a source device sends audio and video data to a display device, the two devices communicate with each other to verify that they both have authorized keys and are allowed to transmit and receive the content. If the keys are not authorized or if the content is being transmitted through an unauthorized device, the system will prevent the content from being displayed.
+
+HDCP has been criticized by some for its impact on user freedom and the ability to make backups of digital content. In addition, the system has been subject to several successful attacks by hackers and security researchers, who have been able to bypass the encryption and extract the content from the transmission.
+
+Despite its limitations and vulnerabilities, HDCP remains an important component of the digital audio and video industry and has helped to prevent widespread piracy and unauthorized distribution of high-definition content.
