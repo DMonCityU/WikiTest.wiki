@@ -1,0 +1,7 @@
+A DVD (Digital Versatile Disc) is a digital optical disc storage medium that was introduced in the late 1990s as a successor to the CD (Compact Disc). DVDs use a laser to read and write data on the disc, with a single-layer disc capable of storing up to 4.7 GB of data and a [dual-layer disc](https://github.com/DMonCityU/WikiTest/wiki/dual-layer-disc) capable of storing up to 8.5 GB.
+
+DVDs can be used to store a wide variety of digital media, including movies, television shows, music, and software. DVDs use a variety of technologies to protect the content from unauthorized copying and distribution, including Content Scramble System (CSS) encryption and regional coding, which limits the playback of discs to specific regions of the world.
+
+DVDs are typically played using a DVD player, which is designed to read the data on the disc and play the content on a compatible television or monitor. Some computers also include a built-in DVD player, or an external player can be connected via USB.
+
+The popularity of DVDs has declined in recent years due to the rise of streaming services and other digital media formats. However, DVDs remain a popular medium for movies and other types of video content, and are still widely used in many parts of the world.
