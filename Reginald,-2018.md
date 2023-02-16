@@ -1,0 +1,1 @@
+Reginald, W (2018). Mastering Reverse Engineering. Packt Publishing. (ISBN: 9781788838849 )
