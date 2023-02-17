@@ -1,0 +1,7 @@
+The Federal Information Security Modernization Act (FISMA) is a United States law that was enacted in 2014 as an update to the original Federal Information Security Management Act of 2002. FISMA requires federal agencies to develop, implement, and maintain an information security program to protect the confidentiality, integrity, and availability of federal information and information systems.
+
+The law requires federal agencies to conduct annual risk assessments and develop risk-based information security plans, which must be reviewed and updated on a regular basis. FISMA also requires agencies to develop and implement security controls and monitoring procedures to ensure the confidentiality, integrity, and availability of their information and information systems.
+
+In addition, FISMA requires federal agencies to report security incidents to the Department of Homeland Security and to establish procedures for responding to and mitigating security incidents. The law also requires agencies to provide security awareness training to employees and contractors who have access to federal information and information systems.
+
+FISMA is a critical piece of legislation in the United States' efforts to improve cybersecurity and protect federal information and information systems. It establishes a framework for federal agencies to manage risk and implement effective security controls, and helps to ensure the confidentiality, integrity, and availability of federal information.
