@@ -1,0 +1,7 @@
+LAPS stands for Local Administrator Password Solution, which is a Microsoft tool used to manage the local administrator account passwords on Windows computers. The local administrator account is a built-in account that is present on every Windows computer and can be used to manage the computer when domain accounts are not available.
+
+LAPS is designed to address the security risks associated with the use of a common local administrator account password across an organization's computers. With LAPS, each computer has a unique password for its local administrator account that is periodically changed by a central service, which helps to reduce the risk of unauthorized access and lateral movement in the event of a security breach.
+
+LAPS is a free tool provided by Microsoft, and it integrates with Active Directory to provide centralized management of local administrator account passwords. With LAPS, organizations can store passwords in a secure manner, audit password changes, and delegate password management to specific users or groups.
+
+Implementing LAPS can be an effective way to improve the security of Windows environments, but it is important to ensure that the tool is properly configured and maintained. Organizations should also ensure that they have appropriate controls in place to protect the LAPS service and passwords from unauthorized access.
