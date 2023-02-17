@@ -1,0 +1,1 @@
+[Privileged Access Management (PAM)](https://github.com/DMonCityU/WikiTest/wiki/Privileged-Access-Management-(PAM))
