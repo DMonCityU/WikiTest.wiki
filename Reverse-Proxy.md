@@ -1,0 +1,7 @@
+A reverse proxy is a server or software application that acts as an intermediary for client requests to one or more servers. In contrast to a traditional proxy, which sits between a client and a server and forwards requests from the client to the server, a reverse proxy sits in front of the server and forwards requests from the server to the client.
+
+The reverse proxy is typically used to provide load balancing, caching, and security features. For example, a reverse proxy might distribute incoming requests across multiple web servers to ensure that the load is evenly distributed, or it might cache frequently requested content to reduce the load on the back-end servers.
+
+In addition to load balancing and caching, a reverse proxy can also provide security features such as SSL/TLS encryption, access control, and content filtering. By acting as a gateway between the client and the server, the reverse proxy can help protect the server from attacks and reduce the risk of data breaches.
+
+Overall, the reverse proxy is a versatile tool that can be used to improve the performance, security, and scalability of web applications and services. It is commonly used in large-scale web applications and services, as well as in cloud computing environments and content delivery networks.
