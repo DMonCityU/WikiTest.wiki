@@ -19,6 +19,7 @@ int main() {
 
     return 0;
 }
+
 In this example, the MAX_COMPUTERNAME_LENGTH constant is used to define the maximum size of the computer name buffer. The function is called with the buffer and its size as parameters, and the resulting computer name is printed to the console. If an error occurs, an error message is printed instead.
 
 
