@@ -1,0 +1,7 @@
+PsExec is a command-line tool developed by Microsoft that allows administrators to remotely execute commands or run processes on one or more remote computers. PsExec enables system administrators to manage and troubleshoot remote machines from a central location without requiring them to physically access the remote machine.
+
+With PsExec, administrators can execute commands or run applications on remote machines as if they were running locally. This can be very useful for tasks such as installing or updating software on multiple machines simultaneously or troubleshooting issues on remote machines.
+
+To use PsExec, an administrator must have administrative credentials on the remote machine, and the remote machine must have the Windows File and Printer Sharing ([SMB](https://github.com/DMonCityU/WikiTest/wiki/SMB)) protocol enabled. The administrator can then use PsExec to run a command or application on the remote machine, specifying the remote machine name and the command or application to execute.
+
+PsExec is a powerful tool, but it should be used with caution to avoid unintended consequences. For example, if an administrator executes a command or application on the wrong machine, it could result in data loss, system instability, or other issues. As with any remote administration tool, best practices dictate that administrators should take appropriate precautions and thoroughly test any commands or applications before running them on production systems.
