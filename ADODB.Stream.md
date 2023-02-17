@@ -1,0 +1,3 @@
+ADODB.Stream is an object in ActiveX Data Objects ([ADO](https://github.com/DMonCityU/WikiTest/wiki/ADO)) technology that allows reading and writing of binary files. It can be used to read and write files such as images, videos, and documents. The ADODB.Stream object provides methods for opening a file, reading or writing data, and saving the file.
+
+This object is often used in [VBScript](https://github.com/DMonCityU/WikiTest/wiki/VBScript) and [PowerShell](https://github.com/DMonCityU/WikiTest/wiki/PowerShell) scripts to download and execute malicious files. Attackers can use this object to download and execute malware on a victim's machine. Therefore, it is recommended to restrict or monitor the use of ADODB.Stream in enterprise environments.
