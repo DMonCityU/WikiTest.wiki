@@ -1,0 +1,7 @@
+Mimikatz is a popular open-source tool used for retrieving Windows authentication credentials from memory, as well as performing other post-exploitation activities. It was created by Benjamin Delpy, a security researcher and developer, and has been used by both white hat and black hat hackers.
+
+Mimikatz is designed to exploit vulnerabilities in the Windows security model, specifically the way that Windows stores and manages user authentication credentials. It works by extracting sensitive information such as passwords and hashes from the Windows Security Support Provider Interface (SSPI) and Local Security Authority Subsystem Service (LSASS) memory, which are used by Windows to store user authentication information.
+
+Mimikatz can also perform other post-exploitation activities such as token manipulation, pass-the-hash attacks, and privilege escalation. It is commonly used by penetration testers and red teams to assess the security of Windows environments, but it has also been used by malicious actors to steal sensitive information or gain unauthorized access to systems.
+
+It is important for organizations to be aware of the potential risks posed by tools like Mimikatz and to take steps to prevent unauthorized access to sensitive systems and data. This can include implementing strong access controls, monitoring for suspicious activity, and keeping software and systems up to date with the latest security patches and updates.
