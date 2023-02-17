@@ -1,0 +1,7 @@
+Split tunneling is a networking technique that allows a user to access two different networks simultaneously, where traffic is split between them. In split tunneling, the [VPN](https://github.com/DMonCityU/WikiTest/wiki/VPN) (Virtual Private Network) client routes some network traffic through the encrypted VPN tunnel while allowing other traffic to travel directly to its destination.
+
+For example, in a work from home scenario, a user may need to access corporate resources via the VPN tunnel while simultaneously browsing the internet using their home network. Split tunneling would allow the user to do this by sending traffic to the corporate network through the VPN tunnel, while sending other traffic through the user's local internet connection.
+
+Split tunneling can have advantages in terms of improved network performance, as it reduces the amount of data that needs to be transmitted through the VPN tunnel, which can help reduce latency and increase network speed. However, it can also introduce security risks, as traffic that is not sent through the VPN tunnel is not encrypted and is therefore more vulnerable to interception or attack.
+
+As a result, organizations may choose to restrict split tunneling in order to ensure that all network traffic is sent through the VPN tunnel and is subject to the same level of encryption and security controls. Alternatively, split tunneling may be allowed but with specific policies and controls in place to manage the security risks associated with it.
