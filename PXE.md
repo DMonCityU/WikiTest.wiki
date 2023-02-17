@@ -1,0 +1,3 @@
+PXE (Preboot Execution Environment) is a client-server environment that allows a computer to boot and run an operating system over the network. The PXE protocol is a part of the EFI and BIOS firmware standard, and is used to boot diskless computers or to deploy operating systems to large numbers of computers over a network.
+
+With PXE, a computer without a hard drive can be configured to boot an operating system over the network, allowing the computer to be used as a client in a thin client computing environment, or to install or update operating systems on multiple computers in a network. PXE booting requires a PXE server, which provides the network boot image and configuration information to the client computer.
