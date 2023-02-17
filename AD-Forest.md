@@ -1,0 +1,7 @@
+An Active Directory (AD) forest is a collection of one or more AD domains that share a common schema, configuration, and global catalog. An AD domain is a logical grouping of computers, users, and other objects that share a common security boundary and trust relationship.
+
+In an AD forest, the domain trees are connected by transitive trusts, which allows users and resources to be shared across multiple domains. The global catalog contains information about all objects in the forest, including users, groups, and computers, and enables users to search for objects in any domain.
+
+Each domain in the forest has its own domain name and can have its own domain-specific policies, but it shares the same forest-wide policies and configuration. This allows administrators to manage multiple domains in a centralized manner and provides a high degree of flexibility and scalability.
+
+AD forests are commonly used in enterprise environments to provide centralized authentication and authorization services for users and resources across multiple domains. They can also be used to support complex application architectures, such as multi-tier web applications, and to enable seamless integration with other directory services and identity providers.
