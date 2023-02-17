@@ -1,0 +1,7 @@
+WPA2 (Wi-Fi Protected Access II) is a security protocol used to secure wireless networks. It is an improved version of the original WPA protocol, and is designed to provide stronger security and better protection against hacking attempts.
+
+WPA2 uses the Advanced Encryption Standard ([AES](https://github.com/DMonCityU/WikiTest/wiki/AES)) encryption algorithm, which is considered to be one of the strongest encryption methods available today. It also includes additional security features such as message integrity checks and key derivation functions to protect against attacks.
+
+WPA2 supports two different modes of operation: Personal ([Pre-Shared Key](https://github.com/DMonCityU/WikiTest/wiki/Pre-Shared-Key)) mode and Enterprise mode. In Personal mode, users are required to enter a password to access the network. In Enterprise mode, the network uses a RADIUS (Remote Authentication Dial-In User Service) server to authenticate users and provide access control.
+
+While WPA2 is considered to be a strong security protocol, it is not completely immune to attacks. For example, the KRACK (Key Reinstallation Attack) vulnerability discovered in 2017 showed that WPA2 is vulnerable to certain types of attacks that exploit weaknesses in the protocol. However, updates and patches were released to address the KRACK vulnerability and other security issues. It is always recommended to keep Wi-Fi access points and client devices updated with the latest security patches to minimize the risk of attacks.
