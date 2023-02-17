@@ -1,0 +1,5 @@
+In computing, a cold boot refers to the process of starting up a computer or other electronic device from a fully powered-off state. During a cold boot, power is initially applied to the hardware components, and the firmware or boot loader is loaded from the device's non-volatile memory, such as ROM or flash memory. The operating system is then loaded from disk or other storage medium, and the computer is ready to use.
+
+A cold boot is in contrast to a [warm boot](https://github.com/DMonCityU/WikiTest/wiki/warm-boot), which refers to restarting a computer or device without fully powering it off. In a warm boot, the computer's hardware components are not fully reset, and the boot loader is typically not loaded from non-volatile memory. Instead, the operating system restarts by reloading the necessary components from RAM or disk.
+
+In some cases, a cold boot may be necessary to fix certain issues with a computer or device, such as a frozen or unresponsive system. Additionally, some operating systems and applications may require a cold boot to properly initialize and function correctly.
