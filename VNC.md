@@ -1,0 +1,7 @@
+VNC (Virtual Network Computing) is a remote desktop sharing protocol that allows users to access and control a remote computer over a network. With VNC, users can view the desktop of a remote computer and interact with it as if they were sitting in front of it.
+
+VNC works by transmitting screen updates from the remote computer to the user's computer and transmitting keyboard and mouse inputs from the user's computer back to the remote computer. This allows the user to control the remote computer as if they were physically present at its location.
+
+VNC software typically includes a VNC server component, which is installed on the remote computer, and a VNC viewer component, which is installed on the user's computer. The server component captures the screen updates and input from the keyboard and mouse, and transmits them over the network to the viewer component. The viewer component then displays the remote desktop on the user's computer and sends keyboard and mouse input back to the server component.
+
+VNC is often used for remote technical support, remote administration, and remote access to files and applications. However, because VNC transmits data over the network in an unencrypted form, it is generally not considered secure for use over public networks or the Internet. To enhance security, VNC can be used in conjunction with a VPN (Virtual Private Network) or SSH (Secure Shell) tunnel, or with encryption enabled on the VNC session.
