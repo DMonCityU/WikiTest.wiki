@@ -1,0 +1,7 @@
+A Privileged Admin Workstation (PAW) is a dedicated workstation that is used exclusively for performing privileged tasks by IT administrators. The primary purpose of a PAW is to provide a secure environment for performing tasks that require elevated privileges, such as system configuration changes, software installation, and user account management.
+
+A PAW is designed to be a highly secure and locked-down environment. It typically runs a minimal set of applications and services, and may be isolated from the rest of the corporate network to minimize the risk of compromise. The workstation is also hardened to reduce the attack surface and prevent unauthorized access.
+
+In addition to providing a secure environment for privileged tasks, a PAW can help organizations comply with security and regulatory requirements. For example, some compliance frameworks require organizations to implement additional controls for managing privileged access, such as requiring administrators to use dedicated workstations or requiring multi-factor authentication for privileged access.
+
+PAWs can be an effective tool for managing privileged access and minimizing the risk of security breaches. By creating a separate, secure environment for performing privileged tasks, organizations can reduce the risk of unauthorized access, data loss, and other security incidents.
