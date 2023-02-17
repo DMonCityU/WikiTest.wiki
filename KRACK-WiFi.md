@@ -1,0 +1,7 @@
+KRACK (Key Reinstallation Attack) is a security vulnerability that affects the WPA2 protocol used for securing Wi-Fi networks. KRACK was discovered in 2017 by a security researcher and can allow an attacker to intercept and decrypt Wi-Fi traffic, even if it is encrypted with [WPA2](https://github.com/DMonCityU/WikiTest/wiki/WPA2).
+
+The vulnerability is caused by a flaw in the WPA2 protocol itself, specifically in the way that keys are exchanged between the client and the access point. An attacker who is within range of the Wi-Fi network can exploit this vulnerability to force the client to reinstall a previously used encryption key, which can then be used to intercept and decrypt the client's Wi-Fi traffic.
+
+KRACK can be particularly dangerous because it affects all devices that use WPA2 for Wi-Fi encryption, including smartphones, laptops, and other [IoT](https://github.com/DMonCityU/WikiTest/wiki/IoT) devices. Additionally, the attack can be carried out without the attacker needing to know the Wi-Fi network's password, as it is a vulnerability in the protocol itself.
+
+To mitigate the risk of KRACK, it is important to ensure that Wi-Fi access points and client devices are updated with the latest security patches. Additionally, using a Virtual Private Network ([VPN](https://github.com/DMonCityU/WikiTest/wiki/VPN)) or other secure communication method can help to protect against KRACK and other Wi-Fi-based attacks.
