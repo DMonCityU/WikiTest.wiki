@@ -1,0 +1,5 @@
+ADO stands for ActiveX Data Objects, which is a set of [COM](https://github.com/DMonCityU/WikiTest/wiki/COM) (Component Object Model) objects and interfaces for accessing data sources. It is a high-level data access interface that enables programmers to access data from various data sources like databases, spreadsheets, and text files. ADO is a part of the [Microsoft Data Access Components (MDAC)](https://github.com/DMonCityU/WikiTest/wiki/Microsoft-Data-Access-Components-(MDAC)) stack, which includes OLE DB and ODBC interfaces.
+
+Using ADO, developers can write applications that can access and manipulate data from different data sources, without having to learn the details of each specific database management system. ADO provides a consistent way to access data, regardless of the underlying data source.
+
+ADO allows the creation of client-side and server-side scripting. It can be used with various programming languages such as C++, C#, Visual Basic, and Java.
