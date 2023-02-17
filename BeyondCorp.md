@@ -1,0 +1,7 @@
+BeyondCorp is a security model developed by Google that is designed to provide a secure, user-centric, and scalable approach to enterprise security. The model is based on the principle of "[Zero Trust](https://github.com/DMonCityU/WikiTest/wiki/Zero-Trust)" security, which assumes that all network traffic is potentially dangerous and should be treated with caution, regardless of its origin or destination.
+
+Under the BeyondCorp model, traditional network perimeters are replaced with a user-centric security architecture that is based on the principles of identity, context, and device security. Access to corporate resources is determined by a set of policies that take into account the user's identity, the context in which they are accessing the resource, and the security status of the device they are using.
+
+To implement BeyondCorp, organizations typically use a range of security technologies, including identity and access management ([IAM](https://github.com/DMonCityU/WikiTest/wiki/IAM)) systems, multi-factor authentication (MFA), device management, and network segmentation. These technologies work together to ensure that only authorized users with properly secured devices can access corporate resources.
+
+The BeyondCorp model has been adopted by many organizations as a way to modernize their security approach, and has been credited with improving security and reducing the risk of data breaches. However, implementing BeyondCorp can be challenging, and requires significant investment in technology, processes, and culture change.
