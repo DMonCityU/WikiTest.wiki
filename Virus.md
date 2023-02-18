@@ -1,0 +1,5 @@
+A virus is a type of malicious software (malware) that is designed to self-replicate and spread from one computer or device to another. Viruses are often spread through infected email attachments, file downloads, or by exploiting security vulnerabilities in software or operating systems.
+
+Once a virus infects a system, it can cause a wide range of damage, from simply annoying pop-up messages to serious system crashes, data loss, and even identity theft. Some viruses are designed to steal personal information, while others are created to cause harm to specific targets or to launch larger-scale attacks, such as Distributed Denial of Service ([DDoS](https://github.com/DMonCityU/WikiTest/wiki/DDoS)) attacks.
+
+Antivirus software is designed to detect and remove viruses from infected systems, but new and more sophisticated viruses are constantly being developed, making it difficult for antivirus programs to keep up with the ever-evolving threat landscape.
