@@ -1,0 +1,1 @@
+https://superuser.com/questions/1700164/does-it-matter-if-i-set-a-weak-password-for-wsl
