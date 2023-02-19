@@ -1,0 +1,4 @@
+https://www.youtube.com/watch?v=3c-iBn73dDE
+
+docker pull redis
+docker ps
