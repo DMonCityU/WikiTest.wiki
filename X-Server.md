@@ -1,0 +1,5 @@
+X Server is a software component that provides the graphical user interface (GUI) for Unix-based operating systems, including Linux and macOS. It is responsible for managing the display hardware and rendering graphical applications, such as windows, icons, menus, and widgets.
+
+The X Server works by receiving input events, such as mouse and keyboard events, from the user and sending them to the appropriate applications. It also receives display information from applications and renders it on the screen. The X Server communicates with the display hardware via a device driver, which allows it to control the display resolution, refresh rate, and other display settings.
+
+X Server uses a client-server architecture, where the server component (Xorg) runs on the local machine and manages the display hardware, while the client components (such as window managers and desktop environments) run on remote machines and communicate with the server over a network. This allows applications to be run on one machine while displaying their output on another, which is commonly used in thin client and remote desktop setups.
