@@ -1,0 +1,1 @@
+nc is a command-line tool used for reading and writing data across network connections. It can be used to create both TCP and UDP connections and can be used for various tasks such as port scanning, transferring files, or as a backdoor to execute commands remotely. It is often referred to as "netcat".
