@@ -1,0 +1,1 @@
+The hostname -I command is used to display the IP addresses of the network interfaces of the current system. The output may include one or more IPv4 or IPv6 addresses separated by space.
