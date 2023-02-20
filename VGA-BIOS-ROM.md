@@ -1,0 +1,5 @@
+VGA BIOS ROM (Basic Input/Output System Read-Only Memory) is a type of [firmware](https://github.com/DMonCityU/WikiTest/wiki/firmware) that is stored on a ROM chip on the video card or motherboard. It contains the software that initializes and controls the VGA graphics card during the boot process, and provides a standardized interface for accessing the video hardware.
+
+The VGA BIOS ROM is responsible for performing basic tasks such as configuring the graphics card's memory, setting up the display modes, and detecting connected display devices. It also provides a set of functions that can be called by the operating system or applications to perform more advanced graphics operations, such as drawing lines and filling rectangles.
+
+In addition to the basic VGA functionality, some VGA BIOS ROMs may also include support for other features such as video overlay, TV output, and hardware acceleration for 3D graphics. The contents of the VGA BIOS ROM can vary depending on the manufacturer of the graphics card, and may be updated or customized by the user or system builder.
