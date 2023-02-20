@@ -10,3 +10,13 @@ Moral Duty
 Privacy
 Transparency
 [Umwelt](https://github.com/DMonCityU/WikiTest/wiki/Umwelt)
+Moral Patient
+Affective Computing
+Autonomic Computing
+Double Contingenncy Problem
+Rechtsstaat
+Ontological Friction
+Positive Freedom
+Negative Freedom
+
+
