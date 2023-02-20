@@ -1,0 +1,5 @@
+BIOS ROM (Basic Input/Output System Read-Only Memory) is a type of firmware that is stored on a ROM chip on the motherboard of a computer. It contains the software that initializes and controls the hardware during the boot process, before the operating system takes over.
+
+The BIOS ROM is responsible for performing a series of tests and checks to ensure that the hardware components are functioning properly, and then loads the operating system from the storage device, such as a hard drive or solid-state drive. The BIOS ROM also provides a standardized interface for accessing the hardware components, such as the keyboard, mouse, and disk drives.
+
+The contents of the BIOS ROM can vary depending on the manufacturer of the motherboard, and may be updated or customized by the user or system builder. The BIOS ROM is also responsible for storing various system settings, such as the date and time, boot order, and hardware configurations. These settings can be accessed and modified through a setup program that is typically accessed by pressing a key during the boot process, such as F2 or Del.
