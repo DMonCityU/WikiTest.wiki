@@ -28,4 +28,4 @@ ht<span>tp</span>s://superuser.com/questions/1700164/does-it-matter-if-i-set-a-w
 
 [Drive Mount](https://github.com/DMonCityU/WikiTest/wiki/Drive-Mount)
 
-[/etc/wsl.conf](https://github.com/DMonCityU/WikiTest/wiki/etc/wsl.conf)
+[wsl](https://github.com/DMonCityU/WikiTest/wiki/wsl)
