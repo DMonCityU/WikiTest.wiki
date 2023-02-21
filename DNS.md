@@ -1,4 +1,4 @@
-DNS stands for Domain Name System, and it is a system for converting domain names (e.g. [www.example.com](http://www.example.com/)) into IP addresses (e.g. 192.0.2.1). The IP address is a unique numerical label assigned to each device connected to a computer network that uses the Internet Protocol for communication.
+DNS stands for Domain Name System, and it is a system for converting domain names (e.g. [www.example.com](ht<span>tp</span>://www.example.com/)) into IP addresses (e.g. 192.0.2.1). The IP address is a unique numerical label assigned to each device connected to a computer network that uses the Internet Protocol for communication.
 
 DNS is an essential component of the Internet, as it allows users to access websites and other resources by typing in a domain name, instead of having to remember the numerical IP address of the resource.
 
