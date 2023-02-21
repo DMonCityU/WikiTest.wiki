@@ -1,0 +1,9 @@
+Block encryption is a type of encryption that encrypts data in fixed-size blocks, typically of 64 bits or 128 bits. In block encryption, each block of plaintext is divided into fixed-size blocks, which are then encrypted using a secret key. The resulting ciphertext blocks are the same size as the plaintext blocks.
+
+Block encryption can be used in a variety of applications, including secure messaging, file encryption, and disk encryption. It is often used in combination with other cryptographic techniques, such as key exchange protocols, message authentication codes (MACs), and padding schemes, to enhance the security of the encryption.
+
+Block encryption algorithms are typically based on the use of substitution and permutation operations, which scramble the plaintext and the key to produce the ciphertext. These operations are applied repeatedly to each block of plaintext, using a series of rounds, each of which modifies the ciphertext in a specific way.
+
+One of the advantages of block encryption is that it can provide stronger security than stream encryption, as each block of plaintext is encrypted using a different keystream. This makes it more difficult for an attacker to crack the encryption by guessing the key, as they would have to guess the key for each block individually.
+
+Examples of block encryption algorithms include the Advanced Encryption Standard (AES), which is widely used in secure communications and file encryption, and the Data Encryption Standard (DES), which is an older algorithm that is no longer recommended for use due to its vulnerability to brute-force attacks.
