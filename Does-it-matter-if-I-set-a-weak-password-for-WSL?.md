@@ -1,4 +1,4 @@
-ht<span>tp</span>s://superuser.com/questions/1700164/does-it-matter-if-i-set-a-weak-password-for-wsl
+ht<span>tp</span>s://superuser.com/questions/1700164/does-it-matter-if-i-set-a-weak-password-for-[wsl](https://github.com/DMonCityU/WikiTest/wiki/wsl)
 
 [wsl -u root](https://github.com/DMonCityU/WikiTest/wiki/wsl---u-root)
 
@@ -27,5 +27,3 @@ ht<span>tp</span>s://superuser.com/questions/1700164/does-it-matter-if-i-set-a-w
 [Chromedriver](https://github.com/DMonCityU/WikiTest/wiki/Chromedriver)
 
 [Drive Mount](https://github.com/DMonCityU/WikiTest/wiki/Drive-Mount)
-
-[wsl](https://github.com/DMonCityU/WikiTest/wiki/wsl)
