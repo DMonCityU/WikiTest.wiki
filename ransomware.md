@@ -1,4 +1,4 @@
-Ransomware is a type of malicious software (malware) that encrypts a victim's files and demands a ransom payment in exchange for the decryption key. Ransomware typically spreads via email attachments, malicious websites, or social engineering attacks, such as phishing emails.
+[Ransomware](https://github.com/DMonCityU/WikiTest/wiki/Ransomware) is a type of malicious software ([malware](https://github.com/DMonCityU/WikiTest/wiki/malware)) that [encrypts](https://github.com/DMonCityU/WikiTest/wiki/encryption) a victim's files and demands a ransom payment in exchange for the decryption key. Ransomware typically spreads via email attachments, malicious websites, or social engineering attacks, such as phishing emails.
 
 Once a victim's files are encrypted, the ransomware will display a message or pop-up window demanding payment in exchange for the decryption key. The ransom payment is often demanded in cryptocurrency, such as Bitcoin, to make it difficult to trace the transaction and identify the attackers.
 
