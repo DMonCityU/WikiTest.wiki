@@ -1,4 +1,4 @@
-https://scholarship.law.wm.edu/cgi/viewcontent.cgi?article=1121&context=libpubs
+ht<span>tp</span>s://scholarship.law.wm.edu/cgi/viewcontent.cgi?article=1121&context=libpubs
 
 Copy protection, also known as content protection or digital rights management ([DRM](https://github.com/DMonCityU/WikiTest/wiki/DRM)), is a technology used to control the use, distribution, and copying of digital content. The goal of copy protection is to prevent unauthorized duplication and distribution of digital content, such as music, movies, software, and books, in order to protect the rights of the content creators and owners.
 
