@@ -1,4 +1,4 @@
-"mkdir" is a command used to create a new directory in a file system. The "mkdir" command is available on many operating systems, including Linux, Unix, macOS, and Windows, and is typically used from the command line or terminal.
+"mkdir" is a command used to create a new [directory](https://github.com/DMonCityU/WikiTest/wiki/directory) in a file system. The "mkdir" command is available on many operating systems, including Linux, Unix, macOS, and Windows, and is typically used from the command line or terminal.
 
 The basic syntax for creating a new directory using the "mkdir" command is:
 
