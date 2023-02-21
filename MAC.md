@@ -10,7 +10,7 @@ MAC addresses are used in conjunction with other networking protocols, such as I
 
 MAC stands for Message Authentication Code, which is a cryptographic technique used to verify the authenticity and integrity of a message. A MAC is a small piece of data that is generated using a secret key and a message, and is appended to the message. The recipient of the message can then use the same secret key to verify that the MAC is valid, and therefore that the message has not been tampered with.
 
-MACs are often used in applications that require message integrity protection, such as in network communication protocols or in digital signatures. They are typically implemented using symmetric key algorithms, such as AES or HMAC, which use a shared secret key to generate the MAC.
+MACs are often used in applications that require message integrity protection, such as in network communication protocols or in digital signatures. They are typically implemented using symmetric key algorithms, such as [AES](https://github.com/DMonCityU/WikiTest/wiki/AES) or HMAC, which use a shared secret key to generate the MAC.
 
 To generate a MAC, the sender first applies a cryptographic hash function to the message and the secret key. The resulting hash value is then used to generate the MAC, typically by applying another cryptographic function, such as a block cipher or a stream cipher. The resulting MAC is then appended to the message and sent to the recipient.
 
