@@ -1,4 +1,4 @@
-SFTP stands for Secure File Transfer Protocol. It is a secure method for transferring files over a network, typically the Internet. SFTP is based on the SSH (Secure Shell) protocol, which provides encryption and authentication for secure communication between two systems.
+SFTP stands for Secure File Transfer Protocol. It is a secure method for transferring files over a network, typically the Internet. SFTP is based on the [SSH](https://github.com/DMonCityU/WikiTest/wiki/SSH) (Secure Shell) protocol, which provides encryption and authentication for secure communication between two systems.
 
 SFTP is commonly used in business and enterprise environments to transfer sensitive data securely, such as financial transactions, medical records, and confidential documents. SFTP provides a number of security features, including encryption of the data in transit, authentication of the communicating parties, and protection against eavesdropping and tampering.
 
