@@ -9,5 +9,5 @@ A Graph-Based System for Network-Vulnerability Analysis by C. Phillips and L. Sw
 Automated Generation and Analysis of Attack Graphs by J. Haines, S. Jha, R. Lippman, O. Sheyner, J. Wing, ht<span>tp</span>s://www.cs.cmu.edu/~scenariograph/sheyner-wing02.pdf
 [And thanks to @4Dgifts for mentioning the two below]
 
-Modern Intrusion Practices by Gerardo Richarte, https://www.blackhat.com/presentations/bh-usa-03/bh-us-03-richarte.pdf
-Attack Planning in the Real World by Jorge Lucangeli Obes, Gerardo Richarte, Carlos Sarraute, http://arxiv.org/pdf/1306.4044.pdf
+Modern Intrusion Practices by Gerardo Richarte, ht<span>tp</span>s://www.blackhat.com/presentations/bh-usa-03/bh-us-03-richarte.pdf
+Attack Planning in the Real World by Jorge Lucangeli Obes, Gerardo Richarte, Carlos Sarraute, ht<span>tp</span>://arxiv.org/pdf/1306.4044.pdf
