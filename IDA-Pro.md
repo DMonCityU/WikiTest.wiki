@@ -6,7 +6,7 @@ In addition to its disassembler and debugger, IDA Pro provides a range of other 
 
 Symbol and type recognition: IDA Pro can automatically identify and label functions, variables, and other symbols in the code, making it easier to understand the structure and behavior of the program.
 
-Data-flow analysis: IDA Pro provides a range of tools for analyzing the [data flow](https://github.com/DMonCityU/WikiTest/wiki/data-flow) and [control flow](https://github.com/DMonCityU/WikiTest/wiki/control-flow) of a program, including cross-referencing, [function graphing](https://github.com/DMonCityU/WikiTest/wiki/function-graph), and interactive visualization of program structures.
+Data-flow analysis: IDA Pro provides a range of tools for analyzing the [data flow](https://github.com/DMonCityU/WikiTest/wiki/data-flow) and [control flow](https://github.com/DMonCityU/WikiTest/wiki/control-flow) of a program, including cross-referencing, [function graphing](https://github.com/DMonCityU/WikiTest/wiki/function-call-graph), and interactive visualization of program structures.
 
 Debugging support: IDA Pro provides a range of tools for debugging programs, including interactive debugging, memory and register inspection, and breakpoints and watchpoints.
 
