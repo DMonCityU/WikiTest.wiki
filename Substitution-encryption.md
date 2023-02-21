@@ -1,0 +1,9 @@
+Substitution encryption is a type of encryption in which the characters of a plaintext message are replaced with different characters or symbols to create a ciphertext. The most common type of substitution cipher is the monoalphabetic cipher, in which each letter of the alphabet is replaced with a different letter or symbol.
+
+For example, a simple substitution cipher might replace every instance of the letter "A" in the plaintext message with the letter "X", every instance of "B" with "Y", and so on. The resulting ciphertext would consist of a jumbled sequence of characters that bear no resemblance to the original plaintext message.
+
+Substitution ciphers can be further classified into two types: simple substitution ciphers and polyalphabetic substitution ciphers. Simple substitution ciphers use a single substitution alphabet to encrypt the entire message, while polyalphabetic substitution ciphers use multiple substitution alphabets to create a more complex and secure encryption.
+
+Polyalphabetic substitution ciphers are generally considered more secure than simple substitution ciphers, as they make it more difficult for attackers to decipher the message by using statistical analysis or frequency analysis. Examples of polyalphabetic substitution ciphers include the Vigenere cipher and the Playfair cipher.
+
+Substitution ciphers have been used throughout history for secret communications, but are now generally considered insecure for modern cryptography. With the development of more advanced cryptographic techniques such as block ciphers and stream ciphers, substitution ciphers have largely fallen out of use in modern encryption practices.
