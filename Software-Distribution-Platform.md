@@ -1,4 +1,4 @@
-A software distribution platform is a system that facilitates the distribution and delivery of software applications to end-users or other systems. It provides a centralized location for users to discover, download, and install software packages, updates, and other software components.
+A [software distribution platform](https://github.com/DMonCityU/WikiTest/wiki/software-distribution-platform) is a system that facilitates the distribution and delivery of software applications to end-users or other systems. It provides a centralized location for users to discover, download, and install software packages, updates, and other software components.
 
 Some of the most well-known software distribution platforms include:
 
