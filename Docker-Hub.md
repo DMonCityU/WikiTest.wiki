@@ -1,0 +1,7 @@
+Docker Hub is a cloud-based repository service provided by Docker that allows developers to store and share Docker images. Docker images are lightweight, portable, and self-contained packages that contain all the necessary software and dependencies to run an application. Docker Hub is an essential part of the Docker ecosystem, providing a centralized location for developers to share and discover Docker images.
+
+With Docker Hub, developers can create repositories to store their Docker images and easily share them with others. They can also search for images created by other developers and use them in their own applications. Docker Hub provides a web interface and a [REST](https://github.com/DMonCityU/WikiTest/wiki/REST) [API](https://github.com/DMonCityU/WikiTest/wiki/API) for managing images, and it integrates with Docker Engine, making it easy to deploy applications to production environments.
+
+Docker Hub is available in both free and paid versions. The free version allows developers to store up to one private repository and an unlimited number of public repositories. The paid version, called Docker Hub Enterprise, provides additional features such as advanced security and access controls, and support for on-premises deployments.
+
+Overall, Docker Hub is a powerful tool for developers, providing a convenient way to store and share Docker images, and enabling developers to build and deploy applications more quickly and efficiently.
