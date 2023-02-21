@@ -1,0 +1,5 @@
+SQL injection is a type of web application security vulnerability that allows an attacker to execute arbitrary SQL commands on a database. It occurs when a web application does not properly sanitize user input, such as a search form or login form, that is then used in a SQL query. An attacker can craft malicious input that includes SQL code, which can then be executed by the application's database.
+
+An attacker can use SQL injection to gain unauthorized access to sensitive data, modify or delete data, and even take control of the web application or the underlying server. The impact of an SQL injection attack can be severe, ranging from data breaches to complete system compromise.
+
+To prevent SQL injection, web developers should follow secure coding practices, such as using parameterized queries and input validation, to ensure that user input is properly sanitized before being used in SQL queries. Regular vulnerability assessments and penetration testing can also help detect and mitigate SQL injection vulnerabilities in web applications.
