@@ -1,0 +1,7 @@
+A moral patient is an entity that is capable of being the subject of moral concern and can be attributed moral status. In other words, a moral patient is an entity that can be treated as having rights, interests, or preferences that should be taken into account when making ethical decisions.
+
+The concept of moral patienthood is often applied in the fields of ethics, philosophy, and animal welfare. It can be used to refer to entities such as animals, plants, ecosystems, future generations, and even artificial intelligence systems, that are considered to have moral significance and are deserving of moral consideration.
+
+The concept of moral patienthood is based on the idea that certain entities have inherent value, and that this value should be respected and protected. For example, in animal welfare, the concept of moral patienthood is used to argue that animals have inherent value and should be treated with respect and consideration, rather than simply as resources for human use.
+
+The idea of moral patienthood is closely related to the concept of moral agency, which refers to the capacity to act morally and make ethical decisions. While moral patients are entities that are deserving of moral consideration, moral agents are entities that are capable of making moral decisions and can be held responsible for their actions.
