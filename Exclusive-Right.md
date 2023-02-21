@@ -1,4 +1,4 @@
-https://scholarship.law.wm.edu/cgi/viewcontent.cgi?article=1121&context=libpubs
+ht<span>tp</span>s://scholarship.law.wm.edu/cgi/viewcontent.cgi?article=1121&context=libpubs
 
 Exclusive right refers to the exclusive authority granted to an individual or entity to use, sell, or license a specific item, such as a piece of [intellectual property](https://github.com/DMonCityU/WikiTest/wiki/intellectual-property) or a piece of real property. This authority is granted through legal means, such as a patent, copyright, trademark, or lease agreement. The exclusive right is granted for a specified period of time and is meant to provide protection and exclusivity for the individual or entity that holds the right.
 
