@@ -1,4 +1,4 @@
-https://scholarship.law.wm.edu/cgi/viewcontent.cgi?article=1121&context=libpubs
+ht<span>tp</span>s://scholarship.law.wm.edu/cgi/viewcontent.cgi?article=1121&context=libpubs
 
 Moral rights are a type of legal protection that are recognized in many countries for the creators of original works of art, literature, music, and other forms of creative expression. Moral rights are distinct from economic rights, which pertain to the financial benefits associated with the use of a work, such as royalties and fees.
 
