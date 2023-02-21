@@ -1,0 +1,9 @@
+Hash-based encryption is a type of encryption that uses a hash function to encrypt data. In hash-based encryption, the plaintext message is first hashed using a hash function, such as SHA-256 or SHA-3, to produce a fixed-length message digest. The message digest is then encrypted using a symmetric key algorithm, such as AES.
+
+Hash-based encryption is often used in applications that require integrity protection, where it is important to detect if the message has been tampered with during transmission or storage. By hashing the plaintext message before encryption, any changes to the message will result in a different hash value, making it easy to detect if the message has been tampered with.
+
+One of the advantages of hash-based encryption is that it can be more efficient than other types of encryption, as the hash function can be computed faster than the encryption algorithm. This makes it suitable for applications that require high speed and efficiency.
+
+However, hash-based encryption is generally not as secure as other types of encryption, such as block or stream encryption, as the hash function does not provide confidentiality. Anyone with access to the ciphertext and the encryption key can easily compute the hash value of the plaintext message, which may reveal information about the plaintext.
+
+Hash-based encryption is often used in combination with other cryptographic techniques, such as digital signatures or message authentication codes (MACs), to provide additional security and integrity protection. By combining hash-based encryption with other techniques, it is possible to provide both confidentiality and integrity protection for sensitive data.
