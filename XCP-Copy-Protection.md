@@ -1,6 +1,6 @@
-XCP (Extended Copy Protection) is a digital rights management (DRM) technology developed by Sony BMG Music Entertainment to protect audio CDs from being copied, distributed, or played without authorization. XCP was first introduced in 2005 and was used on some of Sony BMG's audio CDs.
+XCP (Extended Copy Protection) is a digital rights management ([DRM](https://github.com/DMonCityU/WikiTest/wiki/DRM)) technology developed by Sony BMG Music Entertainment to protect audio CDs from being copied, distributed, or played without authorization. XCP was first introduced in 2005 and was used on some of Sony BMG's audio CDs.
 
-XCP used a variety of techniques to prevent copying, including rootkit technology, which installed software on a user's computer without their knowledge or consent. This caused controversy and legal issues, as the software could potentially open up security vulnerabilities on the user's computer and was considered to be spyware by some security experts.
+XCP used a variety of techniques to prevent copying, including [rootkit](https://github.com/DMonCityU/WikiTest/wiki/rootkit) technology, which installed software on a user's computer without their knowledge or consent. This caused controversy and legal issues, as the software could potentially open up security vulnerabilities on the user's computer and was considered to be [spyware](https://github.com/DMonCityU/WikiTest/wiki/spyware) by some security experts.
 
 The controversy surrounding XCP led to lawsuits and investigations, and Sony BMG ultimately discontinued the use of the technology. The company also offered a software removal tool for users who had installed XCP on their computers.
 
