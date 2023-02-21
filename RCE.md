@@ -6,7 +6,7 @@ Could you give some examples of RCE?
 
 Yes, here are a few examples of RCE:
 
-Buffer Overflow: A buffer overflow occurs when more data is written to a buffer than it can hold. This can result in the overwrite of adjacent memory, potentially leading to an RCE vulnerability if the attacker is able to control the data being written to the buffer.
+[Buffer Overflow](https://github.com/DMonCityU/WikiTest/wiki/Buffer-Overflow): A buffer overflow occurs when more data is written to a buffer than it can hold. This can result in the overwrite of adjacent memory, potentially leading to an RCE vulnerability if the attacker is able to control the data being written to the buffer.
 
 Injection Attacks: Injection attacks occur when untrusted data is passed to a system, such as SQL, OS, or script injection. The attacker can inject malicious code into the system, which is then executed, leading to RCE.
 
@@ -14,6 +14,6 @@ Unpatched Software: Software vulnerabilities, such as those in operating systems
 
 Misconfigured Services: Services such as web servers, FTP servers, and SSH servers can be misconfigured, allowing remote attackers to execute arbitrary code on the affected system.
 
-Deserialization of Untrusted Data: Deserialization is the process of converting binary data into a form that can be used by a program. If untrusted data is deserialized, it can contain malicious code that is then executed, leading to RCE.
+[Deserialization](https://github.com/DMonCityU/WikiTest/wiki/Deserialization) of Untrusted Data: Deserialization is the process of converting binary data into a form that can be used by a program. If untrusted data is deserialized, it can contain malicious code that is then executed, leading to RCE.
 
 These are just a few examples of RCE, and new exploits and vulnerabilities are constantly being discovered and disclosed. It is important to stay up-to-date on the latest threats and best practices for preventing RCE attacks.
