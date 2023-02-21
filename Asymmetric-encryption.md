@@ -1,0 +1,9 @@
+Asymmetric encryption, also known as public-key encryption, is a type of encryption that uses two different keys, one for encrypting data and one for decrypting it. This contrasts with symmetric encryption, where the same key is used for both encryption and decryption.
+
+In asymmetric encryption, each user has a public key and a private key. The public key is freely available, while the private key is kept secret. To send a message securely, the sender uses the recipient's public key to encrypt the message, and only the recipient, who holds the corresponding private key, can decrypt it.
+
+Asymmetric encryption is more secure than symmetric encryption, as it does not require the sender and receiver to share a secret key. This makes it possible to establish secure communication channels without having to establish secure key exchange protocols. Asymmetric encryption is often used in applications such as secure email, digital signatures, and secure web browsing.
+
+Asymmetric encryption relies on complex mathematical algorithms, such as the RSA or Elliptic Curve Cryptography (ECC) algorithms, to ensure the security of the communication. These algorithms rely on the mathematical properties of prime numbers and elliptic curves to make it computationally infeasible to break the encryption by guessing the private key from the public key.
+
+While asymmetric encryption provides strong security, it is generally slower and more resource-intensive than symmetric encryption, making it less suitable for applications that require high speed and efficiency. As such, it is often used in conjunction with symmetric encryption, such as in hybrid encryption schemes, to provide the benefits of both types of encryption.
