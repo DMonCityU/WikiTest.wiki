@@ -1,0 +1,9 @@
+Tunneling is a technique used in computer networking to encapsulate one protocol within another protocol in order to transport data securely between two endpoints. Tunneling allows traffic to be sent over an untrusted or insecure network, while ensuring that the data remains private and protected from unauthorized access.
+
+One common example of tunneling is Virtual Private Network (VPN) technology, which creates a secure, encrypted tunnel between two networks or endpoints over the public Internet. VPN tunneling allows remote users to securely access a corporate network, or for two corporate networks to communicate securely over the Internet.
+
+Another example of tunneling is Secure Shell (SSH) tunneling, which allows a user to establish an encrypted connection to a remote server and then tunnel other protocols or applications through that connection. For example, an SSH tunnel can be used to securely access a web application running on a remote server, or to forward email traffic securely from a remote server to a local email client.
+
+Tunneling can also be used to bypass network restrictions, such as firewalls or content filters. By encapsulating traffic within another protocol, tunneling can allow users to access restricted resources or services that would otherwise be unavailable.
+
+While tunneling can provide increased security and privacy for network traffic, it can also introduce additional complexity and overhead. Tunneling can add latency to network traffic and may require additional software or configuration to implement. Additionally, some network administrators may view tunneling as a potential security risk, since it can be used to bypass security controls and access restricted resources.
