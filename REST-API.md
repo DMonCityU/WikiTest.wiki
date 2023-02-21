@@ -1,0 +1,7 @@
+REST API stands for Representational State Transfer Application Programming Interface. It is an architectural style for designing web-based APIs that are easy to use and understand. REST APIs are used to allow different software applications to communicate with each other over the internet.
+
+In a REST API, resources are represented as URLs, and operations are performed on those resources using standard HTTP methods such as [GET](https://github.com/DMonCityU/WikiTest/wiki/GET), [POST](https://github.com/DMonCityU/WikiTest/wiki/POST), [PUT](https://github.com/DMonCityU/WikiTest/wiki/PUT), and [DELETE](https://github.com/DMonCityU/WikiTest/wiki/DELETE). REST APIs typically use JSON or XML as the data format for sending and receiving data between client and server.
+
+One of the main benefits of using REST API is that it allows for a flexible and scalable architecture that can be easily adapted to changing business needs. This is because REST APIs are stateless, meaning that each request contains all the information needed to process the request, and the server does not need to maintain any client state.
+
+REST APIs are widely used in modern web development and are often used to build microservices-based architectures. They are also commonly used in mobile applications, as well as in the development of IoT (Internet of Things) devices and services.
