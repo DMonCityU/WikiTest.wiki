@@ -1,0 +1,7 @@
+Argon2 is a password hashing algorithm that was designed to provide high levels of security against password cracking attacks, such as brute-force and dictionary attacks. It was selected as the winner of the Password Hashing Competition in 2015, which was organized to identify a new standard password hashing algorithm.
+
+Argon2 is designed to be memory-hard, which means that it requires a significant amount of memory to compute the hash function. This makes it more difficult for attackers to parallelize the cracking process and reduces the effectiveness of attacks using specialized hardware, such as GPUs or ASICs.
+
+Argon2 can be used in different modes depending on the specific use case, such as password hashing or key derivation. It has several parameters that can be adjusted to customize the algorithm's memory usage, computation time, and degree of parallelism, which allows it to be optimized for different platforms and applications.
+
+Overall, Argon2 is considered to be a secure and efficient password hashing algorithm that provides strong protection against password cracking attacks. It has been adopted as the recommended password hashing algorithm by several organizations and standards, including the Internet Engineering Task Force (IETF) and the Password Hashing Competition panel.
