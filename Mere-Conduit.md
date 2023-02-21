@@ -1,0 +1,7 @@
+Mere conduit is a legal term that refers to a type of intermediary service that is not responsible for the content transmitted through it. In the context of internet law, it typically refers to internet service providers (ISPs) or other similar entities that merely transmit data without modifying or controlling its content.
+
+The term "mere conduit" comes from the principle that an intermediary service should not be held liable for the content transmitted through it, as long as it does not modify or control the content and follows certain guidelines and regulations. In other words, the intermediary service is only a "conduit" for the transmission of information, and should not be held responsible for any illegal or harmful content transmitted through it.
+
+However, there are limitations to the mere conduit principle. If an intermediary service has knowledge of illegal content or is notified of such content, it may have a legal obligation to take action to prevent its transmission. Additionally, if an intermediary service is actively involved in the creation or modification of content, it may not be considered a mere conduit and may be held liable for any illegal or harmful content transmitted through it.
+
+Overall, the mere conduit principle is an important legal concept that helps to balance the protection of free speech and privacy with the need to prevent illegal or harmful content from being transmitted through intermediary services.
