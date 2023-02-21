@@ -6,7 +6,7 @@ Reginald, W (2018). Mastering Reverse Engineering. Packt Publishing. (ISBN: 9781
 * Motorola 68000
 * x86
 * z/Architecture
-* ARM 
+* [ARM](https://github.com/DMonCityU/WikiTest/wiki/ARM) 
 * ETRAX CRIS
 * DEC Alpha
 * LatticeMico32
@@ -22,15 +22,15 @@ Reginald, W (2018). Mastering Reverse Engineering. Packt Publishing. (ISBN: 9781
 * UNICORE
 * Xtensa
 
-Static Analysis
-Dynamic Analysis
-QEMU
-Bochs
-virt-manager
-MBR
-Ida Pro
-Arch Linux
-Disk Image
-Hardware Interrupt
-Breakpoint
+[Static Analysis](https://github.com/DMonCityU/WikiTest/wiki/Static-Analysis)
+[Dynamic Analysis](https://github.com/DMonCityU/WikiTest/wiki/Dynamic-Analysis)
+[QEMU](https://github.com/DMonCityU/WikiTest/wiki/QEMU)
+[Bochs](https://github.com/DMonCityU/WikiTest/wiki/Bochs)
+[virt-manager](https://github.com/DMonCityU/WikiTest/wiki/virt-manager)
+[MBR](https://github.com/DMonCityU/WikiTest/wiki/MBR)
+[Ida Pro](https://github.com/DMonCityU/WikiTest/wiki/Ida-Pro)
+[Arch Linux](https://github.com/DMonCityU/WikiTest/wiki/Arch-Linux)
+[Disk Image](https://github.com/DMonCityU/WikiTest/wiki/Disk-Image)
+[Hardware Interrupt](https://github.com/DMonCityU/WikiTest/wiki/Hardware-Interrupt)
+[Breakpoint](https://github.com/DMonCityU/WikiTest/wiki/Breakpoint)
 
