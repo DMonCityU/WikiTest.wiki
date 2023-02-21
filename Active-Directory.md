@@ -1,0 +1,9 @@
+Active Directory (AD) is a directory service developed by Microsoft that is used to store and manage information about network resources and users in a centralized database. It is a key component of Microsoft's Windows Server operating system and is commonly used in enterprise environments to provide authentication, authorization, and other directory services.
+
+AD is designed to provide a hierarchical structure for organizing resources and users in a network, which makes it easier to manage and control access to network resources. It uses a domain-based model, in which resources and users are grouped together in logical containers called domains, and multiple domains can be grouped together in a hierarchical structure called a forest.
+
+One of the key features of AD is its support for authentication and authorization through the use of security principals, which include users, computers, and groups. AD provides a centralized authentication mechanism, which allows users to log in once to access all resources within the domain. It also provides a variety of security features, such as access control lists (ACLs) and group policies, that can be used to control access to network resources and enforce security policies.
+
+In addition to authentication and authorization, AD provides other directory services, such as directory replication, which allows changes made in one domain controller to be propagated to other domain controllers in the network, and Active Directory Federation Services (ADFS), which allows for authentication and authorization across different organizational boundaries.
+
+Overall, Active Directory is a powerful directory service that provides a central point of control for managing and securing network resources and users in enterprise environments. It is widely used and supported by Microsoft and other vendors, and is a key component of many enterprise IT infrastructures.
