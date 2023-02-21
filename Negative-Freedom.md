@@ -1,0 +1,5 @@
+Negative freedom, also known as "freedom from", refers to the absence of external constraints or interference that might limit an individual's choices or actions. It is the freedom to act without interference or coercion from others, particularly from the state or government. Negative freedom is often associated with classical liberalism and libertarianism, which emphasize individual rights and freedoms as the foundation of a just society.
+
+Negative freedom includes the freedom of speech, the freedom of religion, the freedom of association, the freedom of movement, and other civil liberties that protect individuals from state intervention. Negative freedom does not necessarily guarantee positive outcomes or opportunities, but it creates the conditions for individuals to pursue their own goals and interests without interference from external forces.
+
+The concept of negative freedom has been influential in political philosophy and has been used to criticize state intervention in economic and social affairs, particularly in cases where government policies or regulations are seen as limiting individual freedom and choice.
