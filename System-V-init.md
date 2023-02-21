@@ -8,4 +8,4 @@ The SysV init scripts are stored in the /etc/init.d directory, and each script i
 
 One of the main disadvantages of SysV init is that it can be slow and inflexible, particularly when managing large numbers of services or daemons. It also does not support some of the more advanced features found in newer process management systems, such as dynamic service registration and dependency-based startup sequencing.
 
-As a result, many modern Linux distributions have transitioned to newer initialization systems such as systemd, which offer improved performance and more advanced features. However, SysV init remains in use on many older Linux systems and can still be a useful tool for managing the boot process and startup 
+As a result, many modern Linux distributions have transitioned to newer initialization systems such as [systemd](https://github.com/DMonCityU/WikiTest/wiki/systemd), which offer improved performance and more advanced features. However, SysV init remains in use on many older Linux systems and can still be a useful tool for managing the boot process and startup 
