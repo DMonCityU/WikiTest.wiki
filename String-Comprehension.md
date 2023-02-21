@@ -1,6 +1,6 @@
 String comprehension is a programming technique used to generate new strings from existing ones, based on certain conditions or rules. It is a concise way to create a new string by iterating over an existing string or sequence, applying a condition or transformation to each element, and combining the transformed elements into a new string.
 
-In Python, string comprehension is implemented using the syntax [expression for item in iterable if condition]. The expression is applied to each item in the iterable that meets the specified condition, and the resulting values are combined into a new string. For example, the following code generates a new string containing only the uppercase letters from an existing string:
+In [Python](https://github.com/DMonCityU/WikiTest/wiki/Python), string comprehension is implemented using the syntax [expression for item in iterable if condition]. The expression is applied to each item in the iterable that meets the specified condition, and the resulting values are combined into a new string. For example, the following code generates a new string containing only the uppercase letters from an existing string:
 
 
 original_string = "Hello World!"
