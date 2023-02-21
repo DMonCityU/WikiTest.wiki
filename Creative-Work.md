@@ -1,4 +1,4 @@
-A creative work is any product of human creativity, such as a work of art, music, literature, film, software, or design. Creative works can be protected by intellectual property laws, such as copyright, patent, and trademark laws.
+A creative work is any product of human creativity, such as a work of art, music, literature, film, software, or design. Creative works can be protected by intellectual property laws, such as [copyright](https://github.com/DMonCityU/WikiTest/wiki/copyright), [patent](https://github.com/DMonCityU/WikiTest/wiki/patent), and [trademark](https://github.com/DMonCityU/WikiTest/wiki/trademark) laws.
 
 The term "creative work" encompasses a wide range of works, including paintings, sculptures, photographs, musical compositions, novels, plays, films, television shows, software programs, and video games, among others. These works are often the result of an individual or team's artistic, technical, and intellectual effort.
 
