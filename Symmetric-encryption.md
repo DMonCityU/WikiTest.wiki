@@ -1,0 +1,7 @@
+Symmetric encryption is a type of encryption in which the same key is used for both encrypting and decrypting data. In other words, the sender and the receiver both use the same key to protect and access the information.
+
+In symmetric encryption, the data is transformed using a mathematical algorithm that depends on the key, making the data unintelligible without the key. The algorithm and the key together form the encryption scheme. To ensure security, the key must be kept secret between the sender and the receiver.
+
+Symmetric encryption is a popular choice for protecting data in transit or at rest, as it is fast and efficient, and can be used to encrypt large amounts of data quickly. It is often used in situations where both the sender and the receiver have access to the same key, such as in secure messaging applications or in secure file sharing.
+
+However, symmetric encryption can also be vulnerable to attacks if the key is compromised or if an attacker is able to intercept the key during transmission. As such, it is important to use secure key management practices and to implement additional security measures, such as message authentication codes (MACs), to protect against attacks.
