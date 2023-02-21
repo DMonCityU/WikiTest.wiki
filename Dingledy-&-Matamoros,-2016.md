@@ -29,8 +29,6 @@ Dingledy, F. W., & Matamoros, A. B. (2016). What is digital rights management? L
 * Encrypted Media Extension (EME)
 * DRM
 * Silverlight
-* PrimeTime
-* Audio/Video Stream
 * Exclusive Right
 * Protected Right
 * Piracy
@@ -83,8 +81,6 @@ Dingledy, F. W., & Matamoros, A. B. (2016). What is digital rights management? L
 * [Encrypted Media Extension (EME)](https://github.com/DMonCityU/WikiTest/wiki/Encrypted-Media-Extension-(EME))
 * [DRM](https://github.com/DMonCityU/WikiTest/wiki/DRM)
 * [Silverlight](https://github.com/DMonCityU/WikiTest/wiki/Silverlight)
-* [PrimeTime](https://github.com/DMonCityU/WikiTest/wiki/PrimeTime)
-* [Audio/Video Stream](https://github.com/DMonCityU/WikiTest/wiki/Audio-Video-Stream)
 * [Exclusive Right](https://github.com/DMonCityU/WikiTest/wiki/Exclusive-Right)
 * [Protected Right](https://github.com/DMonCityU/WikiTest/wiki/Protected-Right)
 * [Piracy](https://github.com/DMonCityU/WikiTest/wiki/Piracy)
