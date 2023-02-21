@@ -1,0 +1,7 @@
+C&C, or Command and Control, refers to a type of communication system used in computer networks and malware. In the context of malware, a C&C server is a remote server that is used to send commands to and receive data from infected computers or devices. This allows attackers to remotely control the infected machines and use them for various malicious purposes, such as stealing data, spreading malware, or launching cyber attacks.
+
+When a computer is infected with malware that uses a C&C system, it will typically connect to the C&C server and await instructions. The C&C server will send commands to the infected machine, such as downloading and executing additional malware, or launching a DDoS attack against a target.
+
+C&C servers are often used by advanced persistent threats (APTs) and other sophisticated cyber criminals to control and manage large botnets, which are networks of infected computers that can be used to carry out coordinated attacks. C&C systems can be difficult to detect and take down, as attackers can use various techniques to hide their communications and evade detection.
+
+To protect against C&C-based attacks, organizations should use a multi-layered approach to security, including strong endpoint protection, network security, and threat intelligence solutions. It is also important to stay up-to-date with the latest security patches and to implement security best practices, such as using strong passwords, limiting access to sensitive data, and training employees to recognize and report suspicious activity.
