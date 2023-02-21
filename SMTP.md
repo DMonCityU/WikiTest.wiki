@@ -4,7 +4,7 @@ SMTP operates on port 25 by default, although alternative ports can be used. Whe
 
 SMTP also supports authentication mechanisms such as SMTP AUTH, which allows email clients to authenticate with the mail server before sending messages. This helps prevent unauthorized access to the mail server and helps ensure that email messages are only sent by authorized users.
 
-SMTP is widely used for email communication and is supported by most email servers and clients. However, it is important to note that SMTP does not provide encryption for email messages by default, which means that messages sent over SMTP can potentially be intercepted and read by third parties. To address this, protocols such as Transport Layer Security (TLS) can be used to provide encryption and secure the communication between the email client and server.
+SMTP is widely used for email communication and is supported by most email servers and clients. However, it is important to note that SMTP does not provide encryption for email messages by default, which means that messages sent over SMTP can potentially be intercepted and read by third parties. To address this, protocols such as Transport Layer Security ([TLS](https://github.com/DMonCityU/WikiTest/wiki/TLS)) can be used to provide encryption and secure the communication between the email client and server.
 
 
 
