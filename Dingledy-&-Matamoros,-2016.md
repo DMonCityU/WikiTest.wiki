@@ -1,4 +1,4 @@
-Dingledy, F. W., & Matamoros, A. B. (2016). What is digital rights management? Library Staff Publications, 122. Retrieved from https://scholarship.law.wm.edu/cgi/viewcontent.cgi?article=1121&context=libpubs
+Dingledy, F. W., & Matamoros, A. B. (2016). What is digital rights management? Library Staff Publications, 122. Retrieved from ht<span>tp</span>s://scholarship.law.wm.edu/cgi/viewcontent.cgi?article=1121&context=libpubs
 
 * Moral Right
 * Content Owner
