@@ -1,6 +1,6 @@
-Hildebrandt, M. (2011). Who needs stories if you can get the data? ISPs in the era of big number crunching. Philosophy & Technology, 24(4), 371-390. https://doi.org/https://doi.org/10.1007/s13347-011-0041-8   
+Hildebrandt, M. (2011). Who needs stories if you can get the data? ISPs in the era of big number crunching. Philosophy & Technology, 24(4), 371-390. [http](https://github.com/DMonCityU/WikiTest/wiki/http)s://doi.org/https://doi.org/10.1007/s13347-011-0041-8   
 
-CityU Library Link: https://go.exlibris.link/sJ8hC4fm 
+CityU Library Link: [http](https://github.com/DMonCityU/WikiTest/wiki/http)s://go.exlibris.link/sJ8hC4fm 
 
 * [ISP](https://github.com/DMonCityU/WikiTest/wiki/ISP)
 * [KDD](https://github.com/DMonCityU/WikiTest/wiki/KDD)
