@@ -1,4 +1,4 @@
-A reverse shell is a type of shell that allows a user to remotely execute commands on a target machine from a command-and-control ([C&C](https://github.com/DMonCityU/WikiTest/wiki/C&C)) server. With a reverse shell, the target machine initiates a connection to the attacker's machine, enabling the attacker to execute commands on the target machine as if they were physically present at the machine's console.
+A [reverse shell](https://github.com/DMonCityU/WikiTest/wiki/reverse-shell) is a type of shell that allows a user to remotely execute commands on a target machine from a command-and-control ([C&C](https://github.com/DMonCityU/WikiTest/wiki/C&C)) server. With a reverse shell, the target machine initiates a connection to the attacker's machine, enabling the attacker to execute commands on the target machine as if they were physically present at the machine's console.
 
 Reverse shells are commonly used by attackers to maintain persistent access to a compromised system, since they can continue to execute commands and exfiltrate data from the target machine even if the initial point of compromise is discovered and remediated.
 
