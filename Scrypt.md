@@ -1,0 +1,9 @@
+Scrypt is a password-based key derivation function (PBKDF) that is designed to provide a high level of security against password cracking attacks. It was originally proposed by Colin Percival in 2009 as an alternative to the widely used PBKDF2 algorithm.
+
+Like other PBKDFs, Scrypt is designed to derive cryptographic keys from user passwords, which can be used to encrypt and decrypt data or authenticate users. However, Scrypt is specifically designed to be "memory-hard", which means that it requires a significant amount of memory to compute the key derivation function.
+
+The memory-hardness property of Scrypt is intended to make it more difficult and expensive for attackers to perform brute-force attacks or dictionary attacks on passwords, since they require a large amount of memory to perform efficiently. This makes it less susceptible to attacks using specialized hardware, such as GPUs or ASICs, and reduces the effectiveness of parallelization.
+
+Scrypt has several configurable parameters, including the memory cost, the CPU cost, and the parallelization factor, which can be adjusted to provide different levels of security and performance depending on the specific use case. It has been adopted by several organizations and applications as a secure and efficient key derivation function, including the cryptocurrency Litecoin, which uses Scrypt as its proof-of-work algorithm.
+
+Overall, Scrypt is a widely used and respected key derivation function that provides strong protection against password cracking attacks. It is a key component of many security systems and applications that require secure key derivation from user passwords.
