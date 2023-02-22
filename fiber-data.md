@@ -6,4 +6,4 @@ The fiber data block is similar to the thread information block (TIB) used in Wi
 
 Fiber data is important for managing the execution of fibers and ensuring that they are executed correctly and efficiently. It is used by the operating system to schedule fibers for execution and to manage their state transitions. It is also used by applications and debugging tools to obtain information about the state of fibers and to diagnose issues related to fiber execution.
 
-Overall, fiber data is a key component of the fiber execution model and is essential for managing and executing fibers in an efficient and scalable manner.
+Overall, fiber data is a key component of the [fiber execution model](https://github.com/DMonCityU/WikiTest/wiki/fiber-execution-model) and is essential for managing and executing fibers in an efficient and scalable manner.
