@@ -1,0 +1,7 @@
+The Process Environment Block ([PEB](https://github.com/DMonCityU/WikiTest/wiki/PEB)) is a data structure used by Windows operating systems to store information about a running process. In the context of debugging, PEB traversal refers to the process of examining the contents of the PEB in order to gain insight into the state of a process.
+
+PEB traversal can be useful in debugging because the PEB contains a variety of information that can be helpful in understanding the behavior of a process. For example, the PEB contains pointers to various loaded modules and their base addresses, as well as information about the process's command line arguments and environment variables.
+
+To perform PEB traversal in a debugging session, you can use a debugger such as [WinDbg](https://github.com/DMonCityU/WikiTest/wiki/WinDbg) or Visual Studio Debugger to inspect the contents of the PEB. Typically, you would set a breakpoint in the code where you want to examine the PEB, and then use the debugger's memory inspection tools to view the PEB data. You can also use the debugger's scripting capabilities to automate the process of examining the PEB, which can be particularly useful in complex debugging scenarios.
+
+Overall, PEB traversal is a powerful technique for gaining insight into the behavior of a process during debugging, and is commonly used by experienced Windows developers and debuggers.
