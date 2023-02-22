@@ -1,0 +1,7 @@
+Thread-local storage (TLS) is a mechanism used in computer programming to provide each thread of execution with its own private data space, which is not shared with other threads in the same process. TLS can be used to store data that is specific to a particular thread, such as thread-specific configuration settings or thread-specific state.
+
+TLS is typically implemented using a block of memory that is allocated for each thread when it is created. This memory block is used to store the thread's private data, which can be accessed using a special pointer or register. In some architectures, such as x86 and x64, the FS or GS register is used to store the pointer to the TLS data.
+
+TLS can provide significant performance benefits in multi-threaded applications, as it allows threads to access their private data without the need for synchronization mechanisms such as locks or semaphores. This can improve the scalability and responsiveness of the application, as threads can operate independently without blocking or waiting for other threads to release shared resources.
+
+However, the use of TLS can also introduce additional complexity into the code, as developers must be careful to manage access to the TLS data correctly and ensure that each thread is accessing its own private data. In addition, TLS data can consume additional memory resources, so it must be used judiciously to avoid excessive memory usage.
