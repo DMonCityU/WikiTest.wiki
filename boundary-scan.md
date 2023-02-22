@@ -1,0 +1,7 @@
+Boundary scan is a testing technique that uses a set of standardized signals to test the interconnects and functionality of integrated circuits (ICs) on a printed circuit board (PCB). It is also known as JTAG boundary scan, as it uses the same interface and standards as JTAG.
+
+Boundary scan works by placing the ICs in a "test mode" where they can be scanned serially to read or modify the values of the pins on the ICs. This allows the tester to test the interconnects between the ICs, and to verify that each IC is functioning correctly. In addition, boundary scan can be used to test other aspects of the PCB, such as power and ground connections.
+
+Boundary scan is a very useful technique for testing complex digital systems, especially those that have many ICs and interconnects. It is often used in conjunction with other testing techniques, such as functional testing and in-circuit testing, to provide a complete picture of the performance and reliability of a system.
+
+Boundary scan is also used for programming and configuring FPGAs and other programmable devices, as it provides a standardized way to access and program the internal registers of these devices. This makes it easier to design and test complex digital systems, and to ensure that they are functioning correctly.
