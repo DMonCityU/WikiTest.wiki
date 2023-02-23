@@ -1,0 +1,7 @@
+Scylla is a tool used for extracting the code from protected or obfuscated binaries. It is a memory acquisition tool that allows analysts to extract and analyze the code of running processes in a variety of formats, including EXE, DLL, and driver files. Scylla is commonly used in reverse engineering and malware analysis to extract code from packed or otherwise protected binaries.
+
+Scylla works by analyzing the memory of a running process and extracting the code and data that it contains. The tool uses a variety of techniques to identify and extract the code, including pattern matching, code emulation, and dynamic analysis. Once the code has been extracted, Scylla can generate a new, unpacked executable file that can be analyzed using traditional reverse engineering tools.
+
+One of the key advantages of Scylla is its ability to extract code from a variety of different packers and obfuscators, including UPX, Themida, and Enigma. Scylla can also extract code from 64-bit binaries, which can be difficult to analyze using traditional techniques.
+
+However, Scylla may not always be effective against the most advanced or well-protected binaries, as some protection mechanisms can detect and resist memory analysis. Additionally, the use of Scylla may be restricted by legal or ethical considerations, depending on the jurisdiction and intended use of the tool.
