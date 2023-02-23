@@ -19,4 +19,3 @@ ht<span>tp</span>s://research.nccgroup.com/2021/10/12/a-look-at-some-real-world-
 * [Intermediate language representation](https://github.com/DMonCityU/WikiTest/wiki/Intermediate-language-representation)
 * [dependency graph](https://github.com/DMonCityU/WikiTest/wiki/dependency-graph)
 * [Z3 SMT Solver](https://github.com/DMonCityU/WikiTest/wiki/Z3-SMT-Solver)
-* Dynamic Symbolic Engine ([DSE](https://github.com/DMonCityU/WikiTest/wiki/DSE))
