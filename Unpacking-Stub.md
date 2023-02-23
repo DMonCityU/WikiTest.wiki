@@ -1,0 +1,7 @@
+An unpacking stub, also known as an unpacking shim, is a small piece of code that is injected into a running process to intercept function calls and unpack parameters from a specific calling convention into a standard calling convention. This technique is commonly used in binary translation or emulation to enable running software compiled for one architecture on a different architecture.
+
+When a program compiled for a specific architecture makes a function call using a specific calling convention, the parameters for that function call are usually passed in registers or on the stack in a specific order and format. If the program is then run on a different architecture with a different calling convention, the parameter passing mechanism may be different, causing the function call to fail.
+
+To solve this problem, an unpacking stub is injected into the running process to intercept the function call and unpack the parameters from the specific calling convention into a standard calling convention that is independent of the underlying architecture. The standard calling convention typically involves passing parameters on the stack in a specific order and format, which can be easily translated to any architecture.
+
+The unpacking stub may also perform other tasks, such as translating machine code instructions or emulating system calls, depending on the needs of the binary translation or emulation system. Overall, the unpacking stub is a critical component in enabling software to be run on different architectures without requiring recompilation.
