@@ -1,0 +1,7 @@
+CFG stands for Control Flow Graph, which is a representation of the flow of control within a computer program. A control flow graph is a directed graph that represents the flow of control between the different statements in a program. Each node in the graph represents a basic block of code, which is a sequence of statements that are executed without any branching or looping. The edges between the nodes represent the control flow between the basic blocks, and they indicate the possible paths that the program can take during execution.
+
+Control flow graphs are useful in many areas of computer science, including program analysis, optimization, and debugging. They can be used to identify loops and other control flow patterns in a program, to detect dead code and unreachable code, and to perform data flow analysis to identify the values that are used and modified by different parts of the program.
+
+In addition to being used for program analysis, control flow graphs can also be used for program visualization and debugging. They provide a high-level view of the program's control flow, which can help developers understand the program's behavior and identify potential bugs or performance issues.
+
+Overall, control flow graphs are an important tool for understanding and analyzing the behavior of computer programs. They provide a way to represent the flow of control within a program in a structured and visual manner, which makes it easier to reason about the program's behavior and identify potential issues.
