@@ -1,1 +1,22 @@
 ht<span>tp</span>s://research.nccgroup.com/2021/10/12/a-look-at-some-real-world-obfuscation-techniques/
+
+[Unpacking Stub](https://github.com/DMonCityU/WikiTest/wiki/Unpacking-Stub)
+[IAT](https://github.com/DMonCityU/WikiTest/wiki/IAT)
+[Scylla](https://github.com/DMonCityU/WikiTest/wiki/Scylla)
+[winappdbg](https://github.com/DMonCityU/WikiTest/wiki/winappdbg)
+[pefile](https://github.com/DMonCityU/WikiTest/wiki/pefile)
+[Intel Pintools](https://github.com/DMonCityU/WikiTest/wiki/Intel-Pintools)
+[JIT](https://github.com/DMonCityU/WikiTest/wiki/JIT)
+[ScyllaHide](https://github.com/DMonCityU/WikiTest/wiki/ScyllaHide)
+[ICPin](https://github.com/DMonCityU/WikiTest/wiki/ICPin)
+[_initterm](https://github.com/DMonCityU/WikiTest/wiki/_initterm)()
+[_initterm_e](https://github.com/DMonCityU/WikiTest/wiki/_initterm_e)
+[JIT Instrumentation](https://github.com/DMonCityU/WikiTest/wiki/JIT-Instrumentation)
+Control Flow Graph ([CFG](https://github.com/DMonCityU/WikiTest/wiki/CFG)) Flattening
+[BBL](https://github.com/DMonCityU/WikiTest/wiki/BBL)
+[index-to-offset map](https://github.com/DMonCityU/WikiTest/wiki/index-to-offset-map)
+[dispatch loop](https://github.com/DMonCityU/WikiTest/wiki/dispatch-loop)
+[Intermediate language representation](https://github.com/DMonCityU/WikiTest/wiki/Intermediate-language-representation)
+[dependency graph](https://github.com/DMonCityU/WikiTest/wiki/dependency-graph)
+[Z3 SMT Solver](https://github.com/DMonCityU/WikiTest/wiki/Z3-SMT-Solver)
+Dynamic Symbolic Engine ([DSE](https://github.com/DMonCityU/WikiTest/wiki/DSE))
