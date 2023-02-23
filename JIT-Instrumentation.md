@@ -1,0 +1,7 @@
+JIT (Just-In-Time) instrumentation refers to the process of dynamically modifying the code of a running program as it executes. This technique is commonly used in dynamic analysis tools, such as profilers and debuggers, to gather information about the behavior of a program at runtime.
+
+JIT instrumentation works by injecting additional code into the running program's executable image, either by modifying the binary file or by intercepting and modifying the generated code at runtime. This additional code can perform a variety of tasks, such as tracking execution paths, measuring performance metrics, or logging debug information.
+
+JIT instrumentation can be used to instrument any part of a program, from low-level machine instructions to high-level functions and methods. However, the granularity of the instrumentation can have a significant impact on the overhead and accuracy of the analysis. Coarse-grained instrumentation can be faster but less precise, while fine-grained instrumentation can be more accurate but slower.
+
+One advantage of JIT instrumentation is that it allows for dynamic analysis of programs without requiring access to their source code or recompiling the program with debugging symbols. However, JIT instrumentation can also introduce additional overhead and may impact the performance of the running program. Therefore, it is important to carefully design and tune the instrumentation to balance accuracy and performance.
