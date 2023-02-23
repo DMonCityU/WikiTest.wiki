@@ -1,0 +1,1 @@
+https://research.nccgroup.com/2021/10/12/a-look-at-some-real-world-obfuscation-techniques/
