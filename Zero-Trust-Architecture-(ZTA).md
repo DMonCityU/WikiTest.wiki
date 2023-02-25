@@ -1,0 +1,7 @@
+ZTA stands for Zero Trust Architecture, which is an IT security model that is designed to address the limitations of traditional perimeter-based security approaches. The [Zero Trust](https://github.com/DMonCityU/WikiTest/wiki/Zero-Trust) model assumes that all devices, users, and applications are potential security risks and should be verified and authenticated before being granted access to the network.
+
+Zero Trust Architecture is based on the principle of "never trust, always verify." In this model, all network traffic is treated as untrusted and is inspected and authenticated before being allowed to access network resources. This includes both external and internal traffic, as all traffic is treated the same regardless of its source.
+
+The Zero Trust Architecture model involves several key principles, including strong identity verification, least privilege access, continuous monitoring, and segmentation. These principles are designed to provide a comprehensive and layered approach to security that can protect against a wide range of cyber threats, including malware, phishing attacks, and insider threats.
+
+Zero Trust Architecture is becoming increasingly popular as organizations look for new ways to protect their networks and data from cyber threats. Many leading IT vendors and service providers now offer Zero Trust solutions that can be customized to meet the specific needs of individual organizations.
