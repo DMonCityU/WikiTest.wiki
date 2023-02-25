@@ -1,0 +1,5 @@
+Cyber Survivability Endorsement (CSE) is a term used in the U.S. Department of Defense (DoD) to refer to a set of cybersecurity requirements that are mandatory for all new acquisitions. The CSE requirement specifies that all new acquisitions must have sufficient cybersecurity measures in place to ensure that the system can survive a cyber attack and continue to operate effectively.
+
+The CSE requirement is intended to address the evolving cyber threat landscape and the need to ensure that critical DoD systems and networks remain operational even in the event of a cyber attack. The endorsement provides guidance to acquisition programs to ensure that cybersecurity is integrated into the system design, development, and sustainment processes.
+
+To achieve CSE, acquisition programs must meet a set of mandatory cybersecurity requirements, including compliance with relevant security standards, implementation of cybersecurity controls, and development of a cyber survivability strategy. These requirements are designed to improve the security posture of DoD systems and reduce the risk of cyber attacks.
