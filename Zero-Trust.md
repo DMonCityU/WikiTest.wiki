@@ -1,0 +1,7 @@
+Zero Trust is a security model and philosophy that assumes that all users, devices, and applications on a network are potentially compromised and should not be automatically trusted. In a Zero Trust model, access to resources is granted only after the user or device requesting access has been verified and authenticated, regardless of their location, and is continuously monitored for potential threats.
+
+The Zero Trust approach requires granular authentication and authorization policies that are designed to ensure that each user or device has access only to the specific resources they need to do their job. It also involves the use of advanced security technologies, such as multi-factor authentication, encryption, and micro-segmentation, to provide an additional layer of protection against cyber threats.
+
+The Zero Trust model is gaining popularity as traditional perimeter-based security models have become less effective in today's digital landscape, where threats can come from both outside and inside an organization's network. The Zero Trust approach can help organizations to better protect sensitive data and resources, minimize the risk of data breaches and cyber attacks, and ensure compliance with regulatory requirements.
+
+Implementing a Zero Trust model requires a comprehensive approach that involves people, processes, and technology. It involves careful planning, risk assessment, and the adoption of a range of security technologies to ensure that all network resources are secured from potential threats.
