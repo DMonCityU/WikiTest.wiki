@@ -10,11 +10,11 @@ PVOID RtlAllocateHeap(
 
 The function takes three parameters:
 
-hHeap: A handle to the heap from which memory should be allocated. This handle is typically obtained by calling the HeapCreate function or by getting a handle to a pre-existing heap using the GetProcessHeap function.
+[hHeap](https://github.com/DMonCityU/WikiTest/wiki/hHeap): A handle to the heap from which memory should be allocated. This handle is typically obtained by calling the HeapCreate function or by getting a handle to a pre-existing heap using the GetProcessHeap function.
 
-dwFlags: Flags that control how the memory is allocated. This parameter is usually set to zero.
+[dwFlags](https://github.com/DMonCityU/WikiTest/wiki/dwFlags): Flags that control how the memory is allocated. This parameter is usually set to zero.
 
-dwBytes: The number of bytes to allocate.
+[dwBytes](https://github.com/DMonCityU/WikiTest/wiki/dwBytes): The number of bytes to allocate.
 
 The function returns a pointer to the allocated memory block if successful, or NULL if the allocation fails.
 
