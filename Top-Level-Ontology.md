@@ -1,0 +1,7 @@
+A top-level ontology is a formal representation of the most fundamental categories and concepts that can be used to describe the world. It provides a common vocabulary and framework for organizing knowledge across different domains and applications.
+
+A top-level ontology typically includes categories such as physical objects, events, properties, and relations, as well as abstract concepts such as time, space, and causality. It also includes fundamental relationships between these categories, such as part-whole relationships and spatial and temporal relations.
+
+One example of a top-level ontology is the Basic Formal Ontology (BFO), which provides a framework for organizing knowledge across many different domains. BFO distinguishes between three main categories of entities: continuants (things that persist through time), occurrents (things that happen or occur in time), and dependent entities (entities that cannot exist independently, such as qualities and roles).
+
+Top-level ontologies can be used to provide a foundation for other ontologies, which can be developed for specific domains or applications. By providing a shared vocabulary and framework, top-level ontologies can improve interoperability between different systems and applications, as well as facilitate knowledge sharing and reuse.
