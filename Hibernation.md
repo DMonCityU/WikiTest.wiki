@@ -1,0 +1,7 @@
+Hibernation is a power-saving mode available on some computers and operating systems. When a computer is put into hibernation mode, it saves the current state of the system, including all open applications and documents, to the hard drive before shutting down. This allows the system to be quickly restored to its previous state when the computer is turned back on.
+
+During hibernation, the computer's state is saved to a special file called the hibernation file, which is usually located on the computer's hard drive. The file size can be significant and is dependent on the amount of memory used by the system at the time of hibernation.
+
+The hibernation mode can be particularly useful for laptop users who need to conserve battery life or for those who need to quickly resume work on their computer after shutting it down. It is a useful alternative to sleep mode, which also conserves power but does not save the system state to the hard drive.
+
+It is important to note that hibernation may not be available on all computers and operating systems, and it may not be the best option for every user or situation. Additionally, hibernation mode can take longer to resume than sleep mode since the system needs to read the hibernation file and restore the system state.
