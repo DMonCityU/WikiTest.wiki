@@ -1,0 +1,9 @@
+HL7/OMG PASS (Patient Administration System Scalability) is a joint initiative between the Healthcare Information and Management Systems Society (HIMSS), the Health Level Seven International (HL7) organization, and the Object Management Group (OMG) to develop a set of standards for improving the scalability and interoperability of patient administration systems in healthcare.
+
+Patient administration systems are used by healthcare organizations to manage patient data and administrative tasks, such as patient registration, scheduling, and billing. As healthcare organizations have grown in size and complexity, these systems have struggled to keep up with the demands of the healthcare industry, leading to inefficiencies, errors, and reduced quality of care.
+
+HL7/OMG PASS aims to address these challenges by developing a set of standards for patient administration systems that promote scalability, interoperability, and flexibility. The initiative includes the development of a reference architecture for patient administration systems, as well as standards for data exchange, workflow management, and system integration.
+
+One of the key goals of HL7/OMG PASS is to improve the interoperability of patient administration systems, enabling different systems to communicate and share data more effectively. This can help to reduce errors and improve the quality of care by ensuring that healthcare providers have access to complete and accurate patient data.
+
+Overall, HL7/OMG PASS is an important initiative in the healthcare industry, as it aims to address some of the most pressing challenges facing patient administration systems today. By promoting interoperability and scalability, the initiative can help to improve the efficiency and quality of healthcare, benefiting both healthcare providers and patients alike.
