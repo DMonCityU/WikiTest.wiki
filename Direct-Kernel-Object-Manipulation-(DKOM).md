@@ -1,0 +1,7 @@
+Direct Kernel Object Manipulation (DKOM) refers to the technique used by attackers to modify the internal data structures of an operating system's kernel. DKOM allows attackers to gain control over the system by changing the behavior of the kernel, including modifying security settings, adding or removing processes, and hiding files or processes from detection.
+
+DKOM attacks are typically carried out by using a rootkit, a type of malicious software that can hide itself from detection and operate with high privileges. Rootkits can be installed on a system through various means, such as exploiting vulnerabilities in software, social engineering attacks, or through physical access to a device.
+
+DKOM attacks can be difficult to detect and defend against, as they operate at a low level within the operating system and can avoid detection by many antivirus and anti-malware programs. However, some security software can detect DKOM attacks by monitoring changes to the kernel and other critical system files.
+
+To prevent DKOM attacks, it is important to keep software and operating systems up to date with the latest security patches, use strong authentication and access controls, and limit access to sensitive areas of the system. Additionally, using security software that includes DKOM detection can help detect and mitigate these types of attacks.
