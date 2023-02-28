@@ -4,4 +4,4 @@ During hibernation, the computer's state is saved to a special file called the h
 
 The hibernation mode can be particularly useful for laptop users who need to conserve battery life or for those who need to quickly resume work on their computer after shutting it down. It is a useful alternative to sleep mode, which also conserves power but does not save the system state to the hard drive.
 
-It is important to note that hibernation may not be available on all computers and operating systems, and it may not be the best option for every user or situation. Additionally, hibernation mode can take longer to resume than sleep mode since the system needs to read the hibernation file and restore the system state.
+It is important to note that hibernation may not be available on all computers and operating systems, and it may not be the best option for every user or situation. Additionally, hibernation mode can take longer to resume than sleep mode since the system needs to read the [hibernation file](https://github.com/DMonCityU/WikiTest/wiki/hibernation-file) and restore the system state.
