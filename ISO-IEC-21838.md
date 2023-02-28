@@ -1,0 +1,7 @@
+ISO/IEC 21838 is a standard that provides guidelines and best practices for the development and maintenance of ontologies, which are formal representations of knowledge that can be used for knowledge sharing and interoperability between different systems and applications.
+
+The standard covers a range of topics related to ontology development, including the identification of relevant concepts and relationships, the specification of the structure and content of ontologies, and the documentation and evaluation of ontologies.
+
+ISO/IEC 21838 also provides guidelines for ontology management, including version control, ontology mapping, and ontology alignment. The standard emphasizes the importance of collaborative ontology development and provides recommendations for the involvement of different stakeholders in the development process.
+
+The goal of ISO/IEC 21838 is to promote the development of high-quality, interoperable ontologies that can be used to support a wide range of applications and domains. By providing a set of best practices and guidelines for ontology development and management, the standard aims to improve the consistency, quality, and usability of ontologies across different systems and applications. It is relevant for developers, maintainers, and users of ontologies, as well as organizations that rely on ontologies for knowledge sharing and interoperability.
