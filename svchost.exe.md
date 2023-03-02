@@ -1,0 +1,5 @@
+svchost.exe is a legitimate and essential Windows system process that is responsible for hosting and managing multiple services and processes on a computer.
+
+The name svchost stands for "Service Host" and it acts as a host process for several services in the Windows operating system. When a service needs to run, it is loaded into a svchost process. This allows multiple services to share the same process, reducing the memory and processing overhead of running each service in a separate process.
+
+You may see multiple instances of svchost.exe running in the Windows Task Manager at any given time, each hosting one or more services. While it is possible for malware to masquerade as svchost.exe, the legitimate version is a critical component of the Windows operating system and should not be deleted or terminated unless you are certain that it is malware.
