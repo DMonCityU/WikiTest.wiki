@@ -1,0 +1,7 @@
+PFN stands for Page Frame Number, and it is a term used in computer operating systems to refer to the physical address of a page frame in memory. A page frame is a fixed-size block of memory used by the operating system to store pages of virtual memory, which are mapped to physical memory by the memory management unit (MMU) of the system.
+
+In a virtual memory system, each process has its own virtual address space, which is divided into pages. These pages are then mapped to physical memory by the MMU, which uses page tables to translate virtual addresses to physical addresses. The PFN is the physical address of a page frame, and it is used by the MMU to access and manipulate the contents of that frame.
+
+PFN values are used by the operating system for a variety of purposes, such as managing the allocation and deallocation of physical memory, tracking page usage and access patterns, and managing virtual memory mappings. The PFN value can be used to determine the physical location of a page frame in memory, which can be important for optimizing memory usage and performance.
+
+Overall, the PFN is an important concept in virtual memory systems, as it allows the operating system to manage and manipulate physical memory in a way that is transparent to processes running in the system.
