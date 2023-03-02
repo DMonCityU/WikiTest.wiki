@@ -8,7 +8,7 @@ Overall, virtual memory addresses are a key component of virtual memory manageme
 
 ---
 
-By memory manager do you mean MMU?
+By [memory manager](https://github.com/DMonCityU/WikiTest/wiki/memory-manager) do you mean MMU?
 
 While the [MMU (Memory Management Unit)](https://github.com/DMonCityU/WikiTest/wiki/Memory-Management-Unit-(MMU)) is an important component of virtual memory management, the term "memory manager" usually refers to the software component of the operating system that manages the allocation, use, and sharing of physical memory resources.
 
