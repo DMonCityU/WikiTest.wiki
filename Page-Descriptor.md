@@ -1,0 +1,7 @@
+In virtual memory management, a page descriptor is a data structure that describes a page of virtual memory. Page descriptors are typically used by the operating system's memory manager to keep track of which pages of memory are currently in use, which are available for allocation, and which have been paged out to secondary storage.
+
+The exact format and contents of a page descriptor can vary depending on the specific virtual memory management scheme being used. However, typical information that might be included in a page descriptor could include the page's physical address, its virtual address, its status (e.g. "in use", "available", or "paged out"), and information about its page protection settings (e.g. read-only, read-write, etc.).
+
+Page descriptors are typically stored in a data structure called a [page table](https://github.com/DMonCityU/WikiTest/wiki/page-table), which is used by the memory manager to map virtual addresses to physical addresses. When a process requests access to a particular virtual memory address, the memory manager consults the page table to determine the physical address corresponding to that virtual address. If the page is not currently in physical memory, the memory manager can use the information in the page descriptor to retrieve the necessary data from secondary storage and load it into physical memory.
+
+Overall, page descriptors are an important component of virtual memory management, as they provide the information needed to efficiently manage the allocation and use of virtual memory resources.
