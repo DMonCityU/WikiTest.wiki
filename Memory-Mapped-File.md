@@ -11,6 +11,7 @@ However, care must be taken when using memory-mapped files, as they can have som
 ---
 
 How can I memory map a file in code?
+
 The process of memory mapping a file in code depends on the programming language and the operating system being used. However, the general steps are similar across languages and platforms. Here are the basic steps involved in memory mapping a file:
 
 Open the file: Use a file I/O function to open the file you want to memory map. This function typically takes the file name as a parameter and returns a file descriptor or handle that can be used to access the file.
