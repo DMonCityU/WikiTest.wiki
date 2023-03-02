@@ -1,0 +1,5 @@
+In Windows operating systems, the PsInitialSystemProcess is a global pointer that refers to the [EPROCESS](https://github.com/DMonCityU/WikiTest/wiki/EPROCESS) structure for the system process, which is the first process created by the operating system during system startup.
+
+The system process has a process ID of 4 and is responsible for launching and managing key system services and components, such as the kernel, the memory manager, and the executive. The PsInitialSystemProcess pointer is used by various system components to access information about the system process, including its memory usage, CPU utilization, and other key metrics.
+
+The PsInitialSystemProcess pointer is typically set during system startup and remains valid throughout the lifetime of the operating system. It is a key data structure used by the operating system to manage and monitor system performance, and is an important component of the Windows kernel.
