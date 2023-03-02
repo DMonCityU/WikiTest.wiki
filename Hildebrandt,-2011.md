@@ -5,7 +5,6 @@ CityU Library Link: ht<span>tp</span>s://go.exlibris.link/sJ8hC4fm
 * [ISP](https://github.com/DMonCityU/WikiTest/wiki/ISP)
 * [KDD](https://github.com/DMonCityU/WikiTest/wiki/KDD)
 * [ICT](https://github.com/DMonCityU/WikiTest/wiki/ICT)
-* [Ambient Law](https://github.com/DMonCityU/WikiTest/wiki/Ambient-Law)
 * [Moral Duty](https://github.com/DMonCityU/WikiTest/wiki/Moral-Duty)
 * [Privacy](https://github.com/DMonCityU/WikiTest/wiki/Privacy)
 * [Transparency](https://github.com/DMonCityU/WikiTest/wiki/Transparency)
