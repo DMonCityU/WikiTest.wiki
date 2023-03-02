@@ -1,0 +1,9 @@
+A memory-mapped file is a technique used by operating systems to associate the contents of a file with a portion of the virtual address space of a process. In other words, a memory-mapped file allows a process to access a file as if it were simply an area of memory.
+
+When a process accesses a memory-mapped file, the operating system reads the data from the file into physical memory, and then maps that memory into the virtual address space of the process. The process can then access the data in the file by simply reading or writing to the corresponding memory address.
+
+Memory-mapped files have several advantages over traditional file I/O methods. They can be faster and more efficient, because the operating system can optimize access to the file data by using memory mapping techniques. Memory-mapped files can also simplify programming, because they allow a process to work with a file in a way that is similar to working with memory, rather than using separate file I/O functions.
+
+Memory-mapped files are commonly used in database systems and other applications that need to work with large amounts of data stored in files. They can also be used in interprocess communication, where multiple processes can map the same file into their address space and communicate by accessing the shared memory.
+
+However, care must be taken when using memory-mapped files, as they can have some limitations and potential pitfalls. For example, if the file being mapped is modified by another process while it is being used by a memory-mapped file, the results may be unpredictable. Additionally, memory-mapped files can consume a large amount of virtual address space, which can be a limiting factor on systems with limited memory resources.
