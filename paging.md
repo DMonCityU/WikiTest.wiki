@@ -1,0 +1,7 @@
+Paging is a memory management technique used by computer operating systems to allow a program to use more memory than is physically available in the system. It works by dividing the computer's physical memory into fixed-size chunks called pages, typically 4 kilobytes in size. These pages are then mapped into a contiguous virtual address space that the program can access.
+
+When the program attempts to access a memory address that is not currently in physical memory, the operating system generates a page fault and moves the required page from disk to physical memory. The process of moving pages between physical memory and disk is called paging or swapping.
+
+The use of paging allows programs to access more memory than is physically available, as only the pages that are currently in use need to be stored in memory at any given time. Paging also enables the operating system to manage memory more efficiently, by selectively paging data in and out of memory as needed. This can improve performance by reducing the amount of time spent waiting for data to be loaded from disk.
+
+However, paging can also introduce performance overhead, particularly when pages need to be frequently swapped in and out of memory. Careful design and management of the paging system is required to balance the benefits of [virtual memory](https://github.com/DMonCityU/WikiTest/wiki/virtual-memory) against the performance costs.
