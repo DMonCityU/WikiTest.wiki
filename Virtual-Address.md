@@ -1,0 +1,7 @@
+In computer science, a virtual address refers to a memory address that is used by a process running on a computer to access memory. A virtual address is distinct from a physical address, which refers to a location in physical memory.
+
+In a virtual memory system, each process has its own virtual address space, which is divided into pages. These pages are mapped to physical memory by the memory management unit (MMU) of the system, which uses a page table to translate virtual addresses to physical addresses. The process does not have direct access to physical memory; instead, it operates entirely within its own virtual address space.
+
+When a process running on the computer accesses a memory location using a virtual address, the MMU translates the virtual address to a physical address using the page table. This allows the process to access the contents of the corresponding physical memory location without having to know the physical address.
+
+Virtual addresses are an important concept in virtual memory systems, as they allow each process to operate independently of other processes, and to access memory as if it had exclusive control of the entire system. This enables multiple processes to run simultaneously on a computer without interfering with each other, and allows the operating system to manage physical memory efficiently and transparently to running processes.
