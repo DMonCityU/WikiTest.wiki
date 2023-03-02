@@ -1,0 +1,7 @@
+pstree is a command in Unix-based operating systems (such as Linux) that displays the processes on a system in a tree-like hierarchical format. The output shows the processes in a parent-child relationship, with the parent processes at the top of the tree and child processes branching off from their respective parent processes.
+
+The pstree command is useful for understanding the relationships between processes and their dependencies on each other. It can help you identify which processes are running on your system, which processes are children or descendants of other processes, and how different processes interact with each other.
+
+To use the pstree command, simply open a terminal or command prompt and type "pstree" followed by any relevant options or parameters. The command will then display the process tree for the current user. Some common options for the pstree command include -p to show process IDs, -u to show the user who owns each process, and -h to highlight the current process in the output.
+
+It's important to note that the pstree command may not be available on all Unix-based operating systems or distributions. If you're not sure whether your system supports pstree, you can try typing the command in a terminal or command prompt to see if it's recognized.
