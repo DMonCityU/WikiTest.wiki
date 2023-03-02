@@ -1,0 +1,7 @@
+In computer science, a page frame refers to a fixed-size block of physical memory that is used by the operating system to store one or more pages of virtual memory. A page frame typically contains several contiguous bytes of memory and is of a fixed size, often ranging from 4 kilobytes to 64 kilobytes.
+
+Page frames are used in virtual memory systems, where they serve as the basic unit of memory management. In a virtual memory system, each process has its own virtual address space, which is divided into pages. These pages are mapped to physical memory by the memory management unit (MMU) of the system, which uses a page table to translate virtual addresses to physical addresses.
+
+When a process requests access to a page of virtual memory that is not currently in physical memory, the MMU generates a page fault, indicating that the required page is not present in the page table. The operating system then allocates a free page frame from physical memory, copies the required page from virtual memory to the newly allocated page frame, and updates the page table to reflect the new physical memory mapping.
+
+Page frames are an important concept in virtual memory systems, as they allow the operating system to manage physical memory efficiently and transparently to running processes. By using page frames, the operating system can allocate and deallocate physical memory as needed, and can move pages between physical memory and disk storage to optimize memory usage and performance.
