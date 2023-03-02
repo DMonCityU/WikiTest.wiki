@@ -1,0 +1,9 @@
+Demand paging is a technique used in virtual memory systems to manage memory resources more efficiently. In a demand-paged virtual memory system, pages of memory are loaded into physical memory only when they are needed, rather than being loaded in advance.
+
+In a demand-paged system, the operating system keeps track of which pages of memory are currently in physical memory and which are on disk. When a process running on the computer accesses a page of memory that is not currently in physical memory, the operating system will load the required page from disk into a free page frame in physical memory.
+
+This demand-based approach to memory management has several advantages. For one, it allows the computer to use physical memory more efficiently, since pages are only loaded into memory when they are actually needed. This can help improve overall system performance, as it reduces the amount of time spent waiting for I/O operations to load pages into memory.
+
+Demand paging also allows the computer to allocate more memory to running processes than is physically available, since pages can be swapped in and out of physical memory as needed. This can help prevent running processes from running out of memory and crashing.
+
+However, demand paging can also introduce performance overheads, as there is a time cost associated with loading pages from disk into memory when they are needed. This overhead can be mitigated by various optimization techniques, such as using page replacement algorithms to determine which pages should be evicted from physical memory when new pages are loaded in. Overall, demand paging is a key technique in virtual memory management, and is used in many modern operating systems.
