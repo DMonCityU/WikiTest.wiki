@@ -1,4 +1,4 @@
-NGFW stands for Next-Generation Firewall. NGFW is a type of firewall that uses a combination of traditional firewall technology, intrusion prevention systems ([IPS](https://github.com/DMonCityU/WikiTest/wiki/IPS)), and other advanced security technologies to provide more comprehensive network protection.
+NGFW stands for Next-Generation Firewall. NGFW is a type of firewall that uses a combination of traditional firewall technology, [intrusion prevention systems (IPS)](https://github.com/DMonCityU/WikiTest/wiki/intrusion-prevention-system-(IPS)), and other advanced security technologies to provide more comprehensive network protection.
 
 NGFWs are designed to address the limitations of traditional firewalls, which can only monitor and block traffic based on port and protocol information. NGFWs are able to perform deep packet inspection of network traffic, and can use more advanced techniques to identify and block malicious traffic, including application-level filtering, intrusion prevention, and content filtering.
 
