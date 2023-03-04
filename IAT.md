@@ -1,1 +1,0 @@
-[Import Address Table (IAT)](https://github.com/DMonCityU/WikiTest/wiki/Import-Address-Table-(IAT))
