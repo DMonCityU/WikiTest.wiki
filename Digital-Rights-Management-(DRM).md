@@ -1,4 +1,4 @@
-https://scholarship.law.wm.edu/cgi/viewcontent.cgi?article=1121&context=libpubs
+ht<span>tp</span>s://scholarship.law.wm.edu/cgi/viewcontent.cgi?article=1121&context=libpubs
 
 DRM (Digital Rights Management) is a technology used to control and restrict the use of digital content, such as music, movies, books, and software. DRM is used by content creators and publishers to protect their works from unauthorized distribution and use, and to ensure that they are compensated for their efforts.
 
