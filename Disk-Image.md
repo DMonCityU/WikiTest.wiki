@@ -1,4 +1,4 @@
-A disk image is a file that contains an exact copy of the contents of a storage device, such as a hard drive, solid-state drive, or USB flash drive. A disk image can be created to backup the contents of a storage device or to clone it for duplication purposes. It can also be used to transfer the contents of one device to another device or to restore a device to a previous state.
+A disk image is a file that contains an exact copy of the contents of a storage device, such as a hard drive, [solid-state drive](https://github.com/DMonCityU/WikiTest/wiki/solid-state-drive-(SSD)), or USB flash drive. A disk image can be created to backup the contents of a storage device or to clone it for duplication purposes. It can also be used to transfer the contents of one device to another device or to restore a device to a previous state.
 
 A disk image contains all the files, folders, and partition information from the original storage device, including the boot sector and any hidden files or folders. It can also contain the file system and any data that may have been deleted or lost due to file system corruption or hardware failure.
 
