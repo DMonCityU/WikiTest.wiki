@@ -1,0 +1,9 @@
+Public Key Cryptography, also known as asymmetric cryptography, is a type of encryption that uses two keys: a public key and a private key. The keys are mathematically related but are not identical, meaning that the public key cannot be used to determine the private key, and vice versa.
+
+In public key cryptography, the public key is freely available to anyone who wants to send encrypted messages to the owner of the private key. The private key is kept secret by the owner and is used to decrypt messages that have been encrypted with the corresponding public key.
+
+The most common example of public key cryptography is the use of SSL/TLS to secure online transactions, such as online banking and shopping. When a user visits a secure website, the web server sends its public key to the user's browser, which encrypts sensitive information using the public key before sending it back to the server. Only the server's private key can decrypt the information, ensuring that the data remains secure during transmission.
+
+Public key cryptography is also used for digital signatures, which provide a way to verify the authenticity of digital documents and messages. A digital signature is created by using the signer's private key to encrypt a hash of the document, which can then be decrypted by anyone who has access to the signer's public key. If the decrypted hash matches the original hash of the document, it can be assumed that the document has not been altered or tampered with since it was signed.
+
+The strength of public key cryptography lies in the difficulty of factoring large numbers into their prime factors. The security of the system relies on the assumption that it is infeasible to compute the private key from the public key, given current mathematical knowledge and computing power. As a result, public key cryptography is widely used in secure communication protocols and digital security systems.
