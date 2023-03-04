@@ -1,0 +1,7 @@
+ZooKeeper is a distributed coordination service that is used to manage and maintain the configuration information, synchronization, and naming services of large distributed systems. It was originally developed at Yahoo and later open-sourced under the Apache license.
+
+ZooKeeper provides a hierarchical namespace, similar to a file system, which allows clients to store and retrieve data in a distributed and fault-tolerant manner. ZooKeeper is designed to be highly available, reliable, and scalable, and it achieves this by running multiple ZooKeeper servers in a cluster and replicating data across them. This ensures that the service can continue to operate even if some of the servers fail.
+
+ZooKeeper is commonly used in distributed systems such as Apache Hadoop, Apache Kafka, and Apache Storm, where it is used to manage the configuration, coordination, and synchronization of the cluster. It provides a simple interface that can be accessed using a variety of programming languages, making it easy to integrate with existing systems.
+
+ZooKeeper uses a consensus protocol called Zab (ZooKeeper Atomic Broadcast) to maintain consistency and ensure that all the servers in the cluster have the same view of the data. This ensures that all updates to the ZooKeeper data are atomic and ordered, which is critical for ensuring the correct operation of distributed systems.
