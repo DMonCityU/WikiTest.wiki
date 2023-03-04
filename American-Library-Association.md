@@ -1,1 +1,7 @@
----
+The American Library Association (ALA) is a professional organization based in the United States that serves libraries, librarians, and the communities they serve. The ALA was founded in 1876 and is the oldest and largest library association in the world, with over 57,000 members.
+
+The ALA provides a range of services to its members, including professional development opportunities, advocacy for libraries and intellectual freedom, and access to resources and information about the library profession. The ALA also publishes several journals and newsletters, including American Libraries, the official magazine of the ALA.
+
+One of the key initiatives of the ALA is to promote literacy and access to information. The association advocates for the role of libraries in society and works to ensure that libraries have the resources they need to serve their communities effectively. The ALA also promotes intellectual freedom and fights against censorship and other forms of suppression of information.
+
+The ALA is governed by an elected Council and Board of Directors, and has numerous committees and divisions that focus on specific areas of the library profession, such as public libraries, academic libraries, and school libraries.
