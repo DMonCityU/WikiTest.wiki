@@ -1,0 +1,7 @@
+Port Knocking is a security technique used to protect network services from unauthorized access by hiding their presence and making them accessible only to authorized users. It involves opening a sequence of network ports in a specific order, in order to reveal the location of a hidden service.
+
+The basic idea behind port knocking is to make it difficult for attackers to discover the services that are running on a network by not responding to requests on well-known ports. Instead, the services are hidden behind a closed firewall and can only be accessed by sending a series of connection attempts to a specific sequence of ports in a specific order.
+
+For example, a user might knock on ports 2000, 3000, and 4000 in a specific order to reveal the SSH service on port 22. Once the correct sequence is detected, the firewall opens up the specified port, allowing the authorized user to connect to the service.
+
+Port knocking can provide an extra layer of security for network services by making them more difficult to detect and access by attackers. However, it can also be complicated to set up and can potentially create additional security risks if the sequence of ports is not kept secret or if the firewall rules are not properly configured. As with any security technique, it is important to carefully evaluate the risks and benefits before implementing port knocking on a network.
