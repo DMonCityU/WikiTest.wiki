@@ -1,4 +1,4 @@
-An Active Directory ([AD](https://github.com/DMonCityU/WikiTest/wiki/AD)) forest is a collection of one or more AD domains that share a common schema, configuration, and global catalog. An [AD domain](https://github.com/DMonCityU/WikiTest/wiki/AD-domain) is a logical grouping of computers, users, and other objects that share a common security boundary and trust relationship.
+An [Active Directory (AD)](https://github.com/DMonCityU/WikiTest/wiki/Active-Directory-(AD))] forest is a collection of one or more AD domains that share a common schema, configuration, and global catalog. An [AD domain](https://github.com/DMonCityU/WikiTest/wiki/AD-domain) is a logical grouping of computers, users, and other objects that share a common security boundary and trust relationship.
 
 In an AD forest, the domain trees are connected by transitive trusts, which allows users and resources to be shared across multiple domains. The global catalog contains information about all objects in the forest, including users, groups, and computers, and enables users to search for objects in any domain.
 
