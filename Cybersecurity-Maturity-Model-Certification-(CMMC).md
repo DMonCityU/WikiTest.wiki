@@ -1,0 +1,9 @@
+The Cybersecurity Maturity Model Certification (CMMC) is a cybersecurity standard developed by the United States Department of Defense (DoD) to ensure that all contractors and subcontractors in the [Defense Industrial Base (DIB)](https://github.com/DMonCityU/WikiTest/wiki/Defense-Industrial-Base-(DIB))] meet minimum cybersecurity requirements. The CMMC is intended to enhance the protection of [controlled unclassified information (CUI)](https://github.com/DMonCityU/WikiTest/wiki/controlled-unclassified-information-(CUI))] and other sensitive information, including intellectual property, that is shared between the DoD and its contractors.
+
+The CMMC framework includes five maturity levels, ranging from basic cyber hygiene to advanced cybersecurity practices. The levels are cumulative, meaning that a contractor must meet the requirements of all lower levels in order to achieve a higher level of certification. Each level includes a set of cybersecurity practices and processes, as well as documentation requirements and evidence of implementation.
+
+To obtain CMMC certification, contractors must undergo an audit by a third-party assessor who evaluates their cybersecurity practices and processes against the requirements of the CMMC framework. The audit includes both a review of documentation and a site visit to assess the implementation of the cybersecurity practices and processes.
+
+The CMMC framework is being phased in over time, with all new DoD contracts requiring at least a minimum level of CMMC certification by 2026. The ultimate goal is to ensure that all contractors in the DIB have adequate cybersecurity measures in place to protect sensitive information and support the national security mission.
+
+Overall, the CMMC is intended to be a comprehensive cybersecurity framework that helps to standardize cybersecurity practices across the DIB and improve the overall cybersecurity posture of the defense industrial base.
