@@ -2,7 +2,7 @@ JSON stands for JavaScript Object Notation, which is a lightweight data intercha
 
 JSON is based on a subset of the JavaScript programming language and is often used with JavaScript applications. However, it is also used with other programming languages, including Python, Java, and PHP.
 
-JSON data is organized as key-value pairs, similar to how data is organized in a dictionary or hash table. The key-value pairs are separated by commas and enclosed in curly braces. For example, here is a simple JSON object:
+JSON data is organized as [key-value pairs](https://github.com/DMonCityU/WikiTest/wiki/key-value-pair), similar to how data is organized in a [dictionary](https://github.com/DMonCityU/WikiTest/wiki/dictionary) or [hash table](https://github.com/DMonCityU/WikiTest/wiki/hash-table). The key-value pairs are separated by commas and enclosed in curly braces. For example, here is a simple JSON object:
 
 {
     "name": "John Smith",
