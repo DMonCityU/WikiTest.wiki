@@ -1,1 +1,7 @@
----
+---The Bash Bunny is a small, USB-based device that is designed to help security professionals and researchers perform various tasks related to penetration testing and network security. It is manufactured by Hak5, a company that specializes in developing and selling tools for security professionals.
+
+The Bash Bunny is essentially a small Linux-based computer that is designed to be inserted into a target system's USB port. Once connected, it can be used to execute various scripts and commands that can help identify security vulnerabilities or gain unauthorized access to the system.
+
+The device is highly configurable and can be customized with a range of payloads that can be used to perform different tasks. These payloads can include tools for password cracking, network enumeration, and other tasks commonly associated with penetration testing and security research.
+
+The Bash Bunny is often used in combination with other security tools and techniques to help identify and mitigate security risks in enterprise environments. It can be a valuable tool for security professionals and researchers looking to gain a deeper understanding of the security posture of their systems and networks. However, it is important to note that the use of the Bash Bunny, like any other security tool, must be conducted with appropriate authorization and in compliance with applicable laws and regulations.
