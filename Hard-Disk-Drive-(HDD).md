@@ -1,0 +1,9 @@
+A hard disk drive (HDD) is a type of storage device that uses spinning disks and read/write heads to store and retrieve data. The disks are coated with a magnetic material that can be magnetized in different directions to represent the binary values 0 and 1. The read/write heads, which are mounted on an actuator arm, move across the disk surface to read or write data to the disk.
+
+HDDs have been the primary storage device for computers for many years, due to their large storage capacity and relatively low cost per unit of storage. They are available in a variety of sizes, with capacities ranging from a few hundred gigabytes to multiple terabytes.
+
+One of the key advantages of HDDs is their relatively low cost per unit of storage, which makes them an attractive option for storing large amounts of data. They are also reliable and can last for many years with proper maintenance.
+
+However, HDDs also have some drawbacks. They are slower than [solid state drives (SSDs)](https://github.com/DMonCityU/WikiTest/wiki/solid-state-drives-(SSD)) at accessing data, as the read/write heads must physically move across the disk surface to read or write data. They are also more prone to mechanical failure, as the moving parts can wear out over time or become damaged due to shock or vibration.
+
+Overall, HDDs remain a popular storage option for many types of devices, particularly in situations where large amounts of storage are needed and cost is a primary consideration. However, SSDs are becoming increasingly popular as their prices continue to drop and their performance advantages become more pronounced.
