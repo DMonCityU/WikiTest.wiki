@@ -1,0 +1,5 @@
+In information technology (IT), a shortcut typically refers to a type of file that provides quick access to a specific file or folder. Shortcuts in IT are commonly used on desktops and in file managers to create links to files or folders that are frequently accessed.
+
+For example, if you have a folder on your computer that you frequently access, you can create a shortcut to that folder on your desktop. By double-clicking on the shortcut, you can quickly open the folder without having to navigate to its location in your file manager.
+
+Shortcuts in IT are typically identified by an icon that resembles an arrow pointing to the original file or folder. They are created by right-clicking on the file or folder and selecting "Create Shortcut" from the context menu. Once created, shortcuts can be renamed, moved, and deleted like any other file.
