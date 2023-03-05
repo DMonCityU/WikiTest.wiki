@@ -1,0 +1,7 @@
+REMnux is a Linux-based operating system designed for malware analysis and reverse engineering. It is a free and open-source distribution that includes a range of powerful tools and utilities for analyzing malicious software and identifying potential threats.
+
+One of the key features of REMnux is its extensive collection of pre-installed malware analysis tools, which includes both open-source and commercial tools. These tools are designed to help security professionals identify and analyze malware threats, as well as reverse-engineer malicious code and understand its behavior.
+
+REMnux also includes a range of other features and capabilities, including support for running virtual machines and containers, built-in network analysis tools for monitoring network traffic and identifying potential threats, and support for a range of file formats commonly used in malware analysis, such as PDF, Office documents, and executable files.
+
+Overall, REMnux is a powerful and versatile tool for malware analysis and reverse engineering, and is widely used by security professionals and researchers around the world. Its open-source nature and extensive collection of pre-installed tools make it an ideal choice for anyone looking to get started with malware analysis and reverse engineering.
