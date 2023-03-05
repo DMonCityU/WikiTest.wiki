@@ -1,0 +1,5 @@
+A mutant handle is a synchronization object in Windows that allows threads to coordinate access to shared resources. It is a type of kernel object that provides mutual exclusion to prevent multiple threads from simultaneously accessing a shared resource or critical section of code.
+
+The name "mutant" is derived from the fact that the object can be in a signaled or nonsignaled state, and threads that acquire the mutant handle are said to "own the mutant". When a thread acquires a mutant handle, it sets the mutant to a nonsignaled state, indicating that the shared resource or critical section is being accessed. Other threads that attempt to acquire the mutant handle while it is in a nonsignaled state will be blocked until the owning thread releases the handle and sets the mutant to a signaled state.
+
+Mutant handles are commonly used in multithreaded applications to prevent race conditions, deadlocks, and other synchronization issues that can occur when multiple threads access the same resource simultaneously. They can be created and managed using the Windows API functions such as CreateMutex, OpenMutex, WaitForSingleObject, and ReleaseMutex.
