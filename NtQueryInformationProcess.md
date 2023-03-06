@@ -1,0 +1,7 @@
+NtQueryInformationProcess is a function provided by the Windows operating system that retrieves information about a specified process. It is part of the Native API, which is a low-level system interface used by Windows to provide services to user-mode applications.
+
+The NtQueryInformationProcess function takes several parameters, including a handle to the process to retrieve information about, a flag that specifies the type of information to retrieve, and a buffer to receive the information.
+
+The function can retrieve a wide range of information about a process, including its process ID, parent process ID, handle count, thread count, virtual memory usage, and more. The exact set of information that can be retrieved depends on the value of the flag parameter.
+
+NtQueryInformationProcess is commonly used in system utilities, debugging tools, and other low-level software that needs to retrieve detailed information about running processes. However, because it is part of the Native API, it is not intended for general application use and should only be used by advanced programmers who are familiar with low-level system programming. In general, higher-level APIs provided by the operating system or third-party libraries should be used for most application development tasks.
