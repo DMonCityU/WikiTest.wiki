@@ -1,0 +1,7 @@
+A timestamp counter (TSC) is a register in the processor of a computer that counts the number of clock cycles since the processor was last reset. It is a high-precision, low-overhead timer that can be used to measure elapsed time and performance with great accuracy.
+
+The TSC is often used in performance benchmarking and profiling, where the precise measurement of time is critical. Because the TSC runs at the same speed as the processor's clock, it is not affected by variations in system load or other external factors that can affect other timing mechanisms, such as system timers.
+
+However, the TSC can be affected by other factors, such as CPU frequency scaling and power management settings. In some cases, the TSC may not be synchronized across multiple processors or may not be reliable in virtualized environments. As a result, care should be taken when using the TSC in critical applications, and it should be used in conjunction with other timing mechanisms to ensure accuracy and reliability.
+
+In modern x86 and x64 processors, the TSC is typically a 64-bit register that can be accessed using the RDTSC (Read Time-Stamp Counter) instruction. Some newer processors also support a more advanced version of the TSC, known as the invariant TSC, which provides a consistent measure of time across all processor cores, even in the presence of CPU frequency scaling and other dynamic power management features.
