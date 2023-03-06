@@ -1,0 +1,7 @@
+In programming, an exception is an event that occurs during program execution that interrupts the normal flow of the program. Exceptions are typically caused by errors or unexpected conditions that occur during program execution, such as division by zero, invalid input, or file not found errors.
+
+When an exception occurs, the program typically raises an [exception object](https://github.com/DMonCityU/WikiTest/wiki/exception-object), which contains information about the error or unexpected condition that occurred. The exception object is then passed up the [call stack](https://github.com/DMonCityU/WikiTest/wiki/call-stack), searching for an [exception handler](https://github.com/DMonCityU/WikiTest/wiki/exception-handler) that can handle the exception.
+
+An exception handler is a block of code that is designed to handle a specific type of exception. When an exception is raised, the program searches for an exception handler that can handle the exception. If a suitable exception handler is found, it is executed, and the program can continue executing normally. If no suitable exception handler is found, the program terminates.
+
+Exception handling is an important technique in programming, as it allows programs to gracefully handle errors and unexpected conditions, rather than simply crashing or behaving unpredictably. Many programming languages, including Python, Java, and C++, provide built-in support for exception handling.
