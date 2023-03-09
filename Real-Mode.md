@@ -1,0 +1,9 @@
+Real Mode is an operating mode of the x86 architecture in which the processor operates as if it were a 16-bit processor with a flat memory model, providing no memory protection or multitasking capabilities. In real mode, the processor can only directly access up to 1 MB of memory, using 20-bit memory addressing.
+
+In real mode, the processor operates in a single memory address space, with no hardware memory protection or multitasking capabilities. All programs running in real mode can access any part of the memory, and there is no mechanism to prevent programs from interfering with each other or with the operating system.
+
+Real mode was the default operating mode of the earliest x86 processors, such as the Intel 8086 and 8088, and is still supported by modern x86 processors for backward compatibility purposes. Real mode is primarily used by legacy operating systems and software that were designed to run on earlier versions of the x86 architecture, such as MS-DOS and early versions of Windows.
+
+While real mode has some limitations, it is also simpler and faster than protected mode. For example, real mode programs can directly access hardware ports, which is not possible in protected mode without special privileges. However, real mode programs are also more vulnerable to errors and malicious attacks due to the lack of memory protection.
+
+In summary, real mode is an operating mode of the x86 architecture in which the processor operates as a 16-bit processor with no memory protection or multitasking capabilities. It is primarily used by legacy operating systems and software, and is still supported by modern x86 processors for backward compatibility purposes.
