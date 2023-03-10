@@ -1,0 +1,9 @@
+System Management Mode (SMM) is a special operating mode in x86-based computer systems that provides a secure and isolated environment for system management tasks. It is a low-level mode that operates at a higher privilege level than the operating system and runs independently of it.
+
+SMM is used for system-level functions that require a high degree of security and isolation from the operating system, such as power management, thermal management, and hardware configuration. In SMM, the system is temporarily suspended and the processor executes code from a special memory location called the [System Management RAM (SMRAM)](https://github.com/DMonCityU/WikiTest/wiki/System-Management-RAM-(SMRAM)).
+
+The SMRAM is a small, protected region of memory that is reserved exclusively for use by SMM. The contents of SMRAM are not visible to the operating system or any other software running on the system, which ensures the security of sensitive data and code that are executed in SMM.
+
+SMM is triggered by a hardware event, such as a system power-on or a specific interrupt request. When SMM is triggered, the system transfers control to the SMM firmware, which performs the necessary system management functions. Once the SMM firmware completes its task, control is returned to the operating system.
+
+SMM provides a powerful mechanism for system management, but it can also be exploited by malicious code to gain unauthorized access to the system. To prevent this, modern systems include hardware and software-based security measures to protect the SMRAM and ensure that only trusted SMM firmware can execute in SMM.
