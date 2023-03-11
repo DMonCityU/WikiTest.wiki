@@ -6,10 +6,10 @@ UFW is built on top of the underlying Netfilter firewall, which is built into th
 
 Some of the common commands used in UFW include:
 
-ufw enable: Enables the firewall and sets the default policy to deny all incoming traffic.
-ufw disable: Disables the firewall.
-ufw status: Displays the current status and rules of the firewall.
-ufw allow: Allows incoming traffic from a specific IP address, port or protocol.
-ufw deny: Blocks incoming traffic from a specific IP address, port or protocol.
-ufw limit: Limits the rate of incoming traffic from a specific IP address or network.
+* ufw enable: Enables the firewall and sets the default policy to deny all incoming traffic.
+* ufw disable: Disables the firewall.
+* ufw status: Displays the current status and rules of the firewall.
+* ufw allow: Allows incoming traffic from a specific IP address, port or protocol.
+* ufw deny: Blocks incoming traffic from a specific IP address, port or protocol.
+* ufw limit: Limits the rate of incoming traffic from a specific IP address or network.
 UFW is included in many popular Linux distributions, such as Ubuntu, Debian, and Fedora, and is often installed by default. It is a popular choice for managing firewall rules in Linux-based systems due to its simplicity and ease of use.
