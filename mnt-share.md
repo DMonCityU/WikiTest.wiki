@@ -1,4 +1,4 @@
-/mnt/share is an example of a mount point in a Unix-like operating system. In this case, it is a mount point for a network share, which is a remote file system that can be accessed over a network.
+/mnt/share is an example of a [mount point](https://github.com/DMonCityU/WikiTest/wiki/mount-point) in a Unix-like operating system. In this case, it is a mount point for a [network share](https://github.com/DMonCityU/WikiTest/wiki/network-share), which is a remote file system that can be accessed over a network.
 
 When a network share is mounted at /mnt/share, the contents of the remote file system become accessible through that directory, just like any other directory in the local file system. This allows users and applications to access and manipulate files and directories on the remote system as if they were located on the local system.
 
