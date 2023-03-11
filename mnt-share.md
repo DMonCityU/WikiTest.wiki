@@ -4,6 +4,6 @@ When a network share is mounted at /mnt/share, the contents of the remote file s
 
 The name /mnt/share is just an example, and the actual name of the mount point can be anything that is an empty directory and has the necessary permissions. The [/mnt](https://github.com/DMonCityU/WikiTest/wiki/mnt) directory is often used as a convention for temporary mount points, while permanent mount points may be located elsewhere in the file system hierarchy.
 
-To mount a network share, the user typically needs to specify the network location of the share, such as a UNC path or an IP address, as well as any necessary authentication information. The mount command is then used to create the mount point and connect it to the remote file system.
+To mount a network share, the user typically needs to specify the network location of the share, such as a [UNC path](https://github.com/DMonCityU/WikiTest/wiki/UNC-path) or an IP address, as well as any necessary authentication information. The mount command is then used to create the mount point and connect it to the remote file system.
 
 Once the network share is mounted, its contents can be accessed and manipulated just like any other directory in the file system. However, it is important to note that network shares may have different performance characteristics and reliability than local file systems, so care should be taken when working with them.
