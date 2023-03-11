@@ -1,0 +1,5 @@
+/dev/sda is a device file in Linux and other Unix-like operating systems that represents the first [SATA](https://github.com/DMonCityU/WikiTest/wiki/SATA) hard disk drive in the system. The name sda is a shorthand for "SCSI disk A", which is a historical artifact from when SCSI was the dominant storage interface.
+
+In modern systems, even if the hard disk uses a different interface, such as SATA or [NVMe](https://github.com/DMonCityU/WikiTest/wiki/NVMe), it is still typically represented by a device file in the /dev directory with a similar name, such as /dev/nvme0n1.
+
+The /dev directory contains special files that represent various hardware devices and interfaces in the system, and can be used to read from or write to these devices as if they were regular files. For example, you can use the dd command to read or write data directly to a hard disk by specifying the appropriate device file. However, be careful when working with device files, as writing to the wrong device can result in data loss or system corruption.
