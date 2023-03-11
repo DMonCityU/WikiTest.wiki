@@ -1,0 +1,7 @@
+/mnt is a standard directory in Unix-like operating systems that is used as a [mount point](https://github.com/DMonCityU/WikiTest/wiki/mount-point) for temporarily mounting file systems, typically external storage devices such as USB drives or network file shares. The name "mnt" stands for "mount".
+
+When an external storage device is plugged into a Unix-like system, the device is not automatically mounted like it is in many other operating systems. Instead, the user must manually mount the device by specifying the mount point (in this case, /mnt) and the device file representing the device (such as /dev/sdb1 for a USB drive).
+
+Once the device is mounted, the contents of the file system on the device become accessible through the mount point (/mnt in this case). The user can read from or write to the file system just like they would with any other directory on the system.
+
+It is worth noting that the use of /mnt as a mount point is only a convention, and any other directory can be used instead, as long as it is empty and the user has the necessary permissions to create and modify files in it. Some Linux distributions use alternative mount points such as /media or /mnt/media by default.
