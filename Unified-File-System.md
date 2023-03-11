@@ -1,0 +1,9 @@
+A unified file system is a concept in Unix-like operating systems where multiple physical and logical file systems are combined into a single hierarchical file system tree that is presented to the user and applications as a single, unified file system.
+
+The root directory (/) of the file system tree represents the top-level directory, and all other directories and file systems are mounted onto it at various mount points. This creates a unified directory structure where files and directories from different file systems can be accessed seamlessly.
+
+The concept of a unified file system is important in Unix-like systems because it allows different types of storage devices, such as hard drives, network shares, and removable media, to be integrated into the same file system tree. This makes it easier to manage and access data stored on different devices, and allows applications to work with files and directories from different sources without needing to know or care about the underlying hardware or file system.
+
+For example, a user might have a home directory located on a local hard drive, as well as a network share mounted at [/mnt/share](https://github.com/DMonCityU/WikiTest/wiki/mnt-share) that contains additional files and data. With a unified file system, the user can access files from both locations using the same directory tree and file paths, without needing to switch between different file systems or mount points.
+
+The concept of a unified file system is closely related to the concept of a virtual file system, which is an abstraction layer that presents file system data in a consistent way to applications regardless of the underlying hardware or file system.
