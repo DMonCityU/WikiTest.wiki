@@ -29,8 +29,8 @@ Static Application Security Testing (SAST) tools:
 * Bandit
 
 Dynamic Application Security Testing (DAST) tools:
-* Burp Suite
-* OWASP ZAP
+* [Burp Suite](https://github.com/DMonCityU/WikiTest/wiki/Burp-Suite)
+* [OWASP ZAP](https://github.com/DMonCityU/WikiTest/wiki/OWASP-ZAP)
 * Acunetix
 * Netsparker
 * AppScan
@@ -39,19 +39,19 @@ Dynamic Application Security Testing (DAST) tools:
 
 Interactive Application Security Testing (IAST) tools:
 * Contrast Security
-* Hdiv Security
+* [Hdiv Security](https://github.com/DMonCityU/WikiTest/wiki/Hdiv-Security)
 * IAST.net
 * R2C Open Source IAST
 * Seeker
 * Checkmarx IAST
 
 Penetration testing tools:
-* Metasploit Framework
-* Nmap
-* Kali Linux
-* Nessus
-* OpenVAS
-* Wireshark
-* BeEF
+* [Metasploit Framework](https://github.com/DMonCityU/WikiTest/wiki/Metasploit-Framework)
+* [Nmap](https://github.com/DMonCityU/WikiTest/wiki/Nmap)
+* [Kali Linux](https://github.com/DMonCityU/WikiTest/wiki/Kali-Linux)
+* [Nessus](https://github.com/DMonCityU/WikiTest/wiki/Nessus)
+* [OpenVAS](https://github.com/DMonCityU/WikiTest/wiki/OpenVAS)
+* [Wireshark](https://github.com/DMonCityU/WikiTest/wiki/Wireshark)
+* [BeEF](https://github.com/DMonCityU/WikiTest/wiki/BeEF)
 
 It's worth noting that this is not an exhaustive list, and there are many other tools available for each type of AST. Additionally, some tools may incorporate elements of multiple AST types, or may be used in conjunction with other tools to provide a more comprehensive security testing approach.
