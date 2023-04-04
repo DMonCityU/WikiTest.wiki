@@ -1,5 +1,5 @@
 
-Secure SDLC (Secure Software Development Life Cycle) is an extension of the traditional SDLC that emphasizes the importance of security throughout the entire software development process. Secure SDLC integrates security considerations into every phase of the software development process, from planning to deployment and maintenance. It involves identifying and addressing potential security vulnerabilities and threats early on in the development cycle.
+Secure SDLC (Secure Software Development Life Cycle) is an extension of the traditional [SDLC](https://github.com/DMonCityU/WikiTest/wiki/Software-Development-Life-Cycle-(SDLC)) that emphasizes the importance of security throughout the entire software development process. Secure SDLC integrates security considerations into every phase of the software development process, from planning to deployment and maintenance. It involves identifying and addressing potential security vulnerabilities and threats early on in the development cycle.
 
 The stages of Secure SDLC include:
 
