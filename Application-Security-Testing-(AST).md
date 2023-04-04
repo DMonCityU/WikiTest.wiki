@@ -11,3 +11,43 @@ Interactive Application Security Testing (IAST): This type of testing combines e
 Penetration Testing: This type of testing involves simulating a real-world attack on the application to identify potential vulnerabilities. Penetration testing is typically conducted by ethical hackers who attempt to exploit vulnerabilities in the application to gain access to sensitive data or functionality.
 
 By conducting application security testing, organizations can identify potential vulnerabilities and weaknesses in their applications, allowing them to take proactive measures to address them before they can be exploited by attackers. This helps to improve the overall security posture of the organization and reduce the risk of a security breach.
+
+----
+
+List some tools for each type of AST
+
+Sure! Here are some examples of tools for each type of AST:
+
+Static Application Security Testing (SAST) tools:
+SonarQube
+Fortify
+Checkmarx
+Veracode
+FindSecBugs
+PMD
+ESLint
+Bandit
+Dynamic Application Security Testing (DAST) tools:
+Burp Suite
+OWASP ZAP
+Acunetix
+Netsparker
+AppScan
+Qualys Web Application Scanning
+Vega
+Interactive Application Security Testing (IAST) tools:
+Contrast Security
+Hdiv Security
+IAST.net
+R2C Open Source IAST
+Seeker
+Checkmarx IAST
+Penetration testing tools:
+Metasploit Framework
+Nmap
+Kali Linux
+Nessus
+OpenVAS
+Wireshark
+BeEF
+It's worth noting that this is not an exhaustive list, and there are many other tools available for each type of AST. Additionally, some tools may incorporate elements of multiple AST types, or may be used in conjunction with other tools to provide a more comprehensive security testing approach.
