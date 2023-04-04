@@ -1,0 +1,18 @@
+
+Cross-Site Request Forgery (CSRF or XSRF) is a type of web application vulnerability where an attacker tricks a user into performing unwanted actions on a different website without their consent. CSRF attacks can lead to unauthorized actions being performed on behalf of the victim user, such as changing their password, making unauthorized purchases, or modifying their account settings.
+
+Several factors can introduce CSRF vulnerabilities in an application:
+
+Lack of Anti-CSRF Tokens: Applications should use anti-CSRF tokens, also known as CSRF tokens, to validate that requests originated from the same user session that initiated the request. If an application fails to generate and validate CSRF tokens for each request, it may be vulnerable to CSRF attacks.
+
+Lack of Proper Authentication and Authorization Checks: If an application lacks proper authentication and authorization checks, it may allow unauthorized actions to be performed on behalf of users without their consent. For example, if an application does not properly verify that the user is authenticated and authorized to perform a specific action, an attacker can trick the application into performing the action on behalf of the victim user.
+
+Predictable or Weak Anti-CSRF Tokens: If an application uses predictable or weak anti-CSRF tokens, attackers can easily guess or brute force them, and then use them to craft CSRF attacks. Anti-CSRF tokens should be generated using a cryptographically secure random number generator to prevent predictable or weak tokens.
+
+Lack of Same-Origin Policy (SOP) Enforcement: The Same-Origin Policy (SOP) is a security feature in web browsers that restricts web pages from making requests to a different origin than the one that served the web page. If an application does not properly enforce the SOP and allows cross-origin requests without proper validation, it may be vulnerable to CSRF attacks.
+
+Vulnerable [Cross-Origin Resource Sharing (CORS)](https://github.com/DMonCityU/WikiTest/wiki/Cross-Origin-Resource-Sharing-(CORS)) Configuration: CORS is a mechanism that allows web browsers to make cross-origin requests under certain conditions. If an application has misconfigured CORS settings, it may allow unauthorized cross-origin requests, which can be exploited for CSRF attacks.
+
+Lack of User Interaction for Sensitive Actions: If an application allows sensitive actions to be performed without proper user interaction, such as clicking on a confirmation link or entering a password, it may be vulnerable to CSRF attacks. For example, if an application allows password changes or email address updates without proper user confirmation, an attacker can craft CSRF attacks to perform these actions on behalf of the victim user.
+
+To mitigate CSRF vulnerabilities, it is important to implement proper anti-CSRF defenses, such as using anti-CSRF tokens, enforcing the [Same-Origin Policy (SOP)](https://github.com/DMonCityU/WikiTest/wiki/Same-Origin-Policy-(SOP)), properly configuring CORS settings, requiring user interaction for sensitive actions, and implementing strong authentication and authorization checks in the application. Regular security testing, vulnerability assessments, and code reviews can also help identify and address CSRF vulnerabilities in an application. Additionally, staying up-to-date with security best practices, patches, and updates for web frameworks and libraries can help prevent CSRF attacks.
