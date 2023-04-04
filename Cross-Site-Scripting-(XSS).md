@@ -4,7 +4,7 @@ Once the malicious script is executed, the attacker can gain access to sensitive
 
 There are two main types of XSS attacks: stored and reflected. Stored XSS occurs when the malicious script is permanently stored on the server, such as in a database, and is executed every time the affected page is viewed. Reflected XSS occurs when the malicious script is included in the page as a result of a user-supplied input that is immediately reflected back to the user without being stored.
 
-To prevent XSS attacks, it is important to properly validate and sanitize user-supplied data, to encode user data before including it in the page, and to use modern security features, such as [Content Security Policy](https://github.com/DMonCityU/WikiTest/wiki/Content-Security-Policy) (CSP), to limit the types of scripts that can be executed in the browser.
+To prevent XSS attacks, it is important to properly validate and sanitize user-supplied data, to encode user data before including it in the page, and to use modern security features, such as [Content Security Policy (CSP)](https://github.com/DMonCityU/WikiTest/wiki/Content-Security-Policy (CSP)), to limit the types of scripts that can be executed in the browser.
 
 ---
 
