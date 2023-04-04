@@ -9,7 +9,7 @@ Integration with multiple security testing tools: ASOC platforms typically integ
 
 Automation and orchestration: ASOC tools automate security testing tasks, such as scheduling scans, initiating scans on demand, and coordinating workflows for vulnerability management and remediation.
 
-Correlation and prioritization of security data: ASOC platforms aggregate and correlate security data from multiple sources, such as vulnerability scanners, security information and event management (SIEM) systems, and threat intelligence feeds, to prioritize vulnerabilities based on their severity, potential impact, and other factors.
+Correlation and prioritization of security data: ASOC platforms aggregate and correlate security data from multiple sources, such as vulnerability scanners, [security information and event management (SIEM)](https://github.com/DMonCityU/WikiTest/wiki/security-information-and-event-management-(SIEM)) systems, and threat intelligence feeds, to prioritize vulnerabilities based on their severity, potential impact, and other factors.
 
 Reporting and analytics: ASOC tools provide comprehensive reporting and analytics capabilities, allowing organizations to gain insights into the security posture of their applications, track progress in addressing vulnerabilities, and generate compliance reports.
 
