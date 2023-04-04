@@ -1,0 +1,13 @@
+Application Security Testing (AST) is the process of evaluating the security of an application by identifying and testing potential vulnerabilities and weaknesses that could be exploited by attackers. The goal of application security testing is to identify and address vulnerabilities before they can be exploited, thereby reducing the risk of a security breach.
+
+There are several types of application security testing, including:
+
+Static Application Security Testing (SAST): This type of testing involves analyzing the application's source code to identify potential security vulnerabilities. SAST tools scan the code for known vulnerabilities and programming errors, such as buffer overflows, SQL injection, and cross-site scripting.
+
+Dynamic Application Security Testing (DAST): This type of testing involves testing the application while it's running to identify potential security vulnerabilities. DAST tools simulate attacks on the application to identify vulnerabilities such as SQL injection, cross-site scripting, and authentication issues.
+
+Interactive Application Security Testing (IAST): This type of testing combines elements of SAST and DAST. IAST tools monitor the application while it's running to identify potential vulnerabilities, using information from the application's code to better identify vulnerabilities and reduce false positives.
+
+Penetration Testing: This type of testing involves simulating a real-world attack on the application to identify potential vulnerabilities. Penetration testing is typically conducted by ethical hackers who attempt to exploit vulnerabilities in the application to gain access to sensitive data or functionality.
+
+By conducting application security testing, organizations can identify potential vulnerabilities and weaknesses in their applications, allowing them to take proactive measures to address them before they can be exploited by attackers. This helps to improve the overall security posture of the organization and reduce the risk of a security breach.
