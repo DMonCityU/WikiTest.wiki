@@ -19,35 +19,39 @@ List some tools for each type of AST
 Sure! Here are some examples of tools for each type of AST:
 
 Static Application Security Testing (SAST) tools:
-SonarQube
-Fortify
-Checkmarx
-Veracode
-FindSecBugs
-PMD
-ESLint
-Bandit
+* SonarQube
+* Fortify
+* Checkmarx
+* Veracode
+* FindSecBugs
+* PMD
+* ESLint
+* Bandit
+
 Dynamic Application Security Testing (DAST) tools:
-Burp Suite
-OWASP ZAP
-Acunetix
-Netsparker
-AppScan
-Qualys Web Application Scanning
-Vega
+* Burp Suite
+* OWASP ZAP
+* Acunetix
+* Netsparker
+* AppScan
+* Qualys Web Application Scanning
+* Vega
+
 Interactive Application Security Testing (IAST) tools:
-Contrast Security
-Hdiv Security
-IAST.net
-R2C Open Source IAST
-Seeker
-Checkmarx IAST
+* Contrast Security
+* Hdiv Security
+* IAST.net
+* R2C Open Source IAST
+* Seeker
+* Checkmarx IAST
+
 Penetration testing tools:
-Metasploit Framework
-Nmap
-Kali Linux
-Nessus
-OpenVAS
-Wireshark
-BeEF
+* Metasploit Framework
+* Nmap
+* Kali Linux
+* Nessus
+* OpenVAS
+* Wireshark
+* BeEF
+
 It's worth noting that this is not an exhaustive list, and there are many other tools available for each type of AST. Additionally, some tools may incorporate elements of multiple AST types, or may be used in conjunction with other tools to provide a more comprehensive security testing approach.
