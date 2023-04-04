@@ -9,7 +9,7 @@ Automation: DevSecOps emphasizes the use of automation tools to improve the spee
 
 Collaboration: DevSecOps involves bringing together developers, operations teams, and security teams to work together towards a shared goal of building secure software.
 
-Continuous integration and delivery ([CI/CD](https://github.com/DMonCityU/WikiTest/wiki/CI/CD)): DevSecOps involves using a continuous integration and delivery pipeline to automate the building, testing, and deployment of software, including security testing.
+Continuous integration and delivery ([CI/CD](https://github.com/DMonCityU/WikiTest/wiki/CI-CD)): DevSecOps involves using a continuous integration and delivery pipeline to automate the building, testing, and deployment of software, including security testing.
 
 Risk management: DevSecOps involves continuously monitoring and managing risks throughout the development process, including identifying potential security vulnerabilities and addressing them in a timely manner.
 
