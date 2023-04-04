@@ -29,7 +29,7 @@ Static Application Security Testing (SAST) tools:
 * Bandit
 
 Dynamic Application Security Testing (DAST) tools:
-* [Burp Suite](https://github.com/DMonCityU/WikiTest/wiki/Burp-Suite)
+* [Burp Suite](https://github.com/DMonCityU/WikiTest/wiki/BurpSuite)
 * [OWASP ZAP](https://github.com/DMonCityU/WikiTest/wiki/OWASP-ZAP)
 * Acunetix
 * Netsparker
