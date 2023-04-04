@@ -2,11 +2,11 @@ Application Security Testing (AST) is the process of evaluating the security of 
 
 There are several types of application security testing, including:
 
-Static Application Security Testing (SAST): This type of testing involves analyzing the application's source code to identify potential security vulnerabilities. SAST tools scan the code for known vulnerabilities and programming errors, such as buffer overflows, SQL injection, and cross-site scripting.
+[Static Application Security Testing (SAST)](https://github.com/DMonCityU/WikiTest/wiki/Static-Application-Security-Testing-(SAST)): This type of testing involves analyzing the application's source code to identify potential security vulnerabilities. SAST tools scan the code for known vulnerabilities and programming errors, such as buffer overflows, SQL injection, and cross-site scripting.
 
-Dynamic Application Security Testing (DAST): This type of testing involves testing the application while it's running to identify potential security vulnerabilities. DAST tools simulate attacks on the application to identify vulnerabilities such as SQL injection, cross-site scripting, and authentication issues.
+[Dynamic Application Security Testing (DAST)](https://github.com/DMonCityU/WikiTest/wiki/Dynamic-Application-Security-Testing-(DAST)): This type of testing involves testing the application while it's running to identify potential security vulnerabilities. DAST tools simulate attacks on the application to identify vulnerabilities such as SQL injection, cross-site scripting, and authentication issues.
 
-Interactive Application Security Testing (IAST): This type of testing combines elements of SAST and DAST. IAST tools monitor the application while it's running to identify potential vulnerabilities, using information from the application's code to better identify vulnerabilities and reduce false positives.
+[Interactive Application Security Testing (IAST)](https://github.com/DMonCityU/WikiTest/wiki/Interactive-Application-Security-Testing-(IAST)): This type of testing combines elements of SAST and DAST. IAST tools monitor the application while it's running to identify potential vulnerabilities, using information from the application's code to better identify vulnerabilities and reduce false positives.
 
 Penetration Testing: This type of testing involves simulating a real-world attack on the application to identify potential vulnerabilities. Penetration testing is typically conducted by ethical hackers who attempt to exploit vulnerabilities in the application to gain access to sensitive data or functionality.
 
