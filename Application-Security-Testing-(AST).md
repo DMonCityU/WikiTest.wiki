@@ -19,14 +19,14 @@ List some tools for each type of AST
 Sure! Here are some examples of tools for each type of AST:
 
 Static Application Security Testing (SAST) tools:
-* SonarQube
-* Fortify
-* Checkmarx
-* Veracode
-* FindSecBugs
-* PMD
-* ESLint
-* Bandit
+* [SonarQube](https://github.com/DMonCityU/WikiTest/wiki/SonarQube)
+* [Fortify](https://github.com/DMonCityU/WikiTest/wiki/Fortify)
+* [Checkmarx](https://github.com/DMonCityU/WikiTest/wiki/Checkmarx)
+* [Veracode](https://github.com/DMonCityU/WikiTest/wiki/Veracode)
+* [FindSecBugs](https://github.com/DMonCityU/WikiTest/wiki/FindSecBugs)
+* [PMD](https://github.com/DMonCityU/WikiTest/wiki/PMD)
+* [ESLint](https://github.com/DMonCityU/WikiTest/wiki/ESLint)
+* [Bandit](https://github.com/DMonCityU/WikiTest/wiki/Bandit)
 
 Dynamic Application Security Testing (DAST) tools:
 * [Burp Suite](https://github.com/DMonCityU/WikiTest/wiki/BurpSuite)
