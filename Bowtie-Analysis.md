@@ -1,0 +1,9 @@
+Bowtie analysis is a risk management technique used to visualize and assess the potential causes and consequences of a particular hazard or event. It is commonly used in the fields of safety engineering and risk management to identify potential risks and develop strategies to mitigate those risks.
+
+The bowtie analysis technique involves creating a visual representation of the hazard or event, with the hazard or event at the center of the diagram. The diagram then branches out into two parts: the left side represents the potential causes of the hazard or event, while the right side represents the potential consequences.
+
+Each side of the diagram is further divided into two parts. On the left side, the top part represents the potential causes that could lead to the hazard or event, while the bottom part represents the controls or barriers that could prevent or mitigate those causes. On the right side, the top part represents the potential consequences of the hazard or event, while the bottom part represents the actions or controls that could be taken to minimize or manage those consequences.
+
+The bowtie analysis technique provides a comprehensive and structured approach to risk management, helping to identify potential hazards and assess their potential impact on the system or product. It can also help to develop strategies for mitigating risks and improving the overall safety and reliability of the system or product.
+
+Overall, bowtie analysis is a valuable technique for risk management, providing a visual and structured approach to identifying and mitigating potential risks and hazards.
