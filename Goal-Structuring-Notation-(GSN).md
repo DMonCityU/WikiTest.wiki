@@ -1,0 +1,9 @@
+Goal Structuring Notation (GSN) is a graphical notation used to represent and document assurance arguments in a structured and systematic way. GSN is commonly used in safety-critical systems, such as aerospace, defense, and medical devices, to support the development of [assurance cases](https://github.com/DMonCityU/WikiTest/wiki/assurance-case).
+
+The notation consists of a set of graphical symbols that represent different elements of an [assurance argument](https://github.com/DMonCityU/WikiTest/wiki/assurance-argument), such as goals, assumptions, context, and evidence. These elements are linked together to form a hierarchical structure that shows how the assurance argument is constructed and how the evidence supports the overall claim.
+
+The main benefit of using GSN is that it provides a clear and concise way to represent complex assurance arguments, making them easier to understand and evaluate. GSN also provides a structured approach to developing assurance arguments, which can help to ensure that all relevant information is included and that the argument is logically sound.
+
+GSN is also designed to support the reuse of assurance arguments, allowing similar arguments to be adapted and reused for different systems or products. This can help to reduce the time and effort required to develop assurance arguments and can improve the consistency and quality of the arguments.
+
+Overall, GSN is a useful tool for developing and documenting assurance arguments in safety-critical systems, and can help to improve the confidence and trust in the safety, reliability, and security of these systems.
