@@ -1,0 +1,5 @@
+AWS Cognito is a fully managed identity service offered by Amazon Web Services (AWS) that provides user authentication, authorization, and user management functionality for web and mobile applications. It allows developers to add user sign-up, sign-in, and access control to their web and mobile apps quickly and easily, without having to build and operate their own identity solution.
+
+Cognito offers a variety of authentication options, including traditional username and password authentication, social identity providers like Facebook and Google, and multi-factor authentication using SMS messages or a mobile app. It also supports user management features such as user profile data management, account verification, and password reset.
+
+Additionally, Cognito provides tools for managing user identities across multiple applications and devices, and can be used in conjunction with other AWS services to build scalable and secure applications.
