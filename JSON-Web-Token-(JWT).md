@@ -1,0 +1,7 @@
+JSON Web Token (JWT) is an open standard for securely transmitting information between parties as a JSON object. It is a compact, [URL-safe](https://github.com/DMonCityU/WikiTest/wiki/URL-safe) means of representing claims to be transferred between two parties.
+
+A JWT consists of three parts separated by dots - a header, a payload, and a signature. The header contains metadata about the token such as the signing algorithm used. The payload contains the actual data being transmitted, which can include any arbitrary set of claims about the user, such as their username, email, and user roles. The signature is used to verify the authenticity of the token and ensure that it has not been tampered with.
+
+JWTs are commonly used in web and mobile applications for authentication and authorization purposes. When a user logs in, the server generates a JWT containing the user's information, signs it with a secret key, and sends it back to the client. The client can then include the JWT in subsequent requests to the server to prove their identity and gain access to protected resources.
+
+JWTs are easy to use, compact, and can be easily validated on the client-side, which makes them a popular choice for securing web and mobile applications. However, care must be taken to ensure that JWTs are properly validated and that sensitive information is not leaked or compromised.
