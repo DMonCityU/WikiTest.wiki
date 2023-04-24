@@ -1,0 +1,7 @@
+OpenID Connect (OIDC) is a standard protocol for user authentication and authorization that builds on top of the OAuth 2.0 authorization framework. It is designed to enable secure and efficient authentication of users across different applications and services, including mobile and web applications.
+
+OIDC provides a standardized way for applications to request and receive information about authenticated users, including their identity, attributes, and access privileges. It defines a set of [RESTful APIs](https://github.com/DMonCityU/WikiTest/wiki/RESTful-API) that can be used to authenticate users and obtain access tokens that can be used to access protected resources.
+
+OIDC introduces several new concepts to the OAuth 2.0 framework, including ID tokens, which provide a signed [JSON Web Token (JWT)](https://github.com/DMonCityU/WikiTest/wiki/JSON-Web-Token-(JWT)) that contains information about the user's identity, and discovery documents, which enable applications to automatically discover information about OIDC providers and their configuration.
+
+OIDC is widely used by modern web and mobile applications, and is supported by many identity providers, including Google, Microsoft, and Amazon Cognito. It provides a powerful and flexible mechanism for securing user authentication and authorization in a wide range of applications and use cases.
