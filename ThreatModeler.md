@@ -1,0 +1,9 @@
+ThreatModeler is a software platform that provides automated [threat modeling](https://github.com/DMonCityU/WikiTest/wiki/threat-modeling) capabilities for software applications. It is designed to help organizations identify and prioritize security risks in their applications and develop effective strategies to mitigate them.
+
+ThreatModeler uses a variety of techniques, such as data flow diagrams, attack trees, and misuse cases, to identify potential threats to the application. It also incorporates data from various sources, such as [vulnerability scanner](https://github.com/DMonCityU/WikiTest/wiki/vulnerability-scanners) and [threat intelligence feeds](https://github.com/DMonCityU/WikiTest/wiki/threat-intelligence-feed), to enhance the accuracy of the threat modeling process.
+
+The platform provides a visual representation of the application's attack surface, which can be used to identify potential attack vectors and vulnerabilities. It also provides detailed information about each identified threat, including its severity, likelihood of exploitation, and potential impact on the application.
+
+ThreatModeler allows users to customize and fine-tune the threat modeling process to meet the specific needs of their applications and organizations. It also provides integration with other security tools and platforms, such as vulnerability scanners and [security information and event management (SIEM)](https://github.com/DMonCityU/WikiTest/wiki/security-information-and-event-management-(SIEM)) systems, to provide a more comprehensive approach to application security.
+
+Overall, ThreatModeler is a powerful tool for identifying and mitigating security risks in software applications. It can help organizations to improve the security of their applications and reduce the risk of cyber attacks and data breaches.
