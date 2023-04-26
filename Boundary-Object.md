@@ -1,0 +1,7 @@
+A boundary object is a concept that was originally introduced by the sociologist Susan Leigh Star and James R. Griesemer. It refers to an object or artifact that serves as a bridge or interface between different groups or communities, enabling them to communicate and collaborate effectively despite differences in their perspectives, goals, and languages.
+
+Boundary objects can take various forms, such as physical objects, diagrams, models, or documents, and they are typically characterized by their flexibility and interpretive richness. They are not fixed or rigid, but rather adaptable and open to multiple interpretations, which makes them useful for facilitating communication and coordination across boundaries.
+
+For example, a map could be a boundary object that helps different groups to coordinate their activities by providing a shared understanding of a geographical area. In the context of scientific research, a dataset or a research article could serve as a boundary object that enables researchers from different disciplines to collaborate by providing a common language and framework for discussing their findings.
+
+Overall, boundary objects are important for fostering interdisciplinary collaboration, cross-functional teamwork, and knowledge exchange across diverse communities.
