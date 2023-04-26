@@ -14,4 +14,4 @@ PASTA consists of six main phases:
 
 [Mitigation planning](https://github.com/DMonCityU/WikiTest/wiki/Mitigation-planning): In this phase, strategies for mitigating the identified risks are developed and prioritized based on the risk ratings. This phase may involve the implementation of new security controls, changes to the application design or architecture, or improvements to existing processes or procedures.
 
-PASTA is designed to be a flexible and adaptable methodology that can be customized to meet the specific needs of different organizations and applications. It provides a comprehensive approach to software security assessment that covers all phases of the software development life cycle, from design to deployment.
+PASTA is designed to be a flexible and adaptable methodology that can be customized to meet the specific needs of different organizations and applications. It provides a comprehensive approach to software security assessment that covers all phases of the [software development life cycle](https://github.com/DMonCityU/WikiTest/wiki/software-development-life-cycle-(SDLC)), from design to deployment.
