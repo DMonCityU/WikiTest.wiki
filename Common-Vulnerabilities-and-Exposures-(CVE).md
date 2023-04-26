@@ -4,6 +4,6 @@ The purpose of CVE is to provide a common language for organizations to communic
 
 CVE is maintained by the MITRE Corporation, which is a not-for-profit organization that manages several cybersecurity initiatives for the US government. CVE entries are assigned by the CVE Numbering Authority (CNA), which is a group of organizations that are authorized to assign CVE identifiers to vulnerabilities and exposures.
 
-In addition to the CVE list itself, there are several related initiatives that use CVE identifiers, including the National Vulnerability Database (NVD), which provides additional information about each CVE entry, such as its severity level, affected products, and recommended mitigations.
+In addition to the CVE list itself, there are several related initiatives that use CVE identifiers, including the [National Vulnerability Database (NVD)](https://github.com/DMonCityU/WikiTest/wiki/National-Vulnerability-Database-(NVD)), which provides additional information about each CVE entry, such as its severity level, affected products, and recommended mitigations.
 
 Overall, CVE is an important tool for organizations to stay informed about known vulnerabilities and exposures and to prioritize their response to them. By leveraging CVE identifiers and related initiatives, organizations can more effectively manage their cybersecurity risk and protect their systems and data from cyber threats.
