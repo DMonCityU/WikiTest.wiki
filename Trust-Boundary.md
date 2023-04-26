@@ -1,0 +1,7 @@
+A trust boundary is a conceptual line that separates areas of different levels of trust within a system or organization. It defines the boundary of a trusted environment and represents the point where [trust relationships](https://github.com/DMonCityU/WikiTest/wiki/trust-relationship) change.
+
+Within the trust boundary, information and data can be exchanged and shared with a high level of confidence and trust, while outside of the boundary, access and exchange of information may be limited or prohibited.
+
+For example, in a software system, a trust boundary can be established between the front-end user interface and the back-end server. The front-end is considered less trusted because it is accessible to the user, who may try to manipulate or misuse the system. In contrast, the back-end is considered more trusted because it is only accessible to authorized personnel who have been granted specific permissions and have undergone security checks.
+
+Establishing trust boundaries is essential for maintaining security and protecting sensitive information from unauthorized access or manipulation. It allows organizations to control access to critical resources and data and to ensure that only authorized individuals or systems can interact with them.
