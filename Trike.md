@@ -8,4 +8,4 @@ Threat Modeling: This component involves creating a detailed model of the system
 
 Threat Response: This component involves developing and implementing a response plan for dealing with cyber threats. The response plan should include procedures for detecting and responding to attacks, as well as measures for preventing and mitigating the impact of successful attacks.
 
-TRIKE is designed to be a flexible and adaptable framework that can be customized to meet the specific needs of different organizations and situations. It is often used in conjunction with other security frameworks and methodologies, such as the NIST Cybersecurity Framework, to provide a comprehensive approach to cyber threat management.
+TRIKE is designed to be a flexible and adaptable framework that can be customized to meet the specific needs of different organizations and situations. It is often used in conjunction with other security frameworks and methodologies, such as the [NIST Cybersecurity Framework](https://github.com/DMonCityU/WikiTest/wiki/NIST-CSF), to provide a comprehensive approach to cyber threat management.
