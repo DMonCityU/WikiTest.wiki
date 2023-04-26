@@ -1,0 +1,9 @@
+A trust relationship refers to the relationship established between two or more entities in which one entity trusts another entity to perform a specific action or behave in a certain way. It is a fundamental concept in cybersecurity and information security.
+
+In the context of cybersecurity, trust relationships can be established between different components of a system, such as between a user and a website, between two systems communicating with each other, or between an organization and its partners or vendors.
+
+Trust relationships are established through various means such as [authentication](https://github.com/DMonCityU/WikiTest/wiki/authentication), [authorization](https://github.com/DMonCityU/WikiTest/wiki/authorization), and [encryption](https://github.com/DMonCityU/WikiTest/wiki/encryption). For example, when a user logs in to a website using their credentials, the website establishes a trust relationship with the user by verifying their identity through authentication. The website may then grant the user access to certain resources based on the user's authorization level.
+
+Trust relationships can also be established through the use of digital certificates and [public key infrastructure (PKI)](https://github.com/DMonCityU/WikiTest/wiki/public-key-infrastructure-(PKI)). Digital certificates are used to verify the identity of an entity and ensure the integrity and confidentiality of data exchanged between two entities.
+
+Establishing trust relationships is essential for ensuring the security and integrity of information and data exchanged between entities. It allows entities to share sensitive information and resources with confidence, knowing that the other entity will behave as expected and not misuse the information or resources.
