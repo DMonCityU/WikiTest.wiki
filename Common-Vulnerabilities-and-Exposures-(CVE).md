@@ -1,0 +1,9 @@
+CVE stands for Common Vulnerabilities and Exposures. It is a publicly available and standardized list of known vulnerabilities and exposures that can affect computer systems, networks, and applications. Each CVE entry includes a unique identifier, a description of the vulnerability or exposure, and information about how to mitigate the risk associated with it.
+
+The purpose of CVE is to provide a common language for organizations to communicate about vulnerabilities and exposures in a standardized way. By using a common language and standardized identifiers, security researchers, vendors, and end-users can more easily share information about vulnerabilities and exposures, assess their impact, and prioritize their response.
+
+CVE is maintained by the MITRE Corporation, which is a not-for-profit organization that manages several cybersecurity initiatives for the US government. CVE entries are assigned by the CVE Numbering Authority (CNA), which is a group of organizations that are authorized to assign CVE identifiers to vulnerabilities and exposures.
+
+In addition to the CVE list itself, there are several related initiatives that use CVE identifiers, including the National Vulnerability Database (NVD), which provides additional information about each CVE entry, such as its severity level, affected products, and recommended mitigations.
+
+Overall, CVE is an important tool for organizations to stay informed about known vulnerabilities and exposures and to prioritize their response to them. By leveraging CVE identifiers and related initiatives, organizations can more effectively manage their cybersecurity risk and protect their systems and data from cyber threats.
