@@ -1,0 +1,3 @@
+In Group Policy, a startup script is a script that runs once when a computer starts up, before any user logs in. Startup scripts are often used to perform tasks that need to be done before a user logs in, such as installing software or configuring settings.
+
+You can specify a startup script in a [Group Policy Object (GPO)](https://github.com/DMonCityU/WikiTest/wiki/Group-Policy-Object-(GPO)) using the "Computer Configuration\Policies\Windows Settings\Scripts (Startup/Shutdown)" node. The script should be stored in a shared network location that is accessible by all computers that the GPO applies to. When a computer starts up, it will download and run the startup script specified in the GPO.
