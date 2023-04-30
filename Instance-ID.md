@@ -1,0 +1,5 @@
+In PowerShell, an Instance ID is a unique identifier for a specific instance of a [Windows Management Instrumentation (WMI)](https://github.com/DMonCityU/WikiTest/wiki/Windows-Management-Instrumentation-(WMI)) class. The Instance ID is a string value that is used to uniquely identify an instance of a WMI class among all instances of that class.
+
+For example, if you want to retrieve information about a specific network adapter using the Win32_NetworkAdapter WMI class, you can use the Instance ID to specify which adapter you want to query. The Instance ID for a network adapter is typically a string value that contains a combination of numbers and letters that uniquely identifies that adapter.
+
+You can retrieve the Instance ID for a WMI class instance using the Get-WmiObject cmdlet in PowerShell. The Instance ID property for a WMI class instance is usually named "InstanceID" or "Name".
