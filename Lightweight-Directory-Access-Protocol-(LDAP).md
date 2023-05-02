@@ -1,0 +1,7 @@
+Lightweight Directory Access Protocol (LDAP) is a networking protocol used for accessing and managing information directories, such as the Active Directory Domain Services in Microsoft Windows-based environments. LDAP is based on the [X.500](https://github.com/DMonCityU/WikiTest/wiki/X.500) directory access protocol and is used to perform directory searches, add or modify directory entries, and authenticate users.
+
+LDAP operates on a client-server model, where a client application sends requests to a directory server, which then processes the request and returns the results to the client. LDAP uses a hierarchical structure for organizing directory information, where each object in the directory is represented by a unique [distinguished name (DN)](https://github.com/DMonCityU/WikiTest/wiki/distinguished-name-(DN)).
+
+LDAP is widely used in enterprise environments to manage user and computer accounts, group memberships, and other directory-based information. It is also used by email servers, web servers, and other applications for authentication and access control purposes.
+
+In PowerShell, you can use the Active Directory module to interact with LDAP directories, including the Active Directory Domain Services. The Active Directory module provides cmdlets for performing common directory management tasks, such as creating and managing user and computer accounts, managing group memberships, and modifying directory attributes. You can also use the .NET System.DirectoryServices namespace in PowerShell to interact with LDAP directories directly.
