@@ -1,0 +1,9 @@
+Behavioral testing, also known as [functional testing](https://github.com/DMonCityU/WikiTest/wiki/functional-testing), is a type of software testing that focuses on the behavior of the system under test. It is concerned with verifying that the system behaves correctly in response to various inputs, and that it produces the expected outputs.
+
+Behavioral testing involves creating test cases that describe the expected behavior of the system under different conditions. Testers use various techniques, such as [boundary value analysis](https://github.com/DMonCityU/WikiTest/wiki/boundary-value-analysis) and e[quivalence partitioning](https://github.com/DMonCityU/WikiTest/wiki/quivalence-partitioning), to generate a comprehensive set of test cases that cover all possible scenarios.
+
+The main goal of behavioral testing is to ensure that the system functions correctly and meets the specified requirements. This type of testing is particularly useful in ensuring that the software meets the needs of its users, and that it is able to handle different types of input and output.
+
+Behavioral testing can be performed at different levels of the software development process, including unit testing, integration testing, and system testing. It is often performed in conjunction with other types of testing, such as performance testing and security testing, to ensure that the system is functioning correctly in all aspects.
+
+Overall, behavioral testing is an important part of the software testing process, as it helps to identify and correct defects early in the development cycle, reducing the risk of problems in production.
