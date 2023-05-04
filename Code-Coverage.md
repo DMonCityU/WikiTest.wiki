@@ -1,0 +1,7 @@
+Code coverage is a measure used in software testing to determine the extent to which the source code of a program has been tested. It provides a quantitative measure of how much of the code has been executed during testing.
+
+There are several different types of code coverage, including [line coverage](https://github.com/DMonCityU/WikiTest/wiki/line-coverage), [statement coverage](https://github.com/DMonCityU/WikiTest/wiki/statement-coverage), [branch coverage](https://github.com/DMonCityU/WikiTest/wiki/branch-coverage), and [path coverage](https://github.com/DMonCityU/WikiTest/wiki/path-coverage). Each type of coverage measures a different aspect of the code.
+
+Line coverage measures the percentage of lines of code that have been executed during testing. Statement coverage measures the percentage of individual statements that have been executed. Branch coverage measures the percentage of branches that have been executed. Path coverage measures the percentage of all possible execution paths that have been tested.
+
+Code coverage is important because it provides feedback on the quality of the testing process and can help identify areas of the code that have not been tested adequately. However, it is important to note that code coverage is not a measure of the quality of the tests themselves, nor does it guarantee that the program is free of defects. It is simply one tool that can be used to assess the effectiveness of the testing process.
