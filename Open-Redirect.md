@@ -1,0 +1,7 @@
+Open Redirect is a web application vulnerability that occurs when an attacker can redirect a user to a malicious or phishing website by manipulating a vulnerable web application. An Open Redirect vulnerability exists when an application accepts a user-controlled input parameter, such as a URL or a query string parameter, and uses it to redirect the user to a new page without validating or sanitizing the input.
+
+The attack works by tricking the user into clicking a link that appears to be legitimate but is actually a malicious URL that includes the vulnerable parameter. When the user clicks on the link, the web application uses the vulnerable parameter to redirect the user to the malicious website. This can be particularly dangerous if the malicious website is designed to steal the user's credentials or install malware on their system.
+
+To prevent Open Redirect vulnerabilities, developers should validate and sanitize all user-controlled input parameters, including URLs and query string parameters, and only redirect users to trusted domains and pages. This can be done by validating the input against a whitelist of trusted URLs or by using server-side redirect mechanisms that do not rely on user-controlled input.
+
+Additionally, web application security scanners can be used to detect Open Redirect vulnerabilities and other common web application vulnerabilities. It is important to regularly scan web applications for vulnerabilities and to keep them up-to-date with the latest security patches and updates to minimize the risk of attacks.
