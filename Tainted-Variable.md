@@ -1,0 +1,5 @@
+In computer security, a "tainted variable" is a variable that is derived from an untrusted or potentially malicious source. The term "tainted" is used to indicate that the variable's value cannot be trusted without first validating or sanitizing it.
+
+For example, in web applications, user input received from an HTTP request (such as form data or URL parameters) is considered untrusted and therefore "tainted". If this data is not properly validated or sanitized before being used in a program, it could potentially be used to exploit vulnerabilities and cause security issues such as SQL injection, cross-site scripting (XSS), and other attacks.
+
+To prevent such security vulnerabilities, it is important to always validate and sanitize any user input and treat it as "tainted" until proven safe. This can be achieved using techniques such as input validation, data filtering, and data encoding. Additionally, using frameworks and libraries that have built-in security features can help to mitigate the risks associated with tainted variables.
