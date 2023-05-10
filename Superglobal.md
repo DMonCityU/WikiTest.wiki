@@ -1,0 +1,3 @@
+In PHP, there are variables called "superglobals" that are available across all scopes and scripts. These variables include $_SERVER, $_GET, $_POST, $_REQUEST, $_SESSION, $_COOKIE, and $_FILES. They are called "superglobals" because they are automatically available in any part of the script without the need for an explicit declaration or import statement.
+
+However, it's important to note that the use of global variables, including superglobals, should be kept to a minimum as they can make code harder to read, understand, and debug. It is generally considered better practice to pass variables explicitly between functions or to encapsulate them within objects.
