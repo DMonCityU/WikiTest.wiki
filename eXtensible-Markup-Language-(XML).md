@@ -4,15 +4,13 @@ XML consists of a set of rules for encoding documents in a format that is both h
 
 Here is an example of a simple XML document:
 
-xml
-Copy code
-<?xml version="1.0" encoding="UTF-8"?>
-<note>
-  <to>Jane</to>
-  <from>John</from>
-  <heading>Reminder</heading>
-  <body>Don't forget to submit your report by Friday.</body>
-</note>
+`<?xml version="1.0" encoding="UTF-8"?>`
+`<note>`
+  `<to>Jane</to>`
+  `<from>John</from>`
+  `<heading>Reminder</heading>`
+  `<body>Don't forget to submit your report by Friday.</body>`
+`</note>`
 
 In this example, the XML document represents a note, with several elements containing information about the note's recipient, sender, heading, and body.
 
